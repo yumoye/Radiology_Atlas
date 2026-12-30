@@ -1,0 +1,874 @@
+{
+ "cols": 316,
+ "rows": 336,
+ "n": 338,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 22,
+ "label": {
+  "scale": 1,
+  "cols": 316,
+  "rows": 336,
+  "n": 338,
+  "files": 22,
+  "smooth": 1
+ },
+ "pixel": [
+  0.4,
+  0.4
+ ],
+ "thick": 0.4,
+ "offset": -1024,
+ "regions": [
+  [
+   "Above the patella",
+   0
+  ],
+  [
+   "Patella and trochlea",
+   65
+  ],
+  [
+   "Femoral condyles",
+   140
+  ],
+  [
+   "Joint line",
+   193
+  ],
+  [
+   "Tibial condyles",
+   225
+  ],
+  [
+   "Below the tuberosity",
+   291
+  ]
+ ],
+ "systems": {
+  "Menisci": "#ffd0e6",
+  "Cartilage": "#4fd8d0",
+  "Ligaments & retinacula": "#ffc46b",
+  "Tendons": "#c49bff",
+  "Vessels": "#ff6b78",
+  "Nerves": "#f2ec7a",
+  "Bones": "#c5ccd6",
+  "Thigh muscles": "#ff9d7a",
+  "Leg muscles": "#9ad48f",
+  "Joint fluid": "#7cc4ff",
+  "Capsule & synovium": "#d9b38c",
+  "Fat & skin": "#a9b3a0"
+ },
+ "structures": [
+  {
+   "k": "lm_ant",
+   "en": "Lateral meniscus, anterior horn",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "The front third of the lateral meniscus. Its root attaches in front of the lateral tibial spine, next to the tibial attachment of the ACL.",
+   "path": "Fibers of the ACL can mix with the root, which gives it a striped look that is not a tear. The transverse ligament where it meets the horn can also look like a tear; follow it across the front of the knee."
+  },
+  {
+   "k": "lm_body",
+   "en": "Lateral meniscus, body",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "The middle third. On coronal slices it is a small dark triangle at the outer edge of the lateral compartment.",
+   "path": "The lateral meniscus is rounder than the medial one and nearly even in width. If the body reaches far into the compartment or shows on too many sagittal slices, think of a discoid meniscus."
+  },
+  {
+   "k": "lm_post",
+   "en": "Lateral meniscus, posterior horn",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "The back third. The popliteus tendon passes between it and the capsule, so the horn is not fixed there. Meniscofemoral ligaments can run from it to the medial femoral condyle.",
+   "path": "The popliteus tendon sheath and the origin of a meniscofemoral ligament both imitate a tear. Look closely here when the ACL is torn, because tears of this horn and its root are easy to miss."
+  },
+  {
+   "k": "lm_aroot",
+   "en": "Lateral meniscus, anterior root",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "Fixes the anterior horn to the tibia in front of the lateral spine, beside the tibial attachment of the ACL.",
+   "path": "ACL fibers mix with it, so stripes here are usually normal. The border between root and ACL is approximate."
+  },
+  {
+   "k": "lm_proot",
+   "en": "Lateral meniscus, posterior root",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "Fixes the posterior horn to the tibia behind the lateral spine, in front of the PCL attachment.",
+   "path": "Tears here often come with an ACL tear. Check the root on every coronal slice behind the spines."
+  },
+  {
+   "k": "mm_ant",
+   "en": "Medial meniscus, anterior horn",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "The front third of the medial meniscus, narrower than the posterior horn. Its root attaches at the front edge of the tibial plateau.",
+   "path": "Isolated tears here are uncommon. If the anterior horn looks too large, search for a flipped fragment from the posterior horn."
+  },
+  {
+   "k": "mm_body",
+   "en": "Medial meniscus, body",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "The middle third. It is joined to the deep layer of the medial collateral ligament and moves less than the lateral meniscus.",
+   "path": "Measure extrusion here on a coronal slice: 3 mm or more beyond the edge of the tibia is abnormal and should prompt a search for a root tear or degeneration."
+  },
+  {
+   "k": "mm_post",
+   "en": "Medial meniscus, posterior horn",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "The largest part of the medial meniscus, clearly bigger than the anterior horn on sagittal slices. Its root attaches just in front of the PCL.",
+   "path": "The most common site of meniscal tears. A horn that is no larger than the anterior horn suggests a missing fragment. Check the root on coronal slices."
+  },
+  {
+   "k": "mm_aroot",
+   "en": "Medial meniscus, anterior root",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "Fixes the anterior horn to the front edge of the tibia, in front of the ACL attachment.",
+   "path": "The position of this attachment varies between people. The label is thin and its lower end is approximate."
+  },
+  {
+   "k": "mm_proot",
+   "en": "Medial meniscus, posterior root",
+   "sys": "Menisci",
+   "hu": "Darker than cartilage and fluid",
+   "tip": "Fixes the posterior horn to the tibia behind the medial spine, just in front of the PCL.",
+   "path": "A root tear works like loss of the whole meniscus. Look for a gap on coronal slices, a missing meniscus on one sagittal slice (ghost sign) and extrusion of the body."
+  },
+  {
+   "k": "c_troch",
+   "en": "Cartilage of the trochlea",
+   "sys": "Cartilage",
+   "hu": "Bright, often with layers. Joint fluid is brighter still",
+   "tip": "Covers the groove in which the patella slides. The lateral side is larger and higher and helps to keep the patella in place.",
+   "path": "Defects are easy to miss on coronal slices; use axial and sagittal ones. A shallow or flat groove (trochlear dysplasia) favors patellar dislocation."
+  },
+  {
+   "k": "c_lfc",
+   "en": "Cartilage, lateral femoral condyle",
+   "sys": "Cartilage",
+   "hu": "Bright, often with layers. Joint fluid is brighter still",
+   "tip": "Covers the lower and back surface of the lateral condyle. It continues in front into the trochlea without a visible border.",
+   "path": "After ACL injury, look for cartilage and bone damage near the shallow notch in the middle of this condyle (terminal sulcus)."
+  },
+  {
+   "k": "c_mfc",
+   "en": "Cartilage, medial femoral condyle",
+   "sys": "Cartilage",
+   "hu": "Bright, often with layers. Joint fluid is brighter still",
+   "tip": "Covers the lower and back surface of the medial condyle. It continues in front into the trochlea without a visible border.",
+   "path": "A frequent site of early osteoarthritis. The side facing the notch is the classic site of osteochondritis dissecans."
+  },
+  {
+   "k": "c_lt",
+   "en": "Cartilage, lateral tibial plateau",
+   "sys": "Cartilage",
+   "hu": "Bright, often with layers. Joint fluid is brighter still",
+   "tip": "Covers the slightly convex lateral plateau. It is thick near the center.",
+   "path": "The thick center helps you see surface defects, but where cartilage touches cartilage the border is hard to draw. This also applies to the labels in this atlas."
+  },
+  {
+   "k": "c_mt",
+   "en": "Cartilage, medial tibial plateau",
+   "sys": "Cartilage",
+   "hu": "Bright, often with layers. Joint fluid is brighter still",
+   "tip": "Covers the slightly concave medial plateau. It is thinner than the lateral tibial cartilage.",
+   "path": "Compare it with the opposite femoral cartilage. Loss on both sides together with meniscal extrusion is typical of medial osteoarthritis."
+  },
+  {
+   "k": "c_pat",
+   "en": "Cartilage of the patella",
+   "sys": "Cartilage",
+   "hu": "Bright, often with layers. Joint fluid is brighter still",
+   "tip": "Among the thickest cartilage in the body. A vertical ridge separates the larger lateral facet from the medial facet.",
+   "path": "Assess it on axial slices. Loss of cartilage here is common when the patella tilts or sits too far to the lateral side."
+  },
+  {
+   "k": "acl",
+   "en": "Anterior cruciate ligament (ACL)",
+   "sys": "Ligaments & retinacula",
+   "hu": "Intermediate and striped: fat and fluid lie between its fiber bundles",
+   "tip": "Runs from the inner side of the lateral femoral condyle forward, down and medially to the tibia in front of the spines. It has an anteromedial and a posterolateral bundle. It stops the tibia from sliding forward and limits rotation.",
+   "path": "Normal fibers are straight and about as steep as the roof of the notch, or steeper. Signs of a tear are fibers that are interrupted, wavy or too flat. The ACL is normally brighter and more striped than the PCL."
+  },
+  {
+   "k": "pcl",
+   "en": "Posterior cruciate ligament (PCL)",
+   "sys": "Ligaments & retinacula",
+   "hu": "Usually dark and even; gray here because this sequence has a short echo time",
+   "tip": "Runs from the inner side of the medial femoral condyle back and down to a hollow at the back of the tibia below the joint line. It is thicker than the ACL and curves gently when the knee is straight.",
+   "path": "A torn PCL often looks thick and bright but not interrupted. A front-to-back thickness of 7 mm or more suggests a tear. A strongly bent PCL can be an indirect sign of an ACL tear."
+  },
+  {
+   "k": "mcl",
+   "en": "Medial collateral ligament (MCL)",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "The superficial layer runs from the medial epicondyle to the tibia, 6–7 cm below the joint line and deep to the pes anserinus. The deep layer is a thickening of the capsule joined to the meniscus.",
+   "path": "Most tears are near the femoral attachment. Fluid around intact fibers means a mild sprain. The outline here shows mainly the superficial layer, and its lower end is approximate."
+  },
+  {
+   "k": "lcl",
+   "en": "Lateral collateral ligament (LCL)",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "A cord from the lateral epicondyle, down and back to the head of the fibula, where it joins the biceps femoris tendon. It is not attached to the lateral meniscus.",
+   "path": "It runs obliquely, so one coronal slice never shows all of it; follow it on axial slices. An LCL tear rarely comes alone: check the popliteus, the biceps tendon and the peroneal nerve. The course drawn here is approximate."
+  },
+  {
+   "k": "itb",
+   "en": "Iliotibial band",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark",
+   "tip": "The thick lateral part of the fascia lata. It ends on the front of the lateral tibia at the Gerdy tubercle.",
+   "path": "Edema between the band and the lateral epicondyle suggests iliotibial band friction syndrome. Do not mistake normal fluid in the lateral joint recess for it."
+  },
+  {
+   "k": "lret",
+   "en": "Lateral patellar retinaculum",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "Fibrous sheet from the lateral edge of the patella to the iliotibial band.",
+   "path": "It may be tight and thick when the patella tilts to the lateral side. The borders here are approximate."
+  },
+  {
+   "k": "mret",
+   "en": "Medial patellar retinaculum",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "Fibrous sheet from the medial edge of the patella to the medial side of the femur and tibia. The medial patellofemoral ligament (MPFL) lies at its upper part, deep to the vastus medialis.",
+   "path": "The MPFL is the main restraint against lateral dislocation and is usually torn when the patella dislocates. It is not outlined separately here."
+  },
+  {
+   "k": "iom",
+   "en": "Interosseous membrane",
+   "sys": "Ligaments & retinacula",
+   "hu": "Thin dark line",
+   "tip": "A fibrous sheet between tibia and fibula. It separates the anterior from the deep posterior compartment of the leg.",
+   "path": "The anterior tibial vessels pass forward above its upper edge. Only the upper end is in these images, and it is drawn slightly too thick."
+  },
+  {
+   "k": "quad",
+   "en": "Quadriceps tendon, front layer (rectus femoris)",
+   "sys": "Tendons",
+   "hu": "Dark layers with thin bright lines between them",
+   "tip": "The front layer comes from the rectus femoris. The whole tendon joins the four parts of the quadriceps to the upper pole of the patella. Usually three layers are visible: rectus femoris in front, vastus medialis and lateralis in the middle, vastus intermedius behind.",
+   "path": "Thin lines of fat between the layers are normal. A partial tear interrupts one layer; a complete tear leaves a gap filled with fluid and lets the patella drop."
+  },
+  {
+   "k": "patl",
+   "en": "Patellar tendon (patellar ligament)",
+   "sys": "Tendons",
+   "hu": "Dark",
+   "tip": "Runs from the lower pole of the patella to the tibial tuberosity, in front of the infrapatellar fat pad.",
+   "path": "A slightly brighter spot at either end can be a normal effect of the angle to the magnetic field. Thickening at the lower pole suggests jumper’s knee."
+  },
+  {
+   "k": "bft",
+   "en": "Biceps femoris tendon",
+   "sys": "Tendons",
+   "hu": "Dark to intermediate, striped near the fibula",
+   "tip": "Reaches the head of the fibula, where it joins the LCL. Some fibers continue to the tibia.",
+   "path": "The common peroneal nerve runs along its medial edge. An avulsed tip of the fibula (arcuate sign) points to injury of the posterolateral corner."
+  },
+  {
+   "k": "smt",
+   "en": "Semimembranosus tendon",
+   "sys": "Tendons",
+   "hu": "Dark",
+   "tip": "A thick tendon that divides into several arms at the back and medial side of the tibia, just below the joint line.",
+   "path": "A Baker cyst reaches out between this tendon and the medial head of the gastrocnemius. The tendon lies in dark fat on this sequence, so its outline here is approximate."
+  },
+  {
+   "k": "stt",
+   "en": "Semitendinosus tendon",
+   "sys": "Tendons",
+   "hu": "Dark",
+   "tip": "A long, round tendon behind the semimembranosus. It goes round the medial side of the knee to the pes anserinus.",
+   "path": "It is a common graft for ACL reconstruction, so it may be missing after surgery. Only the upper part, where it stands out from the fat, is labeled."
+  },
+  {
+   "k": "grt",
+   "en": "Gracilis tendon",
+   "sys": "Tendons",
+   "hu": "Dark",
+   "tip": "A thin tendon between sartorius and semitendinosus on its way to the pes anserinus.",
+   "path": "Often taken together with the semitendinosus as a graft. Only a short part is labeled."
+  },
+  {
+   "k": "popt",
+   "en": "Popliteus tendon",
+   "sys": "Tendons",
+   "hu": "Dark to intermediate",
+   "tip": "Starts in a groove on the lateral femoral condyle below the LCL, enters the joint and passes behind the lateral meniscus to its muscle at the back of the tibia.",
+   "path": "Fluid around it where it passes the meniscus is normal and can look like a tear of the posterior horn. A tear of its muscle or tendon is part of a posterolateral corner injury."
+  },
+  {
+   "k": "popa",
+   "en": "Popliteal artery",
+   "sys": "Vessels",
+   "hu": "Varies with flow; here gray with a darker or brighter wall",
+   "tip": "Continues the femoral artery below the adductor hiatus. It is the deepest of the large structures in the popliteal fossa, close to the capsule of the joint.",
+   "path": "Its normal diameter is about 0.7–1.1 cm. Aneurysms are on both sides in about half of the patients. The artery is at risk in knee dislocation; use MR or CT angiography if in doubt."
+  },
+  {
+   "k": "popv",
+   "en": "Popliteal vein",
+   "sys": "Vessels",
+   "hu": "Varies with flow; here gray with a darker or brighter wall",
+   "tip": "Lies behind the artery, between it and the tibial nerve. In this knee it moves from the lateral side of the artery above to a place behind it at the joint.",
+   "path": "Doubling is a common variant. Lack of dark flow on MRI does not prove thrombosis; confirm with ultrasound. The label stops below the joint, where the vein divides into small branches."
+  },
+  {
+   "k": "ssv",
+   "en": "Small saphenous vein",
+   "sys": "Vessels",
+   "hu": "Bright, because flow is slow",
+   "tip": "Climbs in the midline of the calf in the groove between the two heads of the gastrocnemius, then dips through the fascia and joins the popliteal vein.",
+   "path": "The height of the junction varies a lot. The sural nerve runs beside it."
+  },
+  {
+   "k": "gsv",
+   "en": "Great saphenous vein",
+   "sys": "Vessels",
+   "hu": "Bright to intermediate",
+   "tip": "The long superficial vein of the lower limb. At the knee it lies in the subcutaneous fat on the back of the medial side, near the saphenous nerve.",
+   "path": "Look for wide or doubled veins in varicose disease. It was identified here by its position; the vein was not followed above or below the knee."
+  },
+  {
+   "k": "pasv",
+   "en": "Posterior accessory saphenous vein",
+   "sys": "Vessels",
+   "hu": "Bright, because flow is slow",
+   "tip": "A superficial vein behind the great saphenous vein that usually drains into it.",
+   "path": "Superficial veins vary greatly between people. The name is the most likely one from its position, not proven in this case."
+  },
+  {
+   "k": "slgv",
+   "en": "Superior lateral genicular vessels",
+   "sys": "Vessels",
+   "hu": "Bright, because flow is slow",
+   "tip": "Branches of the popliteal vessels that wind round the femur above the lateral condyle and join the network around the knee.",
+   "path": "Bright tubes in the fat above the condyle are normal. Only the clearly visible parts are labeled; artery and veins are not separated."
+  },
+  {
+   "k": "smgv",
+   "en": "Superior medial genicular vessels",
+   "sys": "Vessels",
+   "hu": "Bright, because flow is slow",
+   "tip": "Branches of the popliteal vessels that wind round the femur above the medial condyle, deep to the hamstring tendons.",
+   "path": "Only the clearly visible parts are labeled. The name is based on position."
+  },
+  {
+   "k": "mgv",
+   "en": "Middle genicular vessels",
+   "sys": "Vessels",
+   "hu": "Bright, winding tube",
+   "tip": "Leave the popliteal vessels behind the joint, pierce the posterior capsule and supply the cruciate ligaments.",
+   "path": "Do not mistake a bright vessel in the notch for fluid or a torn fiber."
+  },
+  {
+   "k": "tn",
+   "en": "Tibial nerve",
+   "sys": "Nerves",
+   "hu": "Intermediate, with fine bundles inside",
+   "tip": "The larger end branch of the sciatic nerve. It runs straight down the popliteal fossa behind the vein, so it is the most superficial of the three main structures.",
+   "path": "From back to front the order is nerve, vein, artery. Look for a ganglion or a nerve sheath tumor along it. The nerve is not labeled below the joint, where it cannot be separated from its muscular branches."
+  },
+  {
+   "k": "cpn",
+   "en": "Common peroneal nerve",
+   "sys": "Nerves",
+   "hu": "Intermediate, with fine bundles inside",
+   "tip": "The smaller end branch of the sciatic nerve. It follows the medial edge of the biceps femoris to the back of the fibular head and winds round the fibular neck.",
+   "path": "At the fibular neck it is easily damaged by fractures, casts or ganglia, which causes foot drop. Only the upper part, where it stands out from the fat, is labeled."
+  },
+  {
+   "k": "femur",
+   "en": "Femur",
+   "sys": "Bones",
+   "hu": "Dark on this sequence: water excitation removes the signal of fatty marrow, and cortical bone is dark on every sequence",
+   "tip": "The lower end of the thigh bone with its two condyles. The trochlea in front guides the patella; the epicondyles on the sides hold the LCL and the MCL; the adductor tubercle lies above the medial epicondyle.",
+   "path": "Islands of red marrow near the metaphysis are common and should stay less bright than fluid on fat-suppressed images. Bone bruises in the middle of the lateral condyle are typical of an ACL tear."
+  },
+  {
+   "k": "tibia",
+   "en": "Tibia",
+   "sys": "Bones",
+   "hu": "Dark on this sequence: water excitation removes the signal of fatty marrow, and cortical bone is dark on every sequence",
+   "tip": "The upper end of the shin bone with its two plateaus. The two spines between them separate the attachments of the cruciate ligaments. The patellar tendon ends on the tuberosity in front, the iliotibial band on the Gerdy tubercle at the front outer side.",
+   "path": "Most plateau fractures are on the lateral side. A bruise at the back edge of the lateral plateau is typical of an ACL tear."
+  },
+  {
+   "k": "fibh",
+   "en": "Fibula",
+   "sys": "Bones",
+   "hu": "Dark on this sequence: water excitation removes the signal of fatty marrow, and cortical bone is dark on every sequence",
+   "tip": "The head forms a small joint with the back of the lateral tibial condyle. The LCL and the biceps femoris attach to it. The common peroneal nerve winds round the neck below.",
+   "path": "Even a small avulsion of the head is important, because it points to injury of the posterolateral corner. With a fracture of the neck, check the ankle too (Maisonneuve fracture)."
+  },
+  {
+   "k": "patella",
+   "en": "Patella",
+   "sys": "Bones",
+   "hu": "Dark on this sequence: water excitation removes the signal of fatty marrow, and cortical bone is dark on every sequence",
+   "tip": "The largest sesamoid bone, inside the extensor mechanism. The quadriceps tendon attaches to its upper end (base), the patellar tendon to its lower end (apex). The apex is outside the joint.",
+   "path": "Bruises of the medial patella and the lateral femoral condyle together mean a recent lateral dislocation. A bipartite patella has its smooth line at the upper outer corner."
+  },
+  {
+   "k": "fabella",
+   "en": "Fabella (probable)",
+   "sys": "Bones",
+   "hu": "Dark",
+   "tip": "A sesamoid in the lateral head of the gastrocnemius, found in about a quarter of knees.",
+   "path": "Do not mistake it for a loose body. This one is about 4 mm wide and dark on all slices; it was identified by its position, without an X-ray."
+  },
+  {
+   "k": "vm",
+   "en": "Vastus medialis",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The inner part of the quadriceps. Its lowest, oblique fibers (VMO) reach the upper medial edge of the patella and lie on the MPFL.",
+   "path": "Edema at its lower edge is common after patellar dislocation."
+  },
+  {
+   "k": "vl",
+   "en": "Vastus lateralis",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The outer and largest part of the quadriceps. Only its lower end is in these images.",
+   "path": "It ends higher above the patella than the vastus medialis; this is normal."
+  },
+  {
+   "k": "vi",
+   "en": "Vastus intermedius",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The deepest part of the quadriceps, on the front of the femur. Only its lowest fibers are in these images.",
+   "path": "Fluid behind its tendon lies in the suprapatellar recess of the joint."
+  },
+  {
+   "k": "sart",
+   "en": "Sartorius",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "A long strap muscle that forms the medial border of the fossa region. It stays muscular below the joint and ends in the pes anserinus.",
+   "path": "The great saphenous vein and the saphenous nerve run close to it. Follow it down to find the pes anserinus."
+  },
+  {
+   "k": "grac",
+   "en": "Gracilis",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The most superficial adductor. At this level it is a small belly behind the sartorius that turns into a thin tendon.",
+   "path": "Order from front to back at the medial knee: sartorius, gracilis, semitendinosus."
+  },
+  {
+   "k": "am",
+   "en": "Adductor magnus",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Only its lowest fibers are visible here, near the tendon that goes to the adductor tubercle.",
+   "path": "The tubercle is a landmark for the femoral attachment of the MPFL."
+  },
+  {
+   "k": "sm",
+   "en": "Semimembranosus",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The large deep muscle at the inner back of the thigh. It forms the upper medial border of the popliteal fossa.",
+   "path": "In this person its belly is large and reaches low, almost to the condyles."
+  },
+  {
+   "k": "st",
+   "en": "Semitendinosus",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Lies on the back of the semimembranosus. At this level it is a thin crescent of muscle with a round tendon.",
+   "path": "Its long tendon explains the name. A cord-like tendon behind the semimembranosus is a good starting point for reading the back of the knee."
+  },
+  {
+   "k": "bfs",
+   "en": "Biceps femoris, short head",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Comes from the back of the femur and forms the upper lateral border of the popliteal fossa. It is supplied by the common peroneal nerve, the long head by the tibial nerve.",
+   "path": "A low or thick short head can narrow the space around the common peroneal nerve."
+  },
+  {
+   "k": "bfl",
+   "en": "Biceps femoris, long head",
+   "sys": "Thigh muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Lies on the back of the short head and changes into tendon above the knee.",
+   "path": "The line between the two heads is partly fused, so this border is approximate."
+  },
+  {
+   "k": "mg",
+   "en": "Gastrocnemius, medial head",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Comes from the back of the medial femoral condyle and forms the lower medial border of the popliteal fossa.",
+   "path": "A Baker cyst has its neck between this head and the semimembranosus. The lower end of this head is the typical site of a calf muscle tear (“tennis leg”)."
+  },
+  {
+   "k": "lg",
+   "en": "Gastrocnemius, lateral head",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Comes from the back of the lateral femoral condyle and forms the lower lateral border of the popliteal fossa. In this knee a large deep belly joins it in the calf without a visible border, so both share this label.",
+   "path": "It may contain a fabella. The deep belly may be an extra head or an unusually large plantaris; the images do not settle this. In the lowest slices the border to the soleus is hard to see."
+  },
+  {
+   "k": "sol",
+   "en": "Soleus",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Lies deep to the gastrocnemius. It comes from the back of the fibular head and from the soleal line of the tibia. In this knee its bulky belly bulges above the fibular head.",
+   "path": "The popliteal vessels and tibial nerve pass under its tendinous arch. The border to the gastrocnemius is approximate in the lower slices."
+  },
+  {
+   "k": "pop",
+   "en": "Popliteus",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "A flat triangle on the back of the upper tibia. Its tendon runs up through the joint to the lateral femoral condyle.",
+   "path": "It lies directly in front of the popliteal vessels. Edema at the muscle–tendon junction suggests a posterolateral corner injury."
+  },
+  {
+   "k": "tp",
+   "en": "Tibialis posterior",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The deepest muscle of the calf, between tibia and fibula. Only its upper end is visible.",
+   "path": "It belongs to the deep posterior compartment, which has to be checked in compartment syndrome."
+  },
+  {
+   "k": "ta",
+   "en": "Tibialis anterior",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "The largest muscle of the anterior compartment, on the lateral surface of the tibia.",
+   "path": "With injury of the common peroneal nerve, edema and later fat appear in this muscle. The border to the extensor digitorum longus is approximate."
+  },
+  {
+   "k": "edl",
+   "en": "Extensor digitorum longus",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Lies between the tibialis anterior and the peroneus longus and comes from the lateral tibial condyle and the fibula.",
+   "path": "Its upper end is fused with the tibialis anterior, so the border is approximate."
+  },
+  {
+   "k": "pl",
+   "en": "Peroneus (fibularis) longus",
+   "sys": "Leg muscles",
+   "hu": "Intermediate to bright, the reference tissue here (about 400)",
+   "tip": "Lies on the lateral side of the fibula. The common peroneal nerve passes under its origin at the fibular neck.",
+   "path": "Nerve compression in this short tunnel weakens lifting of the foot."
+  },
+  {
+   "k": "fluid",
+   "en": "Joint fluid, central and posterior",
+   "sys": "Joint fluid",
+   "hu": "The brightest tissue here",
+   "tip": "A little fluid in the recesses beside the condyles and around the popliteus tendon is normal. Some also lies under the medial head of the gastrocnemius.",
+   "path": "Judge an effusion in the suprapatellar recess. Fat in the fluid (a level in the recess) means a fracture that reaches the joint. Thin films of fluid between cartilage surfaces are not all labeled."
+  },
+  {
+   "k": "flat",
+   "en": "Joint fluid, lateral recess",
+   "sys": "Joint fluid",
+   "hu": "Very bright",
+   "tip": "Fluid in the recess beside the lateral femoral condyle, between bone and capsule.",
+   "path": "A small amount is normal. Loose bodies like to collect here."
+  },
+  {
+   "k": "fmed",
+   "en": "Joint fluid, medial recess",
+   "sys": "Joint fluid",
+   "hu": "Very bright",
+   "tip": "Fluid in the recess beside the medial femoral condyle and the patella.",
+   "path": "Look for a medial plica, a thin dark band in the fluid."
+  },
+  {
+   "k": "subg",
+   "en": "Medial subgastrocnemius bursa",
+   "sys": "Joint fluid",
+   "hu": "Very bright",
+   "tip": "Fluid between the origin of the medial gastrocnemius and the back of the femur. The bursa often connects with the joint.",
+   "path": "A Baker cyst forms when fluid from here passes between the medial gastrocnemius and the semimembranosus. A small amount, as here, is common."
+  },
+  {
+   "k": "dinf",
+   "en": "Deep infrapatellar bursa",
+   "sys": "Joint fluid",
+   "hu": "Bright",
+   "tip": "A small bursa between the lowest part of the patellar tendon and the tibia.",
+   "path": "A little fluid is normal. The label may include small vessels and synovium next to the bursa."
+  },
+  {
+   "k": "ptfj",
+   "en": "Proximal tibiofibular joint",
+   "sys": "Joint fluid",
+   "hu": "Bright: cartilage and a little fluid",
+   "tip": "The small joint between the fibular head and the back of the lateral tibial condyle. In some people it connects with the knee joint.",
+   "path": "A ganglion from this joint can press on the common peroneal nerve."
+  },
+  {
+   "k": "cpost",
+   "en": "Posterior joint capsule",
+   "sys": "Capsule & synovium",
+   "hu": "Intermediate band",
+   "tip": "Covers the back of both condyles and the back of the tibia. The oblique popliteal ligament and the origins of the gastrocnemius strengthen it.",
+   "path": "Rupture lets joint fluid leak behind the knee. The label is a layer of even thickness along the condyles, so it is approximate."
+  },
+  {
+   "k": "cmed",
+   "en": "Medial capsule and nearby soft tissue",
+   "sys": "Capsule & synovium",
+   "hu": "Mixed: dark fat with gray bands",
+   "tip": "The tissue between the medial condyle and the superficial fascia. It contains the deep layer of the MCL and, higher up, the MPFL.",
+   "path": "The deep layer of the MCL and the posterior oblique ligament cannot be separated on this scan, so they share this label."
+  },
+  {
+   "k": "clat",
+   "en": "Lateral capsule and nearby soft tissue",
+   "sys": "Capsule & synovium",
+   "hu": "Mixed: dark fat with gray bands",
+   "tip": "The tissue between the lateral condyle and the iliotibial band, with capsule, synovium and fat.",
+   "path": "Edema here after a twist, together with a Segond fracture, points to an ACL tear."
+  },
+  {
+   "k": "notchf",
+   "en": "Fat and synovium of the intercondylar notch",
+   "sys": "Capsule & synovium",
+   "hu": "Mixed: dark fat, gray synovium",
+   "tip": "Fills the space around the cruciate ligaments. The ligaments lie inside the capsule but outside the synovial cavity.",
+   "path": "Edema or a mass behind the ACL can be a ganglion. Scar in front of the ACL graft (cyclops lesion) blocks full extension."
+  },
+  {
+   "k": "hoffa",
+   "en": "Infrapatellar (Hoffa) fat pad",
+   "sys": "Fat & skin",
+   "hu": "Dark on this sequence, because water excitation removes fat signal",
+   "tip": "Fills the space between the patellar tendon, the femur and the tibia. It lies inside the capsule but outside the synovium.",
+   "path": "Bright, edematous areas suggest impingement or recent injury. Thin bright lines and clefts inside it are normal vessels and recesses."
+  },
+  {
+   "k": "prefem",
+   "en": "Prefemoral fat",
+   "sys": "Fat & skin",
+   "hu": "Mostly dark fat, with thin bright lines",
+   "tip": "Fat between the front of the femur and the suprapatellar recess.",
+   "path": "It helps to separate the recess from bone. Fluid belongs in front of this fat."
+  },
+  {
+   "k": "pfat",
+   "en": "Popliteal fat",
+   "sys": "Fat & skin",
+   "hu": "Dark on this sequence, because water excitation removes fat signal",
+   "tip": "Fat that surrounds the vessels and nerves behind the knee. It is wide in the popliteal fossa and narrow between the muscles.",
+   "path": "Search it for a Baker cyst, lymph nodes and masses. Its outer limits are partly straight cuts made for this atlas."
+  },
+  {
+   "k": "subq",
+   "en": "Subcutaneous tissue",
+   "sys": "Fat & skin",
+   "hu": "Fat is dark here, with bright lines of connective tissue and vessels",
+   "tip": "Fat between skin and fascia. In front of the patella it is thin and holds the prepatellar bursa.",
+   "path": "Fluid in front of the patella suggests prepatellar bursitis."
+  },
+  {
+   "k": "skin",
+   "en": "Skin",
+   "sys": "Fat & skin",
+   "hu": "Bright line at the surface",
+   "tip": "The outer layer. Its thickness here is drawn evenly and is only approximate.",
+   "path": "Skin next to the coil can look too bright; this is not disease."
+  },
+  {
+   "k": "pmfl",
+   "en": "Posterior meniscofemoral ligament (Wrisberg)",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "Runs from the posterior horn of the lateral meniscus, behind the PCL, up to the inner side of the medial femoral condyle. The ligament of Humphry is its partner in front of the PCL.",
+   "path": "Where it leaves the meniscus it can look like a tear of the posterior horn. Follow it on several slices. One MRI study found at least one of the two ligaments in 94% of knees."
+  },
+  {
+   "k": "tlig",
+   "en": "Transverse (intermeniscal) ligament",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "Joins the anterior horns of the two menisci across the front of the knee, behind the Hoffa fat pad. Not every knee has one.",
+   "path": "Where it meets the anterior horn of the lateral meniscus, the gap between them can look like a tear. The label is approximate."
+  },
+  {
+   "k": "mpfl",
+   "en": "Medial patellofemoral ligament (MPFL)",
+   "sys": "Ligaments & retinacula",
+   "hu": "Dark to intermediate",
+   "tip": "Runs from the femur near the adductor tubercle to the upper medial edge of the patella, deep to the oblique part of the vastus medialis.",
+   "path": "It is torn in most lateral dislocations of the patella. Follow it from the patella to the femur on axial slices. The label is approximate."
+  },
+  {
+   "k": "quadm",
+   "en": "Quadriceps tendon, middle layer (vastus medialis and lateralis)",
+   "sys": "Tendons",
+   "hu": "Dark, with a thin bright line on each side",
+   "tip": "The middle layer comes from the vastus medialis and vastus lateralis.",
+   "path": "Check each layer down to the patella. In a partial tear often only some layers are interrupted. The label is approximate."
+  },
+  {
+   "k": "quadd",
+   "en": "Quadriceps tendon, deep layer (vastus intermedius)",
+   "sys": "Tendons",
+   "hu": "Dark, next to bright synovium or fluid",
+   "tip": "The deepest layer comes from the vastus intermedius. The suprapatellar recess lies behind it.",
+   "path": "Do not mistake the fat pad between this layer and the patella for a tear. The label is approximate."
+  },
+  {
+   "k": "pes",
+   "en": "Pes anserinus",
+   "sys": "Tendons",
+   "hu": "Dark",
+   "tip": "The joined tendons of the sartorius, gracilis and semitendinosus. They reach the inner front side of the tibia, over the lower part of the superficial MCL.",
+   "path": "Fluid between these tendons and the MCL suggests pes anserinus bursitis. The label is approximate."
+  },
+  {
+   "k": "smi",
+   "en": "Semimembranosus, inner tendon fibers",
+   "sys": "Tendons",
+   "hu": "Thin dark lines inside the brighter muscle",
+   "tip": "Tendon fibers inside the muscle belly. The muscle fibers attach to them.",
+   "path": "Strains usually start where muscle fibers meet tendon, so look for edema along these lines."
+  },
+  {
+   "k": "mgi",
+   "en": "Gastrocnemius, medial head, inner tendon fibers",
+   "sys": "Tendons",
+   "hu": "Thin dark lines inside the brighter muscle",
+   "tip": "Tendon fibers inside the medial head.",
+   "path": "Edema along these lines suggests a strain."
+  },
+  {
+   "k": "lgi",
+   "en": "Gastrocnemius, lateral head, inner tendon fibers",
+   "sys": "Tendons",
+   "hu": "Thin dark lines inside the brighter muscle",
+   "tip": "Tendon fibers inside the lateral head.",
+   "path": "Edema along these lines suggests a strain."
+  },
+  {
+   "k": "popi",
+   "en": "Popliteus, inner tendon fibers",
+   "sys": "Tendons",
+   "hu": "Thin dark lines inside the brighter muscle",
+   "tip": "Tendon fibers inside the popliteus. They lead up to its tendon.",
+   "path": "Injuries of the popliteus are more common in the muscle than in the tendon."
+  },
+  {
+   "k": "soli",
+   "en": "Soleus, inner tendon fibers",
+   "sys": "Tendons",
+   "hu": "Thin dark lines inside the brighter muscle",
+   "tip": "Tendon sheets inside the soleus.",
+   "path": "Soleus strains often follow these sheets and are easy to miss on clinical examination."
+  },
+  {
+   "k": "ata",
+   "en": "Anterior tibial artery",
+   "sys": "Vessels",
+   "hu": "Varies with flow; here gray with a darker or brighter wall",
+   "tip": "The first branch of the popliteal artery. It passes forward between tibia and fibula above the interosseous membrane.",
+   "path": "In some people it starts higher and runs in front of the popliteus, which matters before surgery on the tibia. The label is approximate."
+  },
+  {
+   "k": "tpt",
+   "en": "Tibioperoneal trunk",
+   "sys": "Vessels",
+   "hu": "Varies with flow; here gray with a darker or brighter wall",
+   "tip": "The continuation of the popliteal artery below the origin of the anterior tibial artery. It divides into the posterior tibial and fibular arteries.",
+   "path": "Its upper limit depends on the anterior tibial artery, whose origin is approximate here."
+  },
+  {
+   "k": "ilgv",
+   "en": "Inferior lateral genicular vessels",
+   "sys": "Vessels",
+   "hu": "Small bright dots and lines",
+   "tip": "Run round the lateral side of the knee beside the lateral meniscus.",
+   "path": "Next to the anterior horn, these vessels can look like a meniscal tear. Only part of their course is labeled."
+  },
+  {
+   "k": "surv",
+   "en": "Sural vessels",
+   "sys": "Vessels",
+   "hu": "Bright spots between the heads of the gastrocnemius",
+   "tip": "Supply the gastrocnemius. They leave the popliteal vessels near the joint line.",
+   "path": "They can be the source of blood supply for muscle flaps. The label marks the bright parts only."
+  },
+  {
+   "k": "hofv",
+   "en": "Vessels of the Hoffa fat pad",
+   "sys": "Vessels",
+   "hu": "Small bright dots",
+   "tip": "Small vessels inside the fat pad.",
+   "path": "They are normal. Edema is a wider, less sharp area."
+  },
+  {
+   "k": "sprec",
+   "en": "Suprapatellar recess",
+   "sys": "Joint fluid",
+   "hu": "Bright where it holds fluid; here a thin, nearly empty layer",
+   "tip": "The part of the joint cavity above the patella, between the quadriceps tendon and the prefemoral fat.",
+   "path": "Fluid collects here first. A fluid level of fat and blood means a fracture inside the joint."
+  },
+  {
+   "k": "spopr",
+   "en": "Subpopliteal recess",
+   "sys": "Joint fluid",
+   "hu": "Bright fluid",
+   "tip": "A pocket of the joint beside the popliteus tendon, behind the lateral tibial condyle. It can reach the proximal tibiofibular joint.",
+   "path": "Fluid here is common and is not a tear. Loose bodies can hide in it."
+  },
+  {
+   "k": "hofc",
+   "en": "Cleft of the Hoffa fat pad",
+   "sys": "Joint fluid",
+   "hu": "Thin bright line in dark fat",
+   "tip": "A narrow pocket of the joint that runs forward into the fat pad.",
+   "path": "It is a normal finding and should not be taken for a cyst or a tear."
+  },
+  {
+   "k": "dfas",
+   "en": "Deep fascia of thigh and leg",
+   "sys": "Capsule & synovium",
+   "hu": "Thin gray line between subcutaneous fat and the deeper tissue",
+   "tip": "Surrounds the muscles. In the thigh it is called the fascia lata, below the knee the crural fascia.",
+   "path": "Fluid along it can follow injury, a ruptured Baker cyst or infection. The label is a layer of even thickness."
+  },
+  {
+   "k": "lims",
+   "en": "Lateral intermuscular septum",
+   "sys": "Capsule & synovium",
+   "hu": "Thin gray line in dark fat",
+   "tip": "Separates the vastus lateralis from the short head of the biceps femoris and attaches to the back of the femur.",
+   "path": "It helps to assign a mass to the front or back compartment. The label is approximate."
+  },
+  {
+   "k": "qfp",
+   "en": "Quadriceps fat pad",
+   "sys": "Fat & skin",
+   "hu": "Dark on this sequence, because water excitation removes fat signal",
+   "tip": "A small fat triangle between the quadriceps tendon, the upper edge of the patella and the suprapatellar recess.",
+   "path": "Edema or enlargement is seen in 12–14% of knee MRI scans, and its link with pain is debated."
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="i18n/lang.js" data-dict="xray"></script>
+<title>X-ray anatomy</title>
+<meta name="description" content="Labeled X-ray anatomy, one body region at a time. Select a structure to see its outline and a teaching note, change the contrast, follow a reading order, or take a quiz. Dark viewer with a side panel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#eef3f9;--mut:#9aa8b8;--on:#0c1a2e;--sel:#a9cbff;--pn:#151b23;--in:#0a0e13;--hv:#263140;--ln:#2f3b4b;--ok:#7fdcae;--bad:#ff958f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) 400px;grid-template-areas:"top top" "view side"}
+button,a{font:inherit;color:inherit}
+button{border:0;background:var(--pn);min-height:44px;padding:0 14px;border-radius:12px;cursor:pointer}
+button:hover{background:var(--hv)}
+:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+[aria-pressed=true],[aria-current=page]{background:var(--sel)!important;color:var(--on)!important}
+[hidden]{display:none!important}
+header{grid-area:top;display:flex;align-items:center;gap:10px 24px;padding:10px 16px;flex-wrap:wrap}
+h1{font-size:20px;font-weight:600;margin:0;line-height:1.2}
+.set{display:flex;background:var(--pn);border-radius:12px}
+.set button{background:none}
+.set button:hover,.set a:hover{background:var(--hv)}
+.set a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;color:var(--mut);text-decoration:none}
+#view{grid-area:view;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:0 0 12px 16px;gap:10px}
+.bar{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center}
+#pane{position:relative;background:#000;border:1px solid var(--ln);border-radius:14px;overflow:hidden;touch-action:none}
+#pane canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+#pane i{position:absolute;font-style:normal;font-weight:600;top:10px;color:#c4cfdb;pointer-events:none;text-shadow:0 0 4px #000,0 0 4px #000}
+#sl{left:14px}#sr{right:14px}#st,#sb{left:50%;transform:translateX(-50%)}#pane #sb{top:auto;bottom:8px}
+#load{position:absolute;inset:0;display:grid;place-content:center;color:var(--mut);text-align:center;padding:20px;pointer-events:none}
+.tone{display:flex;align-items:center;gap:8px;flex:1 1 200px;max-width:340px;color:var(--mut);font-size:15px}
+input[type=range]{flex:1;height:44px;margin:0;accent-color:var(--sel);background:none}
+aside{grid-area:side;overflow-y:auto;padding:0 18px 20px 20px;overscroll-behavior:contain}
+h2{font-size:24px;line-height:1.15;font-weight:600;margin:4px 0 6px}
+h3{font-size:17px;font-weight:600;margin:24px 0 8px}
+aside p{margin:0 0 12px}
+.mut{color:var(--mut);font-size:15px}
+#card{background:var(--pn);border-radius:14px;padding:14px 16px;margin:0 0 16px}
+#card h2{font-size:20px;margin:0 0 6px}
+#card p{margin:0}
+#card>button{margin:12px 8px 0 0;background:var(--hv)}#card #ans button{background:var(--hv)}#card>.go{background:var(--sel)}
+.list{display:flex;flex-wrap:wrap;gap:6px}
+.list button{text-align:left;padding:8px 14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--c)}
+ol{margin:0;padding:0;list-style:none;display:grid;gap:6px;counter-reset:s}
+ol button{width:100%;text-align:left;padding:10px 14px;display:block;counter-increment:s}
+ol button::before{content:counter(s) ". "}
+ol div{padding:8px 14px 10px;font-size:15px}
+#ans{display:grid;gap:6px}
+#ans button{text-align:left;padding:8px 14px}
+#card #ans .ok{background:#163b2b;color:var(--ok)}
+#card #ans .bad{background:#43201f;color:var(--bad)}
+.go{background:var(--sel);color:var(--on);font-weight:600;padding:0 20px;margin-top:12px}
+.go:hover{background:#c5dcff}
+.foot{border-top:1px solid var(--ln);margin-top:26px;padding-top:14px;font-size:14px;color:var(--mut)}
+.foot a{color:var(--sel)}
+@media(max-width:1100px){body{grid-template-columns:minmax(0,1fr) 330px}}
+@media(max-width:860px){
+ html,body{height:auto}
+ body{display:block}
+ header{padding:10px 12px;gap:8px}
+ #view{padding:0 12px 10px;display:block}
+ #view>*{margin-bottom:10px}
+ #pane{height:min(100vw,64vh)}
+ .bar{gap:8px}
+ .set button{padding:0 12px;white-space:nowrap}
+ .set{flex-wrap:wrap}
+ aside{overflow:visible;padding:4px 16px 28px}
+}
+</style>
+</head>
+<body>
+<header><h1>X-ray</h1><nav class="set" id="mod" aria-label="Type of scan"><a href="#chest-pa" aria-current="page">X-ray</a><a href="atlas.html#head">CT</a><a href="atlas.html#brain">MRI</a></nav><div class="set" id="regions" role="group" aria-label="Body region"></div><div class="set" id="views" role="group" aria-label="View"></div></header>
+<main id="view">
+<div class="bar">
+<div class="set" id="lab" role="group" aria-label="Labels"><button data-l="off">No labels</button><button data-l="key">Main</button><button data-l="all">All</button></div>
+<button id="quiz" aria-pressed="false">Quiz</button>
+<button id="fit">Reset view</button>
+</div>
+<div id="pane"><canvas tabindex="0" aria-label="X-ray image. Select a structure on the image or in the list. Use plus and minus to zoom and the arrow keys to move."></canvas><i id="sl"></i><i id="sr"></i><i id="st"></i><i id="sb"></i><div id="load">Loading the X-ray</div></div>
+<div class="bar">
+<label class="tone">Brightness<input type="range" id="br" min="-50" max="50" value="0"></label>
+<label class="tone">Contrast<input type="range" id="co" min="-50" max="100" value="0"></label>
+<button id="det" aria-pressed="false">Fine detail</button>
+<button id="inv" aria-pressed="false">Invert</button>
+</div>
+</main>
+<aside id="side">
+<div id="card" aria-live="polite"></div>
+<section id="learn">
+<h2 id="ti"></h2><p id="ab"></p>
+<p class="mut" id="leg">Solid line: visible edge. Dashed line: no clear edge, so its course is an estimate. Dot: a region without a border of its own.</p>
+<h3>Reading order</h3><ol id="steps"></ol>
+<div id="lists"></div>
+</section>
+<div class="foot"><p id="src"></p><p><span id="rev"></span> For teaching only, not for diagnosis.</p></div>
+</aside>
+<script>
+window.Tr??=s=>s; // without i18n/lang.js the page is in English
+{
+const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e};
+// one line per body region. The address is xray.html#view, and the id of a view starts with the id of its region
+const REGIONS=[
+ {id:'chest',name:'Chest',file:'xray'},
+ {id:'breast',name:'Breast',file:'breast'},
+ {id:'gi',name:'GI contrast',file:'gi'},
+];
+const TONE={bone:'#f2cf66',air:'#86dcae',heart:'#ff9d94',lung:'#cdb4ff'},SEL='#a9cbff',FONT='600 14px "Instrument Sans",system-ui,sans-serif';
+const cv=$('pane').querySelector('canvas'),cx=cv.getContext('2d'),oc=document.createElement('canvas'),clamp=(x,a,b)=>x<a?a:x>b?b:x;
+const store=new Map();
+const data=new Map();
+let D,vw,rg,level='key',sel=new Set(),step=-1,zoom=1,cen=[.5,.5],bright=0,con=0,det=false,inv=false,quiz=null,hits=[],raf=0,token=0,hover=null;
+const small=()=>cv.clientWidth<620,items=()=>vw.items,by=id=>vw.items.find(s=>s.id===id);
+
+// ---- outlines
+const curve=(p,a,b,shut)=>{const q=new Path2D(),n=p.length/2,at=i=>[p[2*(i%n)],p[2*(i%n)+1]],mid=(u,v)=>[(u[0]+v[0])/2,(u[1]+v[1])/2];
+ if(shut){q.moveTo(...mid(at(n-1),at(0)));for(let i=0;i<n;i++)q.quadraticCurveTo(...at(i),...mid(at(i),at(i+1)));q.closePath()}
+ else{q.moveTo(...at(a));for(let i=a+1;i<b-1;i++)q.quadraticCurveTo(...at(i),...mid(at(i),at(i+1)));q.lineTo(...at(b-1))}
+ return q};
+function prepare(s){
+ s.fill=[];s.solid=[];s.dash=[];s.area=0;
+ for(const h of s.paths){if(h.m)continue;const n=h.p.length/2,whole=h.s.length===1&&h.s[0][0]===0&&h.s[0][1]===n;
+  if(h.c){s.fill.push(curve(h.p,0,n,true));let a=0;for(let i=0;i<n;i++){const j=(i+1)%n;a+=h.p[2*i]*h.p[2*j+1]-h.p[2*j]*h.p[2*i+1]}s.area+=Math.abs(a)/2}
+  if(h.h)continue;
+  if(whole)s.solid.push(curve(h.p,0,n,h.c));
+  else{let from=0;for(const[a,b]of h.s){if(a>from)s.dash.push(curve(h.p,Math.max(from-1,0),Math.min(a+1,n)));s.solid.push(curve(h.p,a,b));from=b}
+   if(!h.s.length)s.dash.push(curve(h.p,0,n,h.c));else if(from<n)s.dash.push(curve(h.c?[...h.p,h.p[0],h.p[1]]:h.p,from-1,h.c?n+1:n))}}
+ const all=s.paths.flatMap(h=>h.p);let x0=1e9,x1=0,y0=1e9,y1=0;for(let i=0;i<all.length;i+=2){x0=Math.min(x0,all[i]);x1=Math.max(x1,all[i]);y0=Math.min(y0,all[i+1]);y1=Math.max(y1,all[i+1])}s.box=[x0,y0,x1,y1];
+}
+
+// ---- drawing
+function tone(){
+ const src=store.get(vw.id+(det?'-detail':''));if(!src)return;const[w,h]=vw.size;oc.width=w;oc.height=h;const x=oc.getContext('2d'),im=x.createImageData(w,h),px=new Uint32Array(im.data.buffer),L=new Uint32Array(256),k=con>=0?1+con/50:1+con/100;
+ for(let i=0;i<256;i++){let g=clamp(Math.round((i-128)*k+128+bright*2),0,255);if(inv)g=255-g;L[i]=0xff000000|g<<16|g<<8|g}
+ for(let i=0;i<px.length;i++)px[i]=L[src[i]];x.putImageData(im,0,0);draw()
+}
+function geo(){const w=cv.clientWidth,h=cv.clientHeight,[W,H]=vw.size,k=Math.min(w/W,h/H)*zoom;return{w,h,k,ox:w/2-cen[0]*W*k,oy:h/2-cen[1]*H*k}}
+const draw=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;paint()})};
+const shown=()=>quiz?[by(quiz.id)]:items().filter(s=>sel.has(s.id)||(step<0||!sel.size)&&(level==='all'||level==='key'&&s.key));
+function paint(){
+ if(!vw||!store.has(vw.id))return;const g=geo(),d=devicePixelRatio||1,W=Math.round(g.w*d),H=Math.round(g.h*d);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+ cx.setTransform(d,0,0,d,0,0);cx.fillStyle=inv?'#fff':'#000';cx.fillRect(0,0,g.w,g.h);cx.imageSmoothingQuality='high';cx.drawImage(oc,g.ox,g.oy,vw.size[0]*g.k,vw.size[1]*g.k);
+ const S=shown().sort((a,b)=>sel.has(a.id)-sel.has(b.id));
+ for(const s of S){const on=quiz||sel.has(s.id)||s===hover,c=on?SEL:TONE[s.group],dim=sel.size&&!on;
+  cx.setTransform(d*g.k,0,0,d*g.k,d*g.ox,d*g.oy);cx.lineJoin=cx.lineCap='round';cx.fillStyle=c;
+  if(on){cx.globalAlpha=.16;for(const q of s.fill)cx.fill(q)}
+  for(const[col,w,a]of[['#000',on?5:3.4,.55],[c,on?2.6:1.5,1]]){cx.strokeStyle=col;cx.lineWidth=w/g.k;cx.globalAlpha=dim?a*.45:a;cx.setLineDash([]);for(const q of s.solid)cx.stroke(q);cx.setLineDash([7/g.k,6/g.k]);for(const q of s.dash)cx.stroke(q)}
+  cx.setLineDash([]);for(const h of s.paths)if(h.m){cx.beginPath();cx.arc(h.p[0],h.p[1],(on?9:5)/g.k,0,7);cx.lineWidth=3/g.k;cx.strokeStyle='#000';cx.globalAlpha=dim?.3:.8;cx.stroke();cx.globalAlpha=dim?.45:1;cx.fill()}
+  cx.globalAlpha=1}
+ cx.setTransform(d,0,0,d,0,0);hits=[];if(!quiz)names(g,S)
+}
+// names stand in two columns beside the anatomy, each with a line to the outline. Numbers of ribs and vertebrae stand on the bones.
+function names(g,S){
+ cx.font=FONT;cx.textBaseline='middle';const side=[[],[]],tags=[],few=small(),need=S.filter(s=>!few||sel.has(s.id)),text=(t,x,y,on)=>{const w=cx.measureText(t).width;cx.fillStyle='rgba(0,0,0,.74)';cx.fillRect(x-5,y-11,w+10,22);cx.fillStyle=on?SEL:'#fff';cx.fillText(t,x,y);return[x-5,y-11,w+10,22]};
+ const scr=(x,y)=>[g.ox+x*g.k,g.oy+y*g.k],mid=vw.size[0]/2,pa=vw.id==='chest-pa',lat=!pa,half=vw.id==='chest-lat'?1120:mid;
+ for(const s of need){const on=sel.has(s.id);
+  if(s.tag){if(lat){const w=cx.measureText(Tr(s.short)).width,[x,y]=scr((s.box[0]+s.box[2])/2,(s.box[1]+s.box[3])/2);tags.push([s,x-w/2,y,on]);continue}const h=s.paths[0].p,L=s.id[0]==='l';let b=0;for(let i=0;i<h.length;i+=2)if(L?h[i]>h[b]:h[i]<h[b])b=i;const[x,y]=scr(h[b]+(L?-16:16),h[b+1]),w=cx.measureText(Tr(s.short)).width;tags.push([s,x-w/2,y,on]);continue}
+  let bx=(s.box[0]+s.box[2])/2,k=bx<half?0:1;if(pa&&Math.abs(bx-mid)<60)k=/^(sp_|carina|trachea)/.test(s.id)?+(s.id==='sp_t2'||s.id==='sp_t4'||s.id==='carina'):k;
+  // point nearest to the name column among the points inside the picture
+  let best=null;for(const h of s.paths)for(let i=0;i<h.p.length;i+=6){const[x,y]=scr(h.p[i],h.p[i+1]);if(x<6||x>g.w-6||y<6||y>g.h-6)continue;const v=k?-x:x;if(!best||v<best[2])best=[x,y,v]}
+  if(best)side[k].push({s,on,x:best[0],y:best[1]})}
+ const H=23;side.forEach((A,k)=>{const top=44,bot=g.h-16,max=Math.floor((bot-top)/H)+1;if(A.length>max){A.sort((a,b)=>b.on-a.on||b.s.key-a.s.key);A.length=max}
+  A.sort((a,b)=>a.y-b.y);let y=top;for(const t of A){t.ty=Math.max(y,Math.min(t.y,bot));y=t.ty+H}for(let i=A.length-1,m=bot;i>=0;i--){A[i].ty=Math.min(A[i].ty,m);m=A[i].ty-H}
+  for(const t of A){const w=cx.measureText(Tr(t.s.short)).width,tx=k?g.w-12-w:12,ex=k?tx-6:tx+w+6,c=t.on?SEL:TONE[t.s.group];cx.globalAlpha=sel.size&&!t.on?.5:1;
+   for(const[q,l]of[['rgba(0,0,0,.7)',3.4],[c,1.2]]){cx.strokeStyle=q;cx.lineWidth=l;cx.beginPath();cx.moveTo(ex,t.ty);cx.lineTo(t.x,t.y);cx.stroke()}
+   cx.fillStyle=c;cx.beginPath();cx.arc(t.x,t.y,2.6,0,7);cx.fill();hits.push([t.s,...text(Tr(t.s.short),tx,t.ty,t.on)]);cx.globalAlpha=1}});
+ for(const[s,x,y,on]of tags){cx.globalAlpha=sel.size&&!on?.5:1;hits.unshift([s,...text(Tr(s.short),x,y,on)])}cx.globalAlpha=1
+}
+
+// ---- finding the structure under the pointer: a close line first, then the smallest area
+function under(x,y,r){
+ for(const[s,a,b,w,h]of hits)if(x>=a&&x<=a+w&&y>=b&&y<=b+h)return s;
+ const g=geo(),u=(x-g.ox)/g.k,v=(y-g.oy)/g.k,R=(r/g.k)**2;let near=null,nd=R,area=null;const pool=level==='off'?items():shown();
+ for(const s of pool)for(const h of s.paths){for(let i=0;i<h.p.length;i+=2){const e=(h.p[i]-u)**2+(h.p[i+1]-v)**2;if(e<nd){nd=e;near=s}}}
+ if(near)return near;
+ for(const s of pool)if(s.fill.length&&(!area||s.area<area.area)&&s.fill.some(q=>{cx.setTransform(1,0,0,1,0,0);return cx.isPointInPath(q,u,v)}))area=s;return area
+}
+
+// ---- side panel
+function card(){
+ const c=$('card');c.hidden=false;
+ if(quiz){c.replaceChildren(el('h2','Which structure is marked?'));const a=el('div');a.id='ans';quiz.opt.forEach(o=>{const b=el('button',o.name);if(quiz.done){b.disabled=true;b.className=o.id===quiz.id?'ok':o.id===quiz.done?'bad':''}else b.onclick=()=>answer(o.id);a.append(b)});c.append(a);
+  if(quiz.done){const p=el('p',(quiz.done===quiz.id?'Correct. ':`Not quite. The answer is ${by(quiz.id).name}. `)+by(quiz.id).note);p.style.marginTop='12px';c.append(p)}
+  const s=el('p',`${quiz.right} of ${quiz.n} correct`);s.className='mut';s.style.marginTop='12px';c.append(s);
+  if(quiz.done){const b=el('button','Next');b.className='go';b.onclick=ask;c.append(b)}return}
+ const one=sel.size===1&&by([...sel][0]);
+ if(!one){c.hidden=true;return}
+ const b=el('button','Clear selection'),z=el('button','Zoom to it');b.onclick=()=>{sel.clear();step=-1;refresh()};z.onclick=()=>focus(one);c.replaceChildren(el('h2',one.name),el('p',one.note),z,b)
+}
+function refresh(){
+ card();document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-pressed',sel.has(b.dataset.id)));
+ document.querySelectorAll('#lab button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===level));
+ [...$('steps').children].forEach((li,i)=>{li.firstChild.setAttribute('aria-expanded',i===step);li.firstChild.setAttribute('aria-pressed',i===step);li.lastChild.hidden=i!==step});
+ $('learn').hidden=!!quiz;$('quiz').setAttribute('aria-pressed',!!quiz);$('lab').style.opacity=quiz?.4:1;document.querySelectorAll('#lab button').forEach(b=>b.disabled=!!quiz);draw()
+}
+function pick(id,from){step=-1;const was=sel.has(id)&&sel.size===1;sel=new Set(was?[]:[id]);refresh();if(was)return;if(from==='list'&&innerWidth<=860)$('view').scrollIntoView({block:'start'});if(from!=='list'&&innerWidth>860)$('side').scrollTop=0;
+ if(from==='list'&&innerWidth>860)$('side').scrollTo({top:0});const s=by(id),g=geo(),x=g.ox+(s.box[0]+s.box[2])/2*g.k,y=g.oy+(s.box[1]+s.box[3])/2*g.k;if(x<0||x>g.w||y<0||y>g.h)focus(s)}
+function focus(s){const[W,H]=vw.size,[a,b,c,d]=s.box,base=Math.min(cv.clientWidth/W,cv.clientHeight/H);zoom=clamp(Math.min(cv.clientWidth/(c-a+260),cv.clientHeight/(d-b+260))/base,1,5);cen=[(a+c)/2/W,(b+d)/2/H];keep();draw()}
+function keep(){for(const i of[0,1]){const v=[cv.clientWidth,cv.clientHeight][i],n=vw.size[i]*geo().k,m=Math.min(.5,v/n/2);cen[i]=clamp(cen[i],m,1-m)}}
+function ask(){
+ const pool=items().filter(s=>s.id!==(quiz&&quiz.id)&&!(rg.id==='chest'&&s.id.startsWith('disc'))),t=pool[Math.random()*pool.length|0],same=pool.filter(s=>s!==t&&s.group===t.group&&!!s.tag===!!t.tag),rest=pool.filter(s=>s!==t&&!same.includes(s)),mix=a=>a.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(v=>v[1]);
+ // wrong answers for a rib are its neighbors, on either side
+ const near=t.tag?mix(same).sort((a,b)=>Math.abs(a.id.replace(/\D/g,'')-t.id.replace(/\D/g,''))-Math.abs(b.id.replace(/\D/g,'')-t.id.replace(/\D/g,''))):mix(same);
+ quiz={n:0,right:0,...quiz,id:t.id,done:null,opt:mix([t,...near.concat(mix(rest)).slice(0,3)])};sel.clear();step=-1;zoom=1;cen=[.5,.5];refresh()
+}
+function answer(id){quiz.done=id;quiz.n++;if(id===quiz.id)quiz.right++;refresh()}
+
+// ---- views
+async function load(name){
+ const b=await(await fetch(`data/xray/${name}.webp`).then(r=>{if(!r.ok)throw Error(name);return r})).blob(),im=await createImageBitmap(b),c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(im,0,0);const d=x.getImageData(0,0,c.width,c.height).data,g=new Uint8Array(d.length/4);for(let i=0;i<g.length;i++)g[i]=d[4*i];store.set(name,g)
+}
+async function pixels(){
+ const me=++token,name=vw.id+(det?'-detail':'');if(!store.has(name)){$('load').hidden=false;$('load').textContent='Loading the X-ray';try{await load(name)}catch(e){console.error(e);if(me===token)$('load').textContent='The X-ray could not be loaded. Reload the page to try again.';return}}
+ if(me===token){$('load').hidden=true;tone()}
+}
+function show(id){
+ vw=D.views.find(v=>v.id===id)||D.views[0];sel.clear();step=-1;quiz=null;zoom=1;cen=[.5,.5];hover=null;cx.clearRect(0,0,9999,9999);
+ [...$('views').children].forEach((b,i)=>b.setAttribute('aria-pressed',D.views[i]===vw));$('ti').textContent=vw.title;$('ab').textContent=vw.about;$('sl').textContent=vw.sides[0];$('sr').textContent=vw.sides[1];$('mod').firstChild.href='#'+vw.id;$('st').textContent=vw.ends?vw.ends[0]:'';$('sb').textContent=vw.ends?vw.ends[1]:'';$('src').innerHTML=vw.src||D.src;$('det').hidden=!vw.detail;if(!vw.detail){det=false;$('det').setAttribute('aria-pressed',false)}
+ $('steps').replaceChildren(...vw.steps.map(([t,x,ids],i)=>{const li=el('li'),b=el('button',t);b.onclick=()=>{const off=step===i;step=off?-1:i;sel=new Set(off?[]:ids.flatMap(q=>q==='@ribs'?items().filter(s=>s.tag).map(s=>s.id):[q]));refresh();if(!off&&innerWidth<=860&&ids.length)$('view').scrollIntoView({block:'start'})};li.append(b,el('div',x));return li}));
+ $('lists').replaceChildren(...D.groups.flatMap(([g,name])=>{const L=items().filter(s=>s.group===g);if(!L.length)return[];const h=el('h3'),dot=el('span'),box=el('div');dot.className='dot';dot.style.setProperty('--c',TONE[g]);h.append(dot,name);box.className='list';box.append(...L.map(s=>{const b=el('button',s.short);b.dataset.id=s.id;b.setAttribute('aria-label',s.name);b.onclick=()=>pick(s.id,'list');return b}));return[h,box]}));
+ refresh();pixels()
+}
+// ---- controls
+document.querySelectorAll('#lab button').forEach(b=>b.onclick=()=>{level=b.dataset.l;sel.clear();step=-1;refresh()});
+$('quiz').onclick=()=>{if(quiz){quiz=null;refresh()}else{ask();if(innerWidth>860)$('side').scrollTop=0}};
+$('fit').onclick=()=>{zoom=1;cen=[.5,.5];bright=con=0;$('br').value=$('co').value=0;inv=false;$('inv').setAttribute('aria-pressed',false);tone()};
+$('br').oninput=e=>{bright=+e.target.value;tone()};$('co').oninput=e=>{con=+e.target.value;tone()};
+$('inv').onclick=()=>{inv=!inv;$('inv').setAttribute('aria-pressed',inv);tone()};
+$('det').onclick=()=>{det=!det;$('det').setAttribute('aria-pressed',det);pixels()};
+{const pt=new Map();let moved=0,pinch=0;
+ const at=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+ const zoomAt=(f,x,y)=>{const a=geo(),u=(x-a.ox)/a.k,v=(y-a.oy)/a.k;zoom=clamp(zoom*f,1,8);const k=geo().k;cen=[(u-(x-a.w/2)/k)/vw.size[0],(v-(y-a.h/2)/k)/vw.size[1]];keep();draw()};
+ cv.addEventListener('wheel',e=>{if(!vw)return;e.preventDefault();zoomAt(Math.exp(-(e.deltaMode?e.deltaY*30:e.deltaY)*(e.ctrlKey?.01:.0016)),...at(e))},{passive:false});
+ cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,at(e));if(pt.size===1)moved=0;pinch=0});
+ cv.addEventListener('pointermove',e=>{if(!vw)return;const p=at(e),o=pt.get(e.pointerId);
+  if(!o){if(e.pointerType==='mouse'&&!quiz&&level!=='off'){const h=under(...p,8);cv.style.cursor=h?'pointer':'grab';if(h!==hover){hover=h;draw()}}return}
+  pt.set(e.pointerId,p);if(pt.size>1){const q=[...pt.values()],l=Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1]);if(pinch)zoomAt(l/pinch,(q[0][0]+q[1][0])/2,(q[0][1]+q[1][1])/2);pinch=l;moved=99;return}
+  const dx=p[0]-o[0],dy=p[1]-o[1];moved+=Math.abs(dx)+Math.abs(dy);if(moved>5){const k=geo().k;cen[0]-=dx/k/vw.size[0];cen[1]-=dy/k/vw.size[1];keep();draw()}});
+ const up=e=>{const was=pt.delete(e.pointerId);pinch=0;if(!was||moved>5||e.type!=='pointerup'||quiz||!vw)return;const s=under(...at(e),e.pointerType==='mouse'?9:16);if(s)pick(s.id,'map');else if(sel.size){sel.clear();step=-1;refresh()}};
+ cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);cv.addEventListener('pointerleave',()=>{if(hover){hover=null;draw()}});
+ cv.addEventListener('keydown',e=>{const m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(m){e.preventDefault();cen[0]+=m[0]*.06/zoom;cen[1]+=m[1]*.06/zoom;keep();draw()}else if(e.key==='+'||e.key==='=')zoomAt(1.25,cv.clientWidth/2,cv.clientHeight/2);else if(e.key==='-')zoomAt(.8,cv.clientWidth/2,cv.clientHeight/2)});
+}
+new ResizeObserver(draw).observe($('pane'));if(document.fonts)document.fonts.ready.then(draw);
+// ---- regions: each has a data file of its own, loaded when it is first opened
+const LEGEND=$('leg').textContent,regionOf=id=>REGIONS.find(r=>id.split('-')[0]===r.id)||REGIONS[0],title=document.title;
+let going=0;
+async function go(id){
+ const r=regionOf(id),me=++going;
+ if(!data.has(r.id)){const q=await fetch(`data/xray/${r.file}.json`);if(!q.ok)throw Error(r.file);const d=await q.json();d.views.forEach(v=>v.items.forEach(prepare));data.set(r.id,d)}
+ if(me!==going)return;
+ if(rg!==r){rg=r;D=data.get(r.id);D.groups.forEach(([g,,c])=>{if(c)TONE[g]=c});
+  document.querySelector('header h1').textContent=D.heading;document.title=title.replace('X-ray anatomy',D.page);
+  $('leg').textContent=D.legend||LEGEND;$('rev').textContent=D.reviewed?'Outlines and notes were prepared with AI and reviewed by a radiologist.':'Outlines and notes were prepared with AI and have not yet been reviewed by a radiologist.';
+  [...$('regions').children].forEach((b,i)=>b.setAttribute('aria-pressed',REGIONS[i]===r));
+  $('views').replaceChildren(...D.views.map(v=>{const b=el('button',v.name);b.onclick=()=>{if(v!==vw){history.replaceState(null,'','#'+v.id);show(v.id)}};return b}))}
+ show(id)
+}
+const fail=e=>{console.error(e);$('load').hidden=false;$('load').textContent='The X-ray could not be loaded. Reload the page to try again.'};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&(!vw||h!==vw.id))go(h).catch(fail)});
+$('regions').hidden=REGIONS.length<2;
+$('regions').append(...REGIONS.map(r=>{const b=el('button',r.name);b.onclick=()=>{if(r!==rg){history.replaceState(null,'','#'+r.id);go(r.id).catch(fail)}};return b}));
+go(location.hash.slice(1)).catch(fail)
+}
+</script>
+</body>
+</html>

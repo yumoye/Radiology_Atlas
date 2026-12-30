@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="i18n/lang.js"></script>
+<title>Fracture X-rays</title>
+<meta name="description" content="Teaching cases of common fractures on X-ray, in English and Chinese. Each case shows two films, with normal films beside them. Read the films first, then show the marked fracture lines, findings, pitfalls and a question. Dark film viewer with two panes and a side panel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#eef3f9;--mut:#9aa8b8;--on:#0c1a2e;--sel:#a9cbff;--pn:#151b23;--hv:#263140;--ln:#2f3b4b;--ok:#7fdcae;--bad:#ff958f;--fx:#ffd65a;--font:"Instrument Sans","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font);display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) 400px;grid-template-areas:"top top" "view side"}
+html:lang(zh) body{line-height:1.65}
+button,a{font:inherit;color:inherit}
+button{border:0;background:var(--pn);min-height:44px;padding:0 14px;border-radius:12px;cursor:pointer}
+button:hover{background:var(--hv)}
+:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+[aria-pressed=true],[aria-current=true]{background:var(--sel)!important;color:var(--on)}
+[hidden]{display:none!important}
+header{grid-area:top;display:flex;align-items:center;gap:10px 24px;padding:10px 16px}
+h1{font-size:20px;font-weight:600;margin:0;line-height:1.2;flex:none}
+#list{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:3px}
+#list button{flex:none}
+header>button{flex:none}
+#view{grid-area:view;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:0 0 12px 16px;gap:10px}
+.bar{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center}
+.set{display:flex;background:var(--pn);border-radius:12px}
+.set button{background:none}
+.set button:hover{background:var(--hv)}
+#panes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pane{position:relative;background:#000;border:1px solid var(--ln);border-radius:14px;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.pane img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;pointer-events:none;-webkit-user-drag:none}
+.pane svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pane p{position:absolute;margin:0;left:14px;top:10px;right:14px;pointer-events:none;text-shadow:0 0 4px #000,0 0 4px #000,0 0 8px #000;line-height:1.3;font-weight:600}
+.pane small{display:block;font-size:14px;font-weight:400;color:#c4cfdb}
+.pane i{position:absolute;font-style:normal;font-size:14px;color:#c4cfdb;pointer-events:none;text-shadow:0 0 4px #000,0 0 4px #000}
+.pane .l{left:12px;bottom:10px}.pane .r{right:12px;bottom:10px}
+.pane.tb .l{left:0;right:0;text-align:center;bottom:auto;top:10px}.pane.tb .r{left:0;right:0;text-align:center}
+svg path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg text{font:600 15px var(--font);paint-order:stroke;stroke:#000;stroke-width:4px;stroke-linejoin:round}
+.tone{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap}
+.tone label{display:flex;align-items:center;gap:10px;flex:1 1 190px;max-width:320px;font-size:15px;color:var(--mut);white-space:nowrap}
+input[type=range]{flex:1;height:44px;margin:0;accent-color:var(--sel);background:none}
+aside{grid-area:side;overflow-y:auto;padding:0 18px 20px 20px;overscroll-behavior:contain}
+h2{font-size:24px;line-height:1.2;font-weight:600;margin:4px 0 6px}
+h3{font-size:17px;font-weight:600;margin:26px 0 8px}
+aside p{margin:0 0 12px}
+.mut{color:var(--mut);font-size:15px}
+.go{background:var(--sel);color:var(--on);font-weight:600;padding:0 20px}
+.go:hover{background:#c5dcff}
+#find{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+#find button{width:100%;text-align:left;padding:10px 14px;display:block}
+#find div{padding:8px 14px 10px;font-size:15px}
+aside ul.txt{margin:0;padding-left:18px;display:grid;gap:8px}
+#ans{display:grid;gap:6px}
+#ans button{text-align:left;padding:8px 14px}
+#ans .ok{background:#163b2b;color:var(--ok)}
+#ans .bad{background:#43201f;color:var(--bad)}
+.foot{border-top:1px solid var(--ln);margin-top:26px;padding-top:14px;font-size:14px;color:var(--mut)}
+.foot a,.refs a{color:var(--sel)}
+.refs{font-size:15px}
+@media(max-width:1100px){body{grid-template-columns:minmax(0,1fr) 330px}}
+@media(max-width:860px){
+ html,body{height:auto}
+ body{display:block}
+ header{padding:10px 12px;gap:8px;flex-wrap:wrap}
+ h1{flex:1}
+ #list{order:3;flex:none;width:100%}
+ #view{padding:0 12px 10px;display:block}
+ #view>*{margin-bottom:10px}
+ #panes{gap:6px}
+ .pane{height:min(78vw,56vh);touch-action:pan-y}
+ .pane.in{touch-action:none}
+ .pane small{font-size:13px}
+ .bar,.tone{gap:8px}
+ .set button{padding:0 9px;font-size:15px;white-space:nowrap}
+ aside{overflow:visible;padding:4px 16px 28px}
+}
+</style>
+</head>
+<body>
+<header><h1 data-t="title"></h1><nav id="list"></nav></header>
+<main id="view">
+<div class="bar"><div class="set" id="modes" role="group"></div><button id="fit" data-t="reset"></button></div>
+<div id="panes">
+<div class="pane" tabindex="0"><img alt=""><svg aria-hidden="true"></svg><p><span></span><small></small></p><i class="l"></i><i class="r"></i></div>
+<div class="pane" tabindex="0"><img alt=""><svg aria-hidden="true"></svg><p><span></span><small></small></p><i class="l"></i><i class="r"></i></div>
+</div>
+<div class="tone">
+<label><span data-t="bright"></span><input type="range" id="bri" min="50" max="250" value="100"></label>
+<label><span data-t="contrast"></span><input type="range" id="con" min="50" max="250" value="100"></label>
+<button id="inv" aria-pressed="false" data-t="invert"></button>
+</div>
+</main>
+<aside>
+<h2 id="ti"></h2><p class="mut" id="who"></p>
+<section id="ask"><p id="prompt"></p><button class="go" id="show" data-t="show"></button></section>
+<section id="full" hidden>
+<p id="dx"></p>
+<h3 data-t="find"></h3><p class="mut" data-t="findhow"></p><ul id="find"></ul>
+<h3 data-t="know"></h3><ul class="txt" id="pts"></ul>
+<h3 data-t="pit"></h3><ul class="txt" id="pit"></ul>
+<h3 data-t="quiz"></h3><p id="qq"></p><div id="ans"></div><p id="why" aria-live="polite" hidden style="margin-top:12px"></p>
+<h3 data-t="read"></h3><ul class="txt refs" id="refs"></ul>
+<p style="margin-top:20px"><button id="hide" data-t="hide"></button></p>
+</section>
+<div class="foot"><p id="src"></p><p id="rev"></p></div>
+</aside>
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;return e};
+const svg=(t,o)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in o)e.setAttribute(k,o[k]);return e};
+const site=document.title.split(' – ')[1],DEF='en',DIR='data/fractures/';
+const UI={
+ en:{title:'Fracture X-rays',reset:'Reset view',bright:'Brightness',contrast:'Contrast',invert:'Invert',show:'Show the findings',hide:'Hide the findings',find:'Findings',know:'What to know',pit:'Pitfalls and look-alikes',quiz:'Check yourself',read:'Reading',
+  findhow:'Select one to go to it. Solid lines lie on a visible edge or line, dashed lines are aids for measuring, and arrows point at a structure.',both:'Both views',plus:' + normal',normal:'Normal',cases:'Cases',home:'Home',credits:'Sources, licenses and citations',compare:'Films',other:'中文',
+  use:'Scroll or pinch to zoom, drag to move, double-click to reset.',fail:'The films could not be loaded. Reload the page to try again.',
+  src:(a,b)=>['Films: ',a,` by Abedeen and colleagues, `,b,'. Changes: cropped, clinic marks in the margin removed, one film brightened, some normal films mirrored.'],
+  nums:(c,n)=>` File numbers: ${c}; normal: ${n}. The dataset labels the normal films as not fractured. It does not state exact ages or link the views of a patient; here the two views were matched by file number and appearance.`,
+  rev:['Marks and texts were written by an AI model and have not been checked by a radiologist yet. For teaching only, not for diagnosis.','Marks and texts were prepared with AI and reviewed by a radiologist. For teaching only, not for diagnosis.']},
+ zh:{title:'骨折 X 光病例',reset:'还原视图',bright:'亮度',contrast:'对比度',invert:'反相',show:'显示征象',hide:'隐藏征象',find:'影像征象',know:'要点',pit:'易错点与鉴别',quiz:'自测',read:'参考文献',
+  findhow:'点击一项可定位。实线画在能看到的边缘或骨折线上，虚线是测量用的辅助线，箭头指向结构。',both:'两个投照位',plus:' + 正常',normal:'正常',cases:'病例',home:'首页',credits:'来源、许可与引用',compare:'显示的片子',other:'EN',
+  use:'滚轮或双指缩放，拖动平移，双击还原。',fail:'图像没有加载成功，请刷新页面重试。',
+  src:(a,b)=>['图像来源：',a,'，Abedeen 等，',b,'。修改：裁剪，去除片边的诊所标记，一张调亮，部分正常片左右翻转。'],
+  nums:(c,n)=>`文件编号：${c}；正常片：${n}。正常片在数据集中标为无骨折。数据集没有给出具体年龄，也没有注明哪些片子属于同一患者，这里按编号相邻和影像表现配对。`,
+  rev:['标注和文字由 AI 模型完成，尚未经放射科医生审核。仅供教学，不用于诊断。','标注和文字由 AI 制作，并由放射科医生审阅。仅供教学，不用于诊断。']}};
+// the language comes from i18n/lang.js, which also adds the switch; without that file the page has its own
+let own=!window.LANG,lang=window.LANG;
+if(own){const q=new URLSearchParams(location.search).get('lang');let k;try{k=localStorage.getItem('lang')}catch{}lang=[q,k].find(x=>UI[x])||DEF;if(UI[q])try{localStorage.setItem('lang',q)}catch{}}
+const T=o=>o[lang]??o.en,U=()=>UI[lang]||UI.en;
+let D,cs,mode='ab',open=false,sel=-1,picked=-1;
+const P=[...document.querySelectorAll('.pane')].map(e=>({el:e,im:e.querySelector('img'),sv:e.querySelector('svg'),t:e.querySelector('span'),s:e.querySelector('small'),l:e.querySelector('.l'),r:e.querySelector('.r'),z:1,cx:.5,cy:.5}));
+
+// ---- films. z is the zoom above "whole film visible", cx and cy the film point in the middle of the pane, from 0 to 1
+const geo=p=>{const W=p.el.clientWidth,H=p.el.clientHeight,[w,h]=p.f.size,s=Math.min(W/w,H/h)*p.z;return{W,H,w,h,s,x:W/2-p.cx*w*s,y:H/2-p.cy*h*s}};
+function place(p){
+ if(!p.f)return;
+ for(const[a,b]of[['cx',0],['cy',1]]){const g=geo(p),half=(b?g.H/g.h:g.W/g.w)/g.s/2;p[a]=half>=.5?.5:Math.min(1-half,Math.max(half,p[a]))}
+ const g=geo(p);
+ p.im.style.width=g.w+'px';p.im.style.transform=`translate(${g.x}px,${g.y}px) scale(${g.s})`;
+ p.el.classList.toggle('in',p.z>1.01);marks(p,g)
+}
+function zoom(p,f,x,y){
+ const g=geo(p),u=(x-g.x)/g.s/g.w,v=(y-g.y)/g.s/g.h;
+ p.z=Math.min(12,Math.max(1,p.z*f));const n=geo(p);
+ p.cx=u-(x-g.W/2)/n.s/n.w;p.cy=v-(y-g.H/2)/n.s/n.h;place(p)
+}
+const reset=()=>{for(const p of P){p.z=1;p.cx=p.cy=.5;place(p)}};
+
+// ---- marks, drawn in screen pixels so that lines and letters keep their size
+function marks(p,g){
+ p.sv.replaceChildren();if(!open||p.normal)return;
+ const at=q=>[g.x+q[0]*g.s,g.y+q[1]*g.s],small=g.W<430,L=[];
+ cs.find.forEach((f,i)=>{
+  const m=f.at[p.v];if(!m||(sel>=0&&sel!==i&&small))return;
+  const o=sel<0||sel===i?1:.35,G=svg('g',{opacity:o}),line=(pts,c,w,dash)=>{const d='M'+pts.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L');G.append(svg('path',{d,stroke:'#000','stroke-width':w+2,opacity:.55}));G.append(svg('path',{d,stroke:c,'stroke-width':w,...(dash?{'stroke-dasharray':'7 6'}:{})}))};
+  for(const l of m.l||[])line(l.map(at),'#ffd65a',2);
+  for(const l of m.d||[])line(l.map(at),'#a9cbff',2,true);
+  p.sv.append(G);
+  const c=m.l?'#ffd65a':m.d?'#a9cbff':'#fff',ends=m.p?[at(m.p)]:(m.l||m.d).flatMap(l=>[l[0],l[l.length>>1],l[l.length-1]]).map(at);
+  if(small&&sel!==i&&!m.p)return;
+  L.push({f,G,c,tip:!!m.p,ends,o,i})
+ });
+ const side=[[],[]];
+ for(const a of L){
+  const e=a.ends.filter(q=>q[0]>4&&q[0]<g.W-4&&q[1]>4&&q[1]<g.H-4);if(!e.length)continue;
+  a.e=e;const mx=e.reduce((s,q)=>s+q[0],0)/e.length;a.k=mx>g.W/2?1:0;a.y=e.reduce((s,q)=>s+q[1],0)/e.length;
+  a.t=svg('text',{x:0,y:0,fill:a.c});a.t.textContent=T(a.f.short);a.G.append(a.t);a.w=a.t.getComputedTextLength();a.t.remove();side[a.k].push(a)
+ }
+ while(Math.abs(side[0].length-side[1].length)>2){const k=side[0].length>side[1].length?0:1,b=side[k].sort((a,b)=>Math.abs(a.e[0][0]-g.W/2)-Math.abs(b.e[0][0]-g.W/2)).shift();side[b.k=1-k].push(b)}
+ side.forEach((A,k)=>{
+  // a label beside its own mark would cover it, so it moves up; on a small pane it goes to the edge of the film
+  for(const a of A){const x=a.e[0][0];a.over=a.tip&&(k?g.W-x:x)<a.w+44;if(small)a.y=a.y>120?0:g.H;else if(a.over)a.y-=38}
+  A.sort((a,b)=>a.y-b.y);const top=66,bot=g.H-44,gap=30;let y=top-gap;
+  for(const a of A)y=a.ly=Math.max(y+gap,a.y-14);
+  let lim=bot;for(let i=A.length;i--;){A[i].ly=Math.min(A[i].ly,lim);lim=A[i].ly-gap}
+  for(const a of A){
+   const showText=!small||sel===a.i,t=a.t,w=a.w;t.setAttribute('x',k?g.W-12:12);t.setAttribute('y',a.ly+5);t.setAttribute('text-anchor',k?'end':'start');
+   const s=showText?small||a.over?[k?g.W-12-w/2:12+w/2,a.ly+(a.e[0][1]>a.ly?12:-12)]:[k?g.W-18-w:18+w,a.ly]:[a.e[0][0]+(k?34:-34),a.e[0][1]-24];
+   const e=a.e.reduce((b,q)=>Math.hypot(q[0]-s[0],q[1]-s[1])<Math.hypot(b[0]-s[0],b[1]-s[1])?q:b),dx=e[0]-s[0],dy=e[1]-s[1],n=Math.hypot(dx,dy)||1,ux=dx/n,uy=dy/n;
+   const q=a.tip?e:[e[0]-ux*5,e[1]-uy*5];
+   if(n>16){
+    for(const[c,w]of[['#000',3.5],[a.c,a.tip?1.8:1.1]])a.G.append(svg('path',{d:`M${s}L${q}`,stroke:c,'stroke-width':w,opacity:c==='#000'?.5:a.tip?1:.75}));
+    if(a.tip)a.G.append(svg('path',{d:`M${[e[0]-ux*11-uy*5,e[1]-uy*11+ux*5]}L${e}L${[e[0]-ux*11+uy*5,e[1]-uy*11-ux*5]}`,stroke:a.c,'stroke-width':2.2}))
+   }
+   if(showText)a.G.append(t)
+  }
+ })
+}
+
+// ---- what is shown
+function films(){
+ const two=mode==='ab'?[['a'],['b']]:[[mode],[mode,1]];
+ P.forEach((p,i)=>{
+  const[v,n]=two[i],w=cs.views[v],f=n?w.normal:w;
+  p.v=v;p.normal=!!n;p.f=f;
+  if(p.key!==f.img){p.key=f.img;p.z=1;p.cx=p.cy=.5;p.im.style.visibility='hidden';p.im.onload=()=>{p.im.style.visibility=''};p.im.src=DIR+f.img+'.webp'}
+  p.t.textContent=n?U().normal:T(w.name);p.s.textContent=n?T(f.name):'';
+  p.l.textContent=T(w.l);p.r.textContent=T(w.r);p.el.classList.toggle('tb',!!w.tb);
+  p.el.setAttribute('aria-label',(n?U().normal+', ':'')+T(w.name)+'. '+U().use);
+  place(p)
+ });
+ for(const b of $('modes').children)b.setAttribute('aria-pressed',b.dataset.m===mode)
+}
+function modes(){
+ $('modes').replaceChildren(...['ab','a','b'].filter(m=>m==='ab'||cs.views[m].normal).map(m=>{const b=el('button',m==='ab'?U().both:T(cs.views[m].name)+U().plus);b.dataset.m=m;b.onclick=()=>{mode=m;films()};return b}))
+}
+function pick(i){
+ sel=sel===i?-1:i;
+ if(sel>=0){
+  const at=cs.find[i].at,v=Object.keys(at);
+  if(!v.some(k=>P.some(p=>!p.normal&&p.v===k)))mode='ab';
+  films();
+  for(const p of P)if(!p.normal&&at[p.v]){
+   const m=at[p.v],q=[...(m.p?[m.p]:[]),...(m.l||[]).flat(),...(m.d||[]).flat()],x=q.map(a=>a[0]),y=q.map(a=>a[1]),[w,h]=p.f.size;
+   const x0=Math.min(...x),x1=Math.max(...x),y0=Math.min(...y),y1=Math.max(...y);
+   p.z=1;const g=geo(p);p.z=Math.max(1,Math.min(2.4,.6*g.W/((x1-x0)*g.s+1),.6*g.H/((y1-y0)*g.s+1)));p.cx=(x0+x1)/2/w;p.cy=(y0+y1)/2/h;place(p)
+  }else{p.z=1;p.cx=p.cy=.5;place(p)}
+ }else reset();
+ finds()
+}
+function finds(){
+ $('find').replaceChildren(...cs.find.map((f,i)=>{const l=el('li'),b=el('button',T(f.name));b.setAttribute('aria-pressed',i===sel);b.onclick=()=>{pick(i);$('find').children[i].firstChild.focus({preventScroll:true})};l.append(b,el('div',T(f.text)));return l}))
+}
+function answers(){
+ const q=cs.q;$('qq').textContent=T(q.q);
+ $('ans').replaceChildren(...q.a.map((a,i)=>{const b=el('button',T(a));if(picked>=0)b.className=i===q.ok?'ok':i===picked?'bad':'';b.onclick=()=>{picked=i;answers()};return b}));
+ $('why').hidden=picked<0;$('why').textContent=T(q.why)
+}
+function link(t,u){const a=el('a',t);a.href=u;a.target='_blank';a.rel='noopener';return a}
+function side(){
+ $('ti').textContent=open?T(cs.title):T(cs.who);$('who').textContent=open?T(cs.who):'';$('who').hidden=!open;
+ $('prompt').textContent=T(cs.prompt);$('ask').hidden=open;$('full').hidden=!open;
+ $('dx').textContent=T(cs.dx);finds();answers();
+ for(const[i,k]of[['pts','points'],['pit','pit']])$(i).replaceChildren(...cs[k].map(x=>el('li',T(x))));
+ $('refs').replaceChildren(...cs.refs.map(r=>{const l=el('li');l.append(link(T(r.t),r.u));return l}));
+ const S=D.src,n=[];for(const v of'ab')if(cs.views[v].normal)n.push(cs.views[v].normal.file);
+ $('src').replaceChildren(...U().src(link(S.name,S.url),link(S.lic,S.licurl)),U().nums(cs.views.a.file+', '+cs.views.b.file,[...new Set(n)].join(', ')));
+ $('rev').textContent=U().rev[+D.reviewed]
+}
+function words(){
+ document.documentElement.lang=lang==='zh'?'zh-CN':'en';document.title=U().title+(site?' – '+(lang==='zh'?'AI 辅助放射影像图谱':site):'');
+ for(const e of document.querySelectorAll('[data-t]'))e.textContent=U()[e.dataset.t];
+ $('list').setAttribute('aria-label',U().cases);$('modes').setAttribute('aria-label',U().compare);
+ if(sw)sw.textContent=U().other
+}
+function list(){$('list').replaceChildren(...D.cases.map((c,i)=>{const b=el('button',T(c.short));b.setAttribute('aria-current',c===cs);b.onclick=()=>{location.hash=c.id};return b}))}
+function go(){
+ const c=D.cases.find(c=>c.id===location.hash.slice(1))||D.cases[0];
+ if(c!==cs){cs=c;mode='ab';open=false;sel=picked=-1;document.querySelector('aside').scrollTop=0}
+ list();$('list').querySelector('[aria-current=true]').scrollIntoView({inline:'center',block:'nearest'});modes();side();films();reset()
+}
+function reveal(o){open=o;sel=-1;side();films();reset();document.querySelector('aside').scrollTop=0}
+
+// ---- controls
+let sw;
+if(own){sw=el('button');sw.id='lang';sw.onclick=()=>{lang=lang==='zh'?'en':'zh';try{localStorage.setItem('lang',lang)}catch{}words();if(D){list();modes();side();films()}};document.querySelector('header').append(sw)}
+const tone=()=>{for(const p of P)p.im.style.filter=`brightness(${$('bri').value}%) contrast(${$('con').value}%)${$('inv').getAttribute('aria-pressed')==='true'?' invert(1)':''}`};
+$('bri').oninput=$('con').oninput=tone;
+$('inv').onclick=()=>{$('inv').setAttribute('aria-pressed',$('inv').getAttribute('aria-pressed')!=='true');tone()};
+$('fit').onclick=()=>{$('bri').value=$('con').value=100;$('inv').setAttribute('aria-pressed',false);tone();sel=-1;finds();reset()};
+$('show').onclick=()=>{reveal(true);$('ti').tabIndex=-1;$('ti').focus({preventScroll:true})};$('hide').onclick=()=>reveal(false);
+for(const p of P){
+ const on=new Map(),xy=e=>{const b=p.el.getBoundingClientRect();return[e.clientX-b.left-1,e.clientY-b.top-1]};
+ p.el.addEventListener('wheel',e=>{e.preventDefault();zoom(p,Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)),...xy(e))},{passive:false});
+ // on a phone one finger scrolls the page until the film is enlarged; two fingers always zoom
+ p.el.addEventListener('touchstart',e=>{if(e.touches.length>1)e.preventDefault()},{passive:false});
+ p.el.addEventListener('pointerdown',e=>{on.set(e.pointerId,xy(e));p.el.setPointerCapture(e.pointerId)});
+ p.el.addEventListener('pointermove',e=>{
+  const a=on.get(e.pointerId);if(!a)return;const b=xy(e);
+  if(on.size===1){const g=geo(p);p.cx-=(b[0]-a[0])/g.s/g.w;p.cy-=(b[1]-a[1])/g.s/g.h;on.set(e.pointerId,b);place(p)}
+  else if(on.size===2){const o=[...on].find(([k])=>k!==e.pointerId)[1],d=q=>Math.hypot(q[0]-o[0],q[1]-o[1])||1;on.set(e.pointerId,b);zoom(p,d(b)/d(a),(b[0]+o[0])/2,(b[1]+o[1])/2)}
+ });
+ for(const t of['pointerup','pointercancel'])p.el.addEventListener(t,e=>on.delete(e.pointerId));
+ p.el.addEventListener('dblclick',()=>{p.z=1;p.cx=p.cy=.5;place(p)});
+ p.el.addEventListener('keydown',e=>{
+  const g=p.f&&geo(p);if(!g)return;const k={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+  if(k){p.cx+=k[0]*50/g.s/g.w;p.cy+=k[1]*50/g.s/g.h;place(p)}else if(e.key==='+'||e.key==='=')zoom(p,1.25,g.W/2,g.H/2);else if(e.key==='-')zoom(p,.8,g.W/2,g.H/2);else return;e.preventDefault()
+ });
+ new ResizeObserver(()=>place(p)).observe(p.el)
+}
+words();
+addEventListener('hashchange',()=>D&&go());
+fetch(DIR+'fractures.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{D=d;go();document.fonts?.ready.then(()=>P.forEach(place))}).catch(e=>{console.error(e);$('ti').textContent=U().fail;$('ask').hidden=true})
+}
+</script>
+</body>
+</html>

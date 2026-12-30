@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="i18n/lang.js" data-dict="cases"></script>
+<title>Common CT cases</title>
+<meta name="description" content="A teaching library of common CT diagnoses in the chest, abdomen, head and neck. Each case is a full scan you scroll through beside a normal scan at the same level. Read it first, then show the outlined findings, notes, pitfalls and a question. Dark viewer with two image panes and a side panel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#eef3f9;--mut:#9aa8b8;--on:#0c1a2e;--sel:#a9cbff;--pn:#151b23;--in:#0a0e13;--hv:#263140;--ln:#2f3b4b;--ok:#7fdcae;--bad:#ff958f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) 400px;grid-template-areas:"top top" "view side"}
+button,a{font:inherit;color:inherit}
+button{border:0;background:var(--pn);min-height:44px;padding:0 14px;border-radius:12px;cursor:pointer}
+button:hover{background:var(--hv)}
+:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+[aria-pressed=true],[aria-current=true]{background:var(--sel)!important;color:var(--on)}
+[hidden]{display:none!important}
+header{grid-area:top;display:flex;align-items:center;gap:10px 24px;padding:10px 16px;flex-wrap:wrap}
+h1{font-size:20px;font-weight:600;margin:0;line-height:1.2}
+#list{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+#list button{flex:none}
+#view{grid-area:view;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:0 0 12px 16px;gap:10px}
+.bar{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center}
+.set{display:flex;background:var(--pn);border-radius:12px}
+.set button{background:none}
+.set button:hover{background:var(--hv)}
+#panes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pane{position:relative;background:#000;border:1px solid var(--ln);border-radius:14px;overflow:hidden;touch-action:none}
+.pane canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.pane p{position:absolute;margin:0;left:14px;top:10px;pointer-events:none;text-shadow:0 0 4px #000,0 0 4px #000;line-height:1.3;font-weight:600}
+.pane small{display:block;font-size:14px;font-weight:400;color:#c4cfdb}
+.pane i{position:absolute;font-style:normal;font-size:14px;color:#c4cfdb;pointer-events:none;text-shadow:0 0 4px #000}
+.pane .l{left:12px;bottom:10px}.pane .r{right:12px;bottom:10px}
+.pane .tip{left:0;right:0;text-align:center;bottom:10px;color:var(--sel);font-size:15px;font-weight:600}
+.load{position:absolute;inset:0;display:grid;place-content:center;gap:10px;text-align:center;color:var(--mut);pointer-events:none}
+.load b{display:block;width:180px;height:4px;border-radius:2px;background:var(--hv);overflow:hidden}
+.load b::after{content:"";display:block;height:100%;width:var(--p,0%);background:var(--sel)}
+#nav{display:flex;align-items:center;gap:8px}
+#nav button{width:48px;padding:0;font-size:22px}
+#nav output{min-width:92px;text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{flex:1;height:44px;margin:0;accent-color:var(--sel);background:none}
+aside{grid-area:side;overflow-y:auto;padding:0 18px 20px 20px;overscroll-behavior:contain}
+h2{font-size:24px;line-height:1.15;font-weight:600;margin:4px 0 6px}
+h3{font-size:17px;font-weight:600;margin:26px 0 8px}
+aside p{margin:0 0 12px}
+.mut{color:var(--mut);font-size:15px}
+.go{background:var(--sel);color:var(--on);font-weight:600;padding:0 20px}
+.go:hover{background:#c5dcff}
+#find{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+#find button{width:100%;text-align:left;padding:10px 14px;display:block}
+#find div{padding:8px 14px 10px;font-size:15px}
+#find div button{width:auto;display:inline-block;padding:0 14px;margin-top:8px;font-size:15px}
+aside ul.txt{margin:0;padding-left:18px;display:grid;gap:8px}
+#ans{display:grid;gap:6px}
+#ans button{text-align:left;padding:8px 14px}
+#ans .ok{background:#163b2b;color:var(--ok)}
+#ans .bad{background:#43201f;color:var(--bad)}
+.foot{border-top:1px solid var(--ln);margin-top:26px;padding-top:14px;font-size:14px;color:var(--mut)}
+.foot a,.refs a{color:var(--sel)}
+.refs{font-size:15px}
+@media(max-width:1100px){body{grid-template-columns:minmax(0,1fr) 330px}}
+@media(max-width:860px){
+ html,body{height:auto}
+ body{display:block}
+ header{padding:10px 12px;gap:8px}
+ #list{width:100%}
+ #view{padding:0 12px 10px;display:block}
+ #view>*{margin-bottom:10px}
+ #panes{grid-template-columns:1fr;gap:8px}
+ .pane{height:min(72vw,46vh)}
+ #panes.one .pane{height:min(80vw,60vh)}
+ .bar{gap:8px}
+ aside{overflow:visible;padding:4px 16px 28px}
+}
+#regs button{white-space:nowrap}@media(max-width:520px){#regs{flex-wrap:wrap}#regs button{padding-left:9px;padding-right:9px}}
+</style>
+</head>
+<body>
+<header><h1>Common CT cases</h1><div class="set" id="regs" role="group" aria-label="Body region"></div><nav id="list" aria-label="Cases"></nav></header>
+<main id="view">
+<div class="bar">
+<div class="set" id="planes" role="group" aria-label="Plane"><button data-p="0" aria-pressed="true">Axial</button><button data-p="1" aria-pressed="false">Coronal</button><button data-p="2" aria-pressed="false">Sagittal</button></div>
+<div class="set" id="wins" role="group" aria-label="Window"></div>
+<button id="cmp" aria-pressed="true">Normal beside</button>
+<button id="fit">Reset view</button>
+</div>
+<div id="panes">
+<div class="pane" id="A"><canvas tabindex="0" aria-label="Case scan. Scroll or use the arrow keys to change slice."></canvas><p><span></span><small></small></p><i class="l">R</i><i class="r">L</i><i class="tip"></i><div class="load"><span>Loading the scan</span><b></b></div></div>
+<div class="pane" id="B"><canvas tabindex="0" aria-label="Normal scan at the same level"></canvas><p><span></span><small></small></p><i class="l">R</i><i class="r">L</i><i class="tip"></i><div class="load"><span>Loading the normal scan</span><b></b></div></div>
+</div>
+<div id="nav"><button id="prev" aria-label="Previous slice">&#8249;</button><input type="range" id="sl" min="0" max="1" value="0" aria-label="Slice"><button id="next" aria-label="Next slice">&#8250;</button><output id="num"></output></div>
+</main>
+<aside id="side" aria-live="polite">
+<h2 id="ti"></h2><p class="mut" id="who"></p>
+<section id="ask"><p id="prompt"></p><button class="go" id="show">Show the findings</button></section>
+<section id="full" hidden>
+<p id="dx"></p>
+<h3>Findings</h3><p class="mut">Select one to go to it. The normal scan beside it moves to the same level.</p><ul id="find"></ul>
+<h3>What to know</h3><ul class="txt" id="pts"></ul>
+<h3>Pitfalls and look-alikes</h3><ul class="txt" id="pit"></ul>
+<h3>Check yourself</h3><p id="qq"></p><div id="ans"></div><p id="why" hidden style="margin-top:12px"></p>
+<h3>Reading</h3><ul class="txt refs" id="refs"></ul>
+<p style="margin-top:20px"><button id="hide">Hide the findings</button></p>
+</section>
+<div class="foot"><p id="src"></p><p><span id="rev"></span> For teaching only, not for diagnosis.</p></div>
+</aside>
+<script>
+window.Tr??=s=>s; // without i18n/lang.js the page is in English
+{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const WIN=[['Soft tissue',40,400],['CT angio',150,700],['Lung',-600,1500],['Bone',400,1800]];
+const TONE=['#f28b82','#86dcae','#f2cf66'],BONE='#a9cbff',FONT='600 15px "Instrument Sans",system-ui,sans-serif';
+const plane=['Axial','Coronal','Sagittal'];
+let D,rg,cs,NM,P=0,win=[40,400],pos=[0,0,0],open=false,sel=-1,zoom=1,pan=[0,0],focus=false,cmp=true,token=0;
+const A={el:$('A')},B={el:$('B')};
+for(const p of[A,B]){p.cv=p.el.querySelector('canvas');p.cx=p.cv.getContext('2d');p.oc=document.createElement('canvas');p.t=p.el.querySelector('p span');p.s=p.el.querySelector('small');p.tip=p.el.querySelector('.tip');p.ld=p.el.querySelector('.load')}
+
+// ---- loading: sheets of slices, stored without loss as image files
+async function pixels(url){
+ const r=await fetch(url);if(!r.ok)throw Error(url);
+ const b=await createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=document.createElement('canvas');
+ c.width=b.width;c.height=b.height;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(b,0,0);b.close();
+ return x.getImageData(0,0,c.width,c.height)
+}
+async function sheets(name,files,g,n,R,C,put,step,live){
+ let next=0;const work=async()=>{while(next<files&&live()){const f=next++,im=await pixels(name(f)),d=im.data,W=im.width;
+  for(let j=0;j<g*g;j++){const k=f*g*g+j;if(k>=n)break;put(k,(y,x)=>((j/g|0)*R+y)*W*4+(j%g*C+x)*4,d)}
+  step()}};
+ await Promise.all([work(),work(),work(),work()])
+}
+const two=n=>String(n).padStart(2,'0');
+async function loadCase(id,on,live){
+ const dir='data/cases/'+id+'/',m=await(await fetch(dir+'vol.json')).json(),{n,rows:R,cols:C}=m,v=new Int16Array(n*R*C);
+ let done=0;const step=()=>on(++done/(m.ct+m.lab));
+ const b=m.box,bn=b[0][1]-b[0][0],bR=b[1][1]-b[1][0],bC=b[2][1]-b[2][0],lab=new Uint8Array(bn*bR*bC);
+ await Promise.all([
+  sheets(f=>`${dir}ct-${two(f)}.webp`,m.ct,m.grid,n,R,C,(k,at,d)=>{let o=k*R*C;for(let y=0;y<R;y++){let q=at(y,0);for(let x=0;x<C;x++,q+=4)v[o++]=d[q]*16+d[q+1]-1024}},step,live),
+  sheets(f=>`${dir}lab-${two(f)}.webp`,m.lab,m.grid,bn,bR,bC,(k,at,d)=>{let o=k*bR*bC;for(let y=0;y<bR;y++){let q=at(y,0);for(let x=0;x<bC;x++,q+=4)lab[o++]=d[q]}},step,live)]);
+ return{n,R,C,v,sp:m.sp,org:m.origin,lab,box:b,out:{},ml:m.ml}
+}
+async function loadNormal(r,on){
+ const dir=r.normal.dir+'/';if(window.LANG==='zh')await Tr.load(dir.split('/')[1]);const m=await(await fetch(dir+'atlas.json')).json(),{n,rows:R,cols:C}=m,g=m.grid[0],v=new Int16Array(n*R*C),L=m.label,ext=m.ext||'png',S=L.scale||2;let done=0;
+ await sheets(f=>`${dir}ct-${two(f)}.${ext}`,m.files,g,n,R,C,(k,at,d)=>{let o=k*R*C;for(let y=0;y<R;y++){let q=at(y,0);for(let x=0;x<C;x++,q+=4)v[o++]=d[q]*16+d[q+1]+m.offset}},()=>on(++done/m.files),()=>true);
+ const N={n,R,C,v,sp:[m.thick,...m.pixel],org:[0,0],lab:null,box:[[0,n],[0,L.rows],[0,L.cols]],out:{},names:m.structures,normal:true,fine:S};
+ // labels may lie on a grid twice as fine: then every second layer lies on a CT slice
+ const lab=new Uint16Array(n*L.rows*L.cols);
+ sheets(f=>`${dir}label-${two(f)}.${ext}`,L.files,g,L.n,L.rows,L.cols,(k,at,d)=>{if(k%S)return;let o=k/S*L.rows*L.cols;for(let y=0;y<L.rows;y++){let q=at(y,0);for(let x=0;x<L.cols;x++,q+=4)lab[o++]=d[q]+d[q+1]*256}},()=>{},()=>true).then(()=>{N.lab=lab;draw()}).catch(e=>console.error(e));
+ return N
+}
+
+// ---- geometry. a volume is [slice head to foot][row front to back][column patient right to left]
+const dim=(V,p)=>p===0?[V.n,V.R,V.C]:p===1?[V.R,V.n,V.C]:[V.C,V.n,V.R];
+const mm=(V,p)=>p===0?[V.sp[1],V.sp[2]]:p===1?[V.sp[0],V.sp[2]]:[V.sp[0],V.sp[1]];
+const lerp=(t,a,b)=>{let i=1;while(i<t.length-1&&a>t[i][b])i++;const p=t[i-1],q=t[i];return p[1-b]+(a-p[b])/(q[b]-p[b])*(q[1-b]-p[1-b])};
+const clamp=(x,a,b)=>x<a?a:x>b?b:x;
+// position in the normal scan that matches a position in the case
+function twin(){
+ const u=cs.box,w=rg.normal.box,o=cs.V.org,f=(x,a,b,c,d)=>c+(x-a)/(b-a)*(d-c);
+ return[lerp(cs.match,pos[0],0),f(pos[1]+o[0],u[0],u[1],w[0],w[1]),f(pos[2]+o[1],u[2],u[3],w[2],w[3])].map((x,i)=>clamp(Math.round(x),0,[NM.n,NM.R,NM.C][i]-1))
+}
+// smoothed outline of every label on one slice, in CT pixels
+function outlines(V,p,i){
+ const key=p+'/'+i;if(V.out[key])return V.out[key];
+ const b=V.box,bn=b[0][1]-b[0][0],bR=b[1][1]-b[1][0],bC=b[2][1]-b[2][0],S=V.fine||2,off=V.normal&&S>1?.25:0;let R,C,get,ty,tx;
+ const fine=(q,a)=>(q+a)/S+off; // edge q of the label grid, in CT pixels
+ if(p===0){const k=i-b[0][0];if(k<0||k>=bn)return V.out[key]={};R=bR;C=bC;const o=k*bR*bC;get=(y,x)=>V.lab[o+y*bC+x];ty=q=>fine(q,b[1][0]);tx=q=>fine(q,b[2][0])}
+ else if(p===1){const y0=S*i-b[1][0]+(V.normal?0:1);if(y0<0||y0>=bR)return V.out[key]={};R=bn;C=bC;get=(y,x)=>V.lab[(y*bR+y0)*bC+x];ty=q=>q+b[0][0];tx=q=>fine(q,b[2][0])}
+ else{const x0=S*i-b[2][0]+(V.normal?0:1);if(x0<0||x0>=bC)return V.out[key]={};R=bn;C=bR;get=(y,x)=>V.lab[(y*bR+x)*bC+x0];ty=q=>q+b[0][0];tx=q=>fine(q,b[1][0])}
+ const W=C+1,E={},res={},add=(id,a,z)=>{const m=E[id]||(E[id]=new Map());m.has(a)?m.get(a).push(z):m.set(a,[z])},sum={};
+ for(let y=0;y<R;y++)for(let x=0;x<C;x++){const id=get(y,x);if(!id)continue;const v=y*W+x,s=sum[id]||(sum[id]=[0,0,0]);s[0]++;s[1]+=x;s[2]+=y;
+  if(y===0||get(y-1,x)!==id)add(id,v,v+1);if(x===C-1||get(y,x+1)!==id)add(id,v+1,v+1+W);if(y===R-1||get(y+1,x)!==id)add(id,v+1+W,v+W);if(x===0||get(y,x-1)!==id)add(id,v+W,v)}
+ for(const id in E){const m=E[id],path=new Path2D();let big=0,ends;
+  for(const s0 of m.keys())while(m.get(s0).length){
+   let q=s0,L=[];do{const e=m.get(q);if(!e||!e.length)break;const z=e.pop();L.push([tx((q%W+z%W)/2),ty(((q/W|0)+(z/W|0))/2)]);q=z}while(q!==s0);
+   const n=L.length;if(n<14)continue;
+   const ease=w=>{L=L.map((c,t)=>{const a=L[(t+n-1)%n],b=L[(t+1)%n];return[c[0]+w*((a[0]+b[0])/2-c[0]),c[1]+w*((a[1]+b[1])/2-c[1])]})};
+   for(let k=0;k<20;k++){ease(.5);ease(-.47)}for(let k=0;k<5;k++)ease(.5);
+   const mid=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];path.moveTo(...mid(L[n-1],L[0]));L.forEach((c,t)=>path.quadraticCurveTo(c[0],c[1],...mid(c,L[(t+1)%n])));path.closePath();
+   // a name points at the largest part, at its left or right end
+   const size=Math.abs(L.reduce((s,c,t)=>{const d=L[(t+1)%n];return s+c[0]*d[1]-d[0]*c[1]},0));if(size>big){big=size;ends=[L.reduce((a,b)=>b[0]<a[0]?b:a),L.reduce((a,b)=>b[0]>a[0]?b:a)]}}
+  if(big)res[id]={path,ends,n:sum[id][0],c:[tx(sum[id][1]/sum[id][0]+.5),ty(sum[id][2]/sum[id][0]+.5)]}}
+ return V.out[key]=res
+}
+
+// ---- drawing
+// both scans are framed by the same landmarks, so that the two bodies appear at the same size
+function geo(pn,V){
+ const w=pn.cv.clientWidth,h=pn.cv.clientHeight,[,R,C]=dim(V,P),[sy,sx]=mm(V,P),u=V.normal?rg.normal.box:cs.box,o=V.org,F=rg.fit;
+ const y=[u[0]-o[0],u[1]-o[0]],x=[u[2]-o[1],u[3]-o[1]],wide=P===2?(y[1]-y[0])*V.sp[1]*F[0]:(x[1]-x[0])*V.sp[2]*F[1],high=P?V.n*V.sp[0]:(y[1]-y[0])*V.sp[1]*F[2];
+ const f=Math.min(w/wide,h/high)*zoom;let cx=P===2?(y[0]+y[1])/2+(y[1]-y[0])*F[3]:(x[0]+x[1])/2,cy=P?R/2:(y[0]+y[1])/2+(y[1]-y[0])*F[4];
+ if(focus){const q=V.normal?twin():pos,t=P===0?[q[2],q[1]]:P===1?[q[2],q[0]]:[q[1],q[0]];cx+=(t[0]-cx)*.8;cy+=(t[1]-cy)*.8}
+ return{w,h,R,C,kx:f*sx,ky:f*sy,ox:w/2-cx*f*sx+pan[0]*w,oy:h/2-cy*f*sy+pan[1]*h}
+}
+function image(pn,V,i){
+ const[,R,C]=dim(V,P),oc=pn.oc;if(oc.width!==C||oc.height!==R){oc.width=C;oc.height=R;pn.im=oc.getContext('2d').createImageData(C,R);pn.px=new Uint32Array(pn.im.data.buffer)}
+ const lo=win[0]-win[1]/2,k=255/win[1],px=pn.px,v=V.v,S=V.R*V.C;let o=0;
+ for(let y=0;y<R;y++){let q=P===0?i*S+y*C:P===1?y*S+i*V.C:y*S+i,st=P===2?V.C:1;for(let x=0;x<C;x++,q+=st){let g=(v[q]-lo)*k;g=g<0?0:g>255?255:g|0;px[o++]=0xff000000|g<<16|g<<8|g}}
+ oc.getContext('2d').putImageData(pn.im,0,0)
+}
+function base(pn,V,i){
+ image(pn,V,i);const dpr=devicePixelRatio||1,g=geo(pn,V),x=pn.cx;
+ if(pn.cv.width!==Math.round(g.w*dpr)||pn.cv.height!==Math.round(g.h*dpr)){pn.cv.width=Math.round(g.w*dpr);pn.cv.height=Math.round(g.h*dpr)}
+ x.setTransform(dpr,0,0,dpr,0,0);const e=clamp((-1024-win[0]+win[1]/2)*255/win[1],0,255)|0;x.fillStyle=`rgb(${e},${e},${e})`;x.fillRect(0,0,g.w,g.h);x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';x.drawImage(pn.oc,g.ox,g.oy,g.C*g.kx,g.R*g.ky);return g
+}
+function shape(x,g,o,col,fill,lw){const q=new Path2D();q.addPath(o.path,new DOMMatrix([g.kx,0,0,g.ky,g.ox,g.oy]));x.lineJoin='round';x.fillStyle=x.strokeStyle=col;x.globalAlpha=fill;x.fill(q);x.globalAlpha=1;x.lineWidth=lw;x.stroke(q)}
+// point of a finding on the plane shown: [x, y] in pixels of that plane, or null if it lies on other slices
+function spot(f,p=P){const o=cs.V.org,q=[f.pt[0],f.pt[1]-o[0],f.pt[2]-o[1]],tol=Math.round(4/cs.V.sp[p]);if(Math.abs(q[p]-pos[p])>tol)return null;return(p===0?[q[2],q[1]]:p===1?[q[2],q[0]]:[q[1],q[0]]).map(t=>t+.5)}
+// names in two columns beside the anatomy, each with a line to its finding
+const tip=(o,g)=>({at:o.ends.map((e,k)=>[g.ox+e[0]*g.kx+(k?-7:7),g.oy+e[1]*g.ky])});
+function names(x,g,tags){
+ x.font=FONT;x.textBaseline='middle';const H=24,cx=g.w/2,side=[[],[]];
+ 
+ for(const t of tags){
+  const a=t.at||[[t.x,t.y],[t.x,t.y]],w=x.measureText(t.name).width+22,mid=(Math.max(a[0][0],0)+Math.min(a[1][0],g.w))/2,k=t.side??(mid<cx?0:1);
+  const seen=q=>a[q][0]>4&&a[q][0]<g.w-4&&a[q][1]>4&&a[q][1]<g.h-4,room=q=>q?g.w-a[1][0]:a[0][0];
+  const own=t.side!==undefined&&!t.on,Q=own?[k]:[k,1-k],q=Q.find(q=>seen(q)&&room(q)>=w)??(own?undefined:Q.find(seen)); // a name with a fixed side is left out, not drawn across the image
+  if(q!==undefined){[t.x,t.y]=a[q];side[q].push(t)}} // the side where the name leaves its target free
+ side.forEach((S,k)=>{S.sort((a,b)=>a.y-b.y);const top=70,bot=g.h-48;let y=top;S.forEach(t=>{t.ty=Math.max(y,Math.min(t.y,bot));y=t.ty+H});for(let i=S.length-1,m=bot;i>=0;i--){S[i].ty=Math.min(S[i].ty,m);m=S[i].ty-H}
+  for(const t of S){const w=x.measureText(t.name).width,tx=k?g.w-14-w:14,ex=k?tx-6:tx+w+6;t.hit=[tx-6,t.ty-12,w+12,24];
+   for(const[c,l]of[['rgba(0,0,0,.8)',4],[t.col,1.5]]){x.strokeStyle=c;x.lineWidth=l;x.beginPath();x.moveTo(ex,t.ty);x.lineTo(t.x,t.y);x.stroke();if(t.arrow){const a=Math.atan2(t.y-t.ty,t.x-ex);x.beginPath();x.moveTo(t.x-11*Math.cos(a-.42),t.y-11*Math.sin(a-.42));x.lineTo(t.x,t.y);x.lineTo(t.x-11*Math.cos(a+.42),t.y-11*Math.sin(a+.42));x.lineWidth=l+1;x.stroke()}}
+   x.fillStyle='rgba(0,0,0,.72)';x.fillRect(tx-5,t.ty-11,w+10,22);x.fillStyle=t.on?BONE:'#fff';x.fillText(t.name,tx,t.ty)}})
+}
+let tags=[],raf=0;
+const draw=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;paint()})};
+function paint(){
+ const V=cs&&cs.V;if(!V)return;const i=pos[P],F=cs.find;
+ const g=base(A,V,i);tags=[];
+ if(open){const O=outlines(V,P,i);
+  for(const id in O){const n=F.findIndex(f=>f.id===+id),f=F[n],on=n===sel,o=O[id];if(!f)continue;shape(A.cx,g,o,on?BONE:TONE[(id-1)%3],on?.2:.1,on?2.4:1.6);
+   if(o.n<(P?20:60))continue;
+   tags.push({n,on,side:P<2?f.side:undefined,name:Tr(f.short),...tip(o,g),col:on?BONE:TONE[(id-1)%3]})}
+  F.forEach((f,n)=>{if(!f.pt)return;const s=spot(f);if(s)tags.push({n,on:n===sel,arrow:1,side:P<2?f.side:undefined,name:Tr(f.short),x:g.ox+s[0]*g.kx,y:g.oy+s[1]*g.ky,col:n===sel?BONE:'#fff'})});
+  names(A.cx,g,tags)}
+ A.t.textContent=open?cs.title:'Case';A.s.textContent='';
+ const[n]=dim(V,P);$('sl').max=n-1;$('sl').value=i;$('num').textContent=`${i+1} of ${n}`;$('prev').disabled=!i;$('next').disabled=i>=n-1;
+ for(const p of[A,B]){p.el.querySelector('.l').textContent=P===2?'Front':'R';p.el.querySelector('.r').textContent=P===2?'Back':'L'}
+ if(cmp&&NM){const j=twin()[P],h=base(B,NM,j),keys=open&&sel>=0?F[sel].nk||[]:[];B.at=j;B.t.textContent='Normal';B.s.textContent=P?plane[P]+' '+(j+1):'Same level';const T=[];
+  if(NM.lab&&keys.length){const O=outlines(NM,P,j);for(const k of keys){const id=NM.names.findIndex(s=>s.k===k)+1,o=O[id];if(!o)continue;shape(B.cx,h,o,BONE,.16,2);T.push({name:Tr(NM.names[id-1].en),on:1,...tip(o,h),col:BONE})}names(B.cx,h,T)}}
+}
+
+// ---- state
+function go(i){pos[P]=clamp(i,0,dim(cs.V,P)[0]-1);A.tip.textContent=B.tip.textContent='';draw()}
+const wins=()=>cs.wins||rg.wins||WIN;
+function setWin(L,W){win=[L,W];[...$('wins').children].forEach((b,i)=>b.setAttribute('aria-pressed',wins()[i][1]===L&&wins()[i][2]===W));draw()}
+function setPlane(p){P=p;[...$('planes').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===p));zoom=1;pan=[0,0];focus=false;draw()}
+function pick(n,scroll){
+ const same=n===sel&&!scroll;sel=same?-1:n;rows();if(same)return draw();
+ const f=cs.find[n],o=cs.V.org;let w=f.win||cs.win;setWin(...w);
+ if(P){P=0;setPlane(0)}
+ if(f.pt)pos=[f.pt[0],f.pt[1]-o[0],f.pt[2]-o[1]];else{pos[0]=f.at;const q=outlines(cs.V,0,f.at)[f.id];if(q)pos=[f.at,Math.round(q.c[1]),Math.round(q.c[0])]}
+ zoom=f.z||1.5;pan=[0,0];focus=true;draw();
+ if(innerWidth<=860&&scroll!=='map')$('view').scrollIntoView({block:'start'})
+}
+function rows(){
+ $('find').replaceChildren(...cs.find.map((f,n)=>{const li=el('li'),b=el('button',f.name);b.setAttribute('aria-pressed',n===sel);b.setAttribute('aria-expanded',n===sel);b.onclick=()=>pick(n);li.append(b);if(n===sel)li.append(el('div',f.text));return li}))
+}
+function reveal(on){open=on;sel=-1;$('ask').hidden=on;$('full').hidden=!on;$('ti').textContent=on?cs.title:'Case '+(rg.cases.indexOf(cs)+1);rows();draw();if(on&&innerWidth>860)$('side').scrollTop=0}
+const openCase=id=>{history.replaceState(null,'','#'+id);load(id)};
+// a body region: its title, its cases and its normal scan, which is loaded once
+function region(r){
+ rg=r;NM=r.scan||null;document.querySelector('h1').textContent=r.title;[...$('regs').children].forEach((b,i)=>b.setAttribute('aria-pressed',D.regions[i]===r));
+ $('list').replaceChildren(...r.cases.map(c=>{const b=el('button',c.short);b.onclick=()=>openCase(c.id);return b}));$('list').scrollLeft=0;
+ $('rev').textContent=r.reviewed?'Findings, outlines and notes were prepared with AI and reviewed by a radiologist.':'Findings, outlines and notes were prepared with AI and have not yet been reviewed by a radiologist.';
+ B.ld.hidden=!!NM;B.cx.clearRect(0,0,9999,9999);B.t.textContent=B.s.textContent=B.tip.textContent='';if(NM||r.busy)return;
+ r.busy=true;const bar=B.ld.querySelector('b'),say=t=>{if(rg===r)B.ld.querySelector('span').textContent=t};bar.style.setProperty('--p','0%');say(`Loading the ${r.noun}`);
+ loadNormal(r,p=>rg===r&&bar.style.setProperty('--p',Math.round(p*100)+'%')).then(N=>{r.scan=N;if(rg===r){NM=N;B.ld.hidden=true;draw()}},e=>{console.error(e);say(`The ${r.noun} could not be loaded. Reload the page to try again.`)}).finally(()=>r.busy=false)
+}
+async function load(id){
+ const r=D.regions.find(r=>r.cases.some(c=>c.id===id))||D.regions[0],c=r.cases.find(c=>c.id===id)||r.cases[0],me=++token;if(r!==rg)region(r);if(cs&&cs!==c)cs.V=null;cs=c;
+ [...$('list').children].forEach((b,i)=>b.setAttribute('aria-current',rg.cases[i]===c));{const L=$('list'),b=L.children[r.cases.indexOf(c)];L.scrollLeft=b.offsetLeft-L.offsetLeft-(L.clientWidth-b.offsetWidth)/2}
+ $('wins').replaceChildren(...wins().map(([t,L,W])=>{const b=el('button',t);b.onclick=()=>setWin(L,W);return b}));
+ P=0;setPlane(0);setWin(...c.win);reveal(false);
+ $('who').textContent=[c.who,c.note].filter(Boolean).join('. ').replace(/\.\./g,'.');$('prompt').textContent=c.prompt;$('dx').textContent=c.dx;
+ const li=(id,a)=>$(id).replaceChildren(...a.map(t=>el('li',t)));li('pts',c.points);li('pit',c.pit);
+ $('refs').replaceChildren(...c.refs.map(([t,u])=>{const l=el('li'),a=el('a',t);a.href=u;a.rel='noopener';a.target='_blank';l.append(a);return l}));
+ $('qq').textContent=c.q.q;$('why').hidden=true;$('ans').replaceChildren(...c.q.a.map((t,i)=>{const b=el('button',t);b.onclick=()=>{[...$('ans').children].forEach((x,j)=>x.className=j===c.q.ok?'ok':j===i?'bad':'');$('why').textContent=(i===c.q.ok?'Correct. ':'Not quite. ')+c.q.why;$('why').hidden=false};return b}));
+ const link=(t,u)=>{const a=el('a',t);a.href=u;a.rel='noopener';a.target='_blank';return a},n=rg.normal;
+ $('src').replaceChildren('Case: ',link(c.src.name,c.src.url),`, scan ${c.file}, ${c.src.by}, `,link(c.src.lic,c.src.licurl),`. ${rg.noun[0].toUpperCase()+rg.noun.slice(1)}: `,link(n.src.name,n.src.url),`, scan ${[n.file,n.who].filter(Boolean).join(', ')}, `,link(n.src.lic,n.src.licurl),'. Scans were cropped and resampled, and findings were added.');
+ A.ld.hidden=false;A.cx.clearRect(0,0,9999,9999);const bar=A.ld.querySelector('b');bar.style.setProperty('--p','0%');A.ld.querySelector('span').textContent='Loading the scan';
+ try{const V=await loadCase(c.id,p=>me===token&&bar.style.setProperty('--p',Math.round(p*100)+'%'),()=>me===token);
+  if(me!==token)return;c.V=V;pos=[c.start,V.R>>1,V.C>>1];A.ld.hidden=true;draw()}
+ catch(e){console.error(e);if(me===token)A.ld.querySelector('span').textContent='The scan could not be loaded. Check the connection and choose the case again.'}
+}
+// ---- controls
+[...$('planes').children].forEach((b,i)=>b.onclick=()=>setPlane(i));
+$('show').onclick=()=>reveal(true);$('hide').onclick=()=>{reveal(false);$('side').scrollTop=0};
+$('fit').onclick=()=>{zoom=1;pan=[0,0];focus=false;setWin(...cs.win)};
+$('cmp').onclick=()=>{cmp=!cmp;$('cmp').setAttribute('aria-pressed',cmp);B.el.hidden=!cmp;$('panes').classList.toggle('one',!cmp);$('panes').style.gridTemplateColumns=cmp?'':'1fr';draw()};
+$('prev').onclick=()=>go(pos[P]-1);$('next').onclick=()=>go(pos[P]+1);$('sl').oninput=e=>go(+e.target.value);
+addEventListener('keydown',e=>{if(!cs||!cs.V||/^(INPUT)$/.test(e.target.tagName)||e.ctrlKey||e.metaKey)return;const s={ArrowUp:-1,ArrowLeft:-1,ArrowDown:1,ArrowRight:1,PageUp:-10,PageDown:10}[e.key];if(s&&!(e.target.closest&&e.target.closest('aside'))){e.preventDefault();go(pos[P]+s)}});
+for(const pn of[A,B]){const c=pn.cv,pt=new Map();let acc=0,mv=0,pin=0,last=null;
+ const vol=()=>pn===A?cs&&cs.V:NM;
+ const zoomAt=(f,x,y)=>{const V=vol(),a=geo(pn,V),u=(x-a.ox)/a.kx,v=(y-a.oy)/a.ky;zoom=clamp(zoom*f,1,8);if(zoom===1){pan=[0,0];focus=false}else{const b=geo(pn,V);pan[0]+=(x-b.ox-u*b.kx)/b.w;pan[1]+=(y-b.oy-v*b.ky)/b.h}draw()};
+ c.addEventListener('wheel',e=>{if(!cs||!cs.V)return;e.preventDefault();if(e.ctrlKey||e.metaKey){const r=c.getBoundingClientRect();return zoomAt(Math.exp(-e.deltaY*.01),e.clientX-r.left,e.clientY-r.top)}acc+=e.deltaMode?e.deltaY*30:e.deltaY;const s=Math.trunc(acc/30);if(s){acc-=s*30;go(pos[P]+clamp(s,-4,4))}},{passive:false});
+ c.addEventListener('pointerdown',e=>{c.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);mv=0;acc=0;pin=0;last=[e.clientX,e.clientY]});
+ c.addEventListener('pointermove',e=>{if(!pt.has(e.pointerId)||!cs||!cs.V)return;pt.set(e.pointerId,[e.clientX,e.clientY]);const q=[...pt.values()];
+  if(q.length>1){const d=Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1]),r=c.getBoundingClientRect();if(pin)zoomAt(d/pin,(q[0][0]+q[1][0])/2-r.left,(q[0][1]+q[1][1])/2-r.top);pin=d;mv=99;return}
+  const dx=e.clientX-last[0],dy=e.clientY-last[1];last=[e.clientX,e.clientY];mv+=Math.abs(dx)+Math.abs(dy);
+  if(zoom>1){pan[0]+=dx/c.clientWidth;pan[1]+=dy/c.clientHeight;draw()}else if(mv>5){acc+=dy;const s=Math.trunc(acc/5);if(s){acc-=s*5;go(pos[P]+s)}}});
+ const up=e=>{const was=pt.delete(e.pointerId);pin=0;if(!was||mv>5||e.type!=='pointerup')return;const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  if(pn===A){const t=tags.find(t=>t.hit&&x>t.hit[0]&&x<t.hit[0]+t.hit[2]&&y>t.hit[1]&&y<t.hit[1]+t.hit[3]);if(t){pick(t.n,'map')}}
+  else if(NM&&NM.lab){const g=geo(B,NM),u=Math.floor((x-g.ox)/g.kx),v=Math.floor((y-g.oy)/g.ky),b=NM.box,j=B.at,q=P===0?[j,v,u]:P===1?[v,j,u]:[v,u,j];if(q[0]>=0&&q[0]<NM.n&&q[1]>=0&&q[1]<NM.R&&q[2]>=0&&q[2]<NM.C){const S=NM.fine,id=NM.lab[(q[0]*b[1][1]+S*q[1])*b[2][1]+S*q[2]];B.tip.textContent=id?NM.names[id-1].en:''}}};
+ c.addEventListener('pointerup',up);c.addEventListener('pointercancel',up);
+ c.addEventListener('dblclick',e=>{const r=c.getBoundingClientRect();zoom>1?(zoom=1,pan=[0,0],focus=false,draw()):zoomAt(2.2,e.clientX-r.left,e.clientY-r.top)})}
+const ro=new ResizeObserver(draw);ro.observe(A.el);ro.observe(B.el);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(cs&&h&&h!==cs.id&&D.regions.some(r=>r.cases.some(c=>c.id===h)))load(h)});
+(async()=>{
+ D=await(await fetch('data/cases/cases.json')).json();
+ $('regs').append(...D.regions.map(r=>{const b=el('button',r.name);b.onclick=()=>{if(r!==rg)openCase(r.cases[0].id)};return b}));
+ await load(location.hash.slice(1))
+})().catch(e=>{console.error(e);A.ld.querySelector('span').textContent='The cases could not be loaded. Reload the page to try again.'})
+}
+</script>
+</body>
+</html>

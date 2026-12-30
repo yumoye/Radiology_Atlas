@@ -1,0 +1,1965 @@
+{
+ "cols": 300,
+ "rows": 300,
+ "n": 376,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 24,
+ "ext": "webp",
+ "label": {
+  "scale": 1,
+  "cols": 300,
+  "rows": 300,
+  "n": 376,
+  "files": 24,
+  "smooth": 1
+ },
+ "pixel": [
+  0.5,
+  0.5
+ ],
+ "thick": 0.5,
+ "offset": -1024,
+ "slab": [
+  102,
+  200
+ ],
+ "regions": [
+  [
+   "Posterior fossa",
+   0
+  ],
+  [
+   "C1",
+   87
+  ],
+  [
+   "C2",
+   114
+  ],
+  [
+   "C3",
+   168
+  ],
+  [
+   "C4",
+   204
+  ],
+  [
+   "C5",
+   241
+  ],
+  [
+   "C6",
+   278
+  ],
+  [
+   "C7",
+   316
+  ],
+  [
+   "T1",
+   353
+  ]
+ ],
+ "systems": {
+  "Cord & nerve roots": "#f2ec7a",
+  "Fluid spaces": "#7cc4ff",
+  "Discs": "#4fd8d0",
+  "Ligaments": "#ffc46b",
+  "Joints & foramina": "#ffd0e6",
+  "Vertebrae": "#c5ccd6",
+  "Brain & skull base": "#c49bff",
+  "Vessels": "#ff6b78",
+  "Back of the neck": "#ff9d7a",
+  "Suboccipital muscles": "#ffb08a",
+  "Front and side of the neck": "#e3b98f",
+  "Airway & glands": "#8fd9c4",
+  "Chewing muscles & tongue": "#d9a38f",
+  "Fat": "#a9b3a0"
+ },
+ "structures": [
+  {
+   "k": "cord",
+   "en": "Spinal cord and medulla oblongata",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, with faintly brighter gray matter inside. T1: bright against dark fluid",
+   "tip": "The medulla becomes the spinal cord at the foramen magnum. No visible line marks the border, so they share one label. The cervical enlargement, at about C4 to T1, gives off the roots for the arm.",
+   "path": "On T2 look for a bright spot inside the cord, on two planes: compression, multiple sclerosis, myelitis or infarct. Measure compression on axial slices, not only on the midline sagittal slice."
+  },
+  {
+   "k": "c2_right",
+   "en": "Right C2 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. Its dorsal root supplies the back of the scalp (greater occipital nerve).",
+   "path": "Pain at the back of the head can come from the C2 root or ganglion."
+  },
+  {
+   "k": "c2_left",
+   "en": "Left C2 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. Its dorsal root supplies the back of the scalp (greater occipital nerve).",
+   "path": "Pain at the back of the head can come from the C2 root or ganglion."
+  },
+  {
+   "k": "c3_right",
+   "en": "Right C3 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves the canal through the C2–C3 foramen.",
+   "path": "A C3 root problem is uncommon and causes neck and suboccipital pain without arm weakness."
+  },
+  {
+   "k": "c3_left",
+   "en": "Left C3 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves the canal through the C2–C3 foramen.",
+   "path": "A C3 root problem is uncommon and causes neck and suboccipital pain without arm weakness."
+  },
+  {
+   "k": "c4_right",
+   "en": "Right C4 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C3–C4 foramen and contributes to the phrenic nerve (C3 to C5).",
+   "path": "Pain runs to the shoulder top; there is no arm weakness."
+  },
+  {
+   "k": "c4_left",
+   "en": "Left C4 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C3–C4 foramen and contributes to the phrenic nerve (C3 to C5).",
+   "path": "Pain runs to the shoulder top; there is no arm weakness."
+  },
+  {
+   "k": "c5_right",
+   "en": "Right C5 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C4–C5 foramen.",
+   "path": "Weak deltoid and biceps. Shoulder disease can look similar."
+  },
+  {
+   "k": "c5_left",
+   "en": "Left C5 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C4–C5 foramen.",
+   "path": "Weak deltoid and biceps. Shoulder disease can look similar."
+  },
+  {
+   "k": "c6_right",
+   "en": "Right C6 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C5–C6 foramen.",
+   "path": "One of the two roots most often compressed. Thumb-side numbness, weak wrist extension, reduced biceps reflex."
+  },
+  {
+   "k": "c6_left",
+   "en": "Left C6 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C5–C6 foramen.",
+   "path": "One of the two roots most often compressed. Thumb-side numbness, weak wrist extension, reduced biceps reflex."
+  },
+  {
+   "k": "c7_right",
+   "en": "Right C7 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C6–C7 foramen.",
+   "path": "One of the two roots most often compressed. Middle finger numbness, weak triceps, reduced triceps reflex."
+  },
+  {
+   "k": "c7_left",
+   "en": "Left C7 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C6–C7 foramen.",
+   "path": "One of the two roots most often compressed. Middle finger numbness, weak triceps, reduced triceps reflex."
+  },
+  {
+   "k": "c8_right",
+   "en": "Right C8 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C7–T1 foramen. There is a C8 root but no C8 vertebra.",
+   "path": "Weak finger flexion and hand muscles. Also think of the lung apex and the ulnar nerve."
+  },
+  {
+   "k": "c8_left",
+   "en": "Left C8 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves through the C7–T1 foramen. There is a C8 root but no C8 vertebra.",
+   "path": "Weak finger flexion and hand muscles. Also think of the lung apex and the ulnar nerve."
+  },
+  {
+   "k": "t1_right",
+   "en": "Right T1 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves below the T1 vertebra. From here down, roots carry the number of the vertebra above the foramen.",
+   "path": "A T1 root problem is rare. Horner syndrome with hand weakness suggests a lung apex tumor."
+  },
+  {
+   "k": "t1_left",
+   "en": "Left T1 nerve rootlets",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: thin gray lines in bright fluid",
+   "tip": "Front and back rootlets between the cord and the exit of the root. It leaves below the T1 vertebra. From here down, roots carry the number of the vertebra above the foramen.",
+   "path": "A T1 root problem is rare. Horner syndrome with hand weakness suggests a lung apex tumor."
+  },
+  {
+   "k": "nr_c2_right",
+   "en": "Right C2 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It lies behind the lateral joint of C1 and C2, not in a bony foramen like the roots below. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Pain at the back of the head can come from this ganglion. A long screw in the lateral mass of C1 can hurt it."
+  },
+  {
+   "k": "nr_c2_left",
+   "en": "Left C2 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It lies behind the lateral joint of C1 and C2, not in a bony foramen like the roots below. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Pain at the back of the head can come from this ganglion. A long screw in the lateral mass of C1 can hurt it."
+  },
+  {
+   "k": "nr_c3_right",
+   "en": "Right C3 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves the canal through the C2–C3 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "A C3 root problem is uncommon and causes neck and suboccipital pain without arm weakness."
+  },
+  {
+   "k": "nr_c3_left",
+   "en": "Left C3 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves the canal through the C2–C3 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "A C3 root problem is uncommon and causes neck and suboccipital pain without arm weakness."
+  },
+  {
+   "k": "nr_c4_right",
+   "en": "Right C4 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C3–C4 foramen and contributes to the phrenic nerve (C3 to C5). The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Pain runs to the shoulder top; there is no arm weakness."
+  },
+  {
+   "k": "nr_c4_left",
+   "en": "Left C4 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C3–C4 foramen and contributes to the phrenic nerve (C3 to C5). The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Pain runs to the shoulder top; there is no arm weakness."
+  },
+  {
+   "k": "nr_c5_right",
+   "en": "Right C5 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C4–C5 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Weak deltoid and biceps. Shoulder disease can look similar."
+  },
+  {
+   "k": "nr_c5_left",
+   "en": "Left C5 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C4–C5 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Weak deltoid and biceps. Shoulder disease can look similar."
+  },
+  {
+   "k": "nr_c6_right",
+   "en": "Right C6 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C5–C6 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "One of the two roots most often compressed. Thumb-side numbness, weak wrist extension, reduced biceps reflex."
+  },
+  {
+   "k": "nr_c6_left",
+   "en": "Left C6 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C5–C6 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "One of the two roots most often compressed. Thumb-side numbness, weak wrist extension, reduced biceps reflex."
+  },
+  {
+   "k": "nr_c7_right",
+   "en": "Right C7 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C6–C7 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "One of the two roots most often compressed. Middle finger numbness, weak triceps, reduced triceps reflex."
+  },
+  {
+   "k": "nr_c7_left",
+   "en": "Left C7 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C6–C7 foramen. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "One of the two roots most often compressed. Middle finger numbness, weak triceps, reduced triceps reflex."
+  },
+  {
+   "k": "nr_c8_right",
+   "en": "Right C8 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C7–T1 foramen. There is a C8 root but no C8 vertebra. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Weak finger flexion and hand muscles. Also think of the lung apex and the ulnar nerve."
+  },
+  {
+   "k": "nr_c8_left",
+   "en": "Left C8 nerve root and ganglion",
+   "sys": "Cord & nerve roots",
+   "hu": "T2: gray, between bright fat and veins",
+   "tip": "It leaves through the C7–T1 foramen. There is a C8 root but no C8 vertebra. The label covers the root and the dorsal root ganglion in the foramen.",
+   "path": "Weak finger flexion and hand muscles. Also think of the lung apex and the ulnar nerve."
+  },
+  {
+   "k": "bp_right",
+   "en": "Right brachial plexus roots and trunks",
+   "sys": "Cord & nerve roots",
+   "hu": "T1: dark to gray bundles between the two scalene muscles, with fat around them",
+   "tip": "The C5 to T1 roots join between the anterior and middle scalene. The label covers the space with the nerves and the small vessels beside them, not each nerve alone.",
+   "path": "Look here for a mass, for stretched nerves after trauma, and for a tumor that grows up from the lung apex."
+  },
+  {
+   "k": "bp_left",
+   "en": "Left brachial plexus roots and trunks",
+   "sys": "Cord & nerve roots",
+   "hu": "T1: dark to gray bundles between the two scalene muscles, with fat around them",
+   "tip": "The C5 to T1 roots join between the anterior and middle scalene. The label covers the space with the nerves and the small vessels beside them, not each nerve alone.",
+   "path": "Look here for a mass, for stretched nerves after trauma, and for a tumor that grows up from the lung apex."
+  },
+  {
+   "k": "csf",
+   "en": "Cerebrospinal fluid: cervical canal and cisterns",
+   "sys": "Fluid spaces",
+   "hu": "T2: the brightest tissue. T1: dark",
+   "tip": "The subarachnoid space around the cord and the brainstem. The cisterna magna lies behind the medulla, the premedullary and prepontine cisterns in front of the brainstem; they are open to each other, so all share one label. In this person the sac measures about 12 to 14 mm from front to back between C3 and C7.",
+   "path": "Loss of the bright rim in front of and behind the cord is an early sign of canal stenosis. Dark streaks in the fluid are often flow, not disease. Crowding of the cisterna magna by low tonsils suggests a Chiari I malformation."
+  },
+  {
+   "k": "v4",
+   "en": "Fourth ventricle",
+   "sys": "Fluid spaces",
+   "hu": "T2: the brightest tissue. T1: dark",
+   "tip": "It lies between the pons and the cerebellum and opens into the cisterna magna.",
+   "path": "A mass in the posterior fossa can narrow it and cause hydrocephalus."
+  },
+  {
+   "k": "dc2c3",
+   "en": "C2–C3 disc",
+   "sys": "Discs",
+   "hu": "T2: intermediate in the center, dark at the edge. T1: brighter than marrow on this MPRAGE",
+   "tip": "The highest disc. There is no disc between the skull, C1 and C2.",
+   "path": "It degenerates least often. Count the levels from here: C2 has the dens."
+  },
+  {
+   "k": "dc3c4",
+   "en": "C3–C4 disc",
+   "sys": "Discs",
+   "hu": "T2: intermediate in the center, dark at the edge. T1: brighter than marrow on this MPRAGE",
+   "tip": "It lies in front of the exit of the C4 roots.",
+   "path": "A herniation here presses on the C4 root or the cord."
+  },
+  {
+   "k": "dc4c5",
+   "en": "C4–C5 disc",
+   "sys": "Discs",
+   "hu": "T2: intermediate in the center, dark at the edge. T1: brighter than marrow on this MPRAGE",
+   "tip": "It lies in front of the exit of the C5 roots.",
+   "path": "A herniation here presses on the C5 root or the cord."
+  },
+  {
+   "k": "dc5c6",
+   "en": "C5–C6 disc",
+   "sys": "Discs",
+   "hu": "T2: intermediate in the center, dark at the edge. T1: brighter than marrow on this MPRAGE",
+   "tip": "It lies in front of the exit of the C6 roots.",
+   "path": "One of the two levels that degenerate most often. A herniation here presses on the C6 root."
+  },
+  {
+   "k": "dc6c7",
+   "en": "C6–C7 disc",
+   "sys": "Discs",
+   "hu": "T2: intermediate in the center, dark at the edge. T1: brighter than marrow on this MPRAGE",
+   "tip": "It lies in front of the exit of the C7 roots.",
+   "path": "One of the two levels that degenerate most often. A herniation here presses on the C7 root."
+  },
+  {
+   "k": "dc7t1",
+   "en": "C7–T1 disc",
+   "sys": "Discs",
+   "hu": "T2: intermediate in the center, dark at the edge. T1: brighter than marrow on this MPRAGE",
+   "tip": "The transition from the cervical to the thoracic spine.",
+   "path": "Make sure that this level is on the images: injuries here are easily missed. A herniation presses on the C8 root."
+  },
+  {
+   "k": "c1_ant",
+   "en": "C1 anterior arch",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The front of the atlas ring. C1 has no body and no spinous process.",
+   "path": "The gap between this arch and the dens is normally less than 3 mm in adults on radiographs, and less than 2 mm on CT. A wider gap means instability."
+  },
+  {
+   "k": "c1_lat_right",
+   "en": "Right C1 lateral mass",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It carries the occipital condyle above and rests on C2 below.",
+   "path": "In a burst fracture of C1 (Jefferson fracture) both lateral masses move outward."
+  },
+  {
+   "k": "c1_lat_left",
+   "en": "Left C1 lateral mass",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It carries the occipital condyle above and rests on C2 below.",
+   "path": "In a burst fracture of C1 (Jefferson fracture) both lateral masses move outward."
+  },
+  {
+   "k": "c1_post",
+   "en": "C1 posterior arch",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The vertebral artery crosses its upper surface on each side.",
+   "path": "It can be split or partly missing as a normal variant, with smooth edges. A fracture has sharp edges."
+  },
+  {
+   "k": "c2_body",
+   "en": "C2 body and dens (odontoid process)",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The dens points up from the body of C2 behind the front arch of C1. The head turns around it. No visible line separates the two in an adult, so they share one label.",
+   "path": "Most dens fractures cross its base. In rheumatoid arthritis look for erosion of the dens and a soft tissue mass (pannus) around it."
+  },
+  {
+   "k": "c3_body",
+   "en": "C3 vertebral body",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The first of the typical cervical vertebrae. Its raised side edges, the uncinate processes, hug the disc above.",
+   "path": "Check the height, the alignment of the front and back edges and the marrow signal. Bone spurs of the uncinate process narrow the foramen from the front."
+  },
+  {
+   "k": "c4_body",
+   "en": "C4 vertebral body",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It lies at about the level of the upper edge of the thyroid cartilage. Its raised side edges, the uncinate processes, hug the disc above.",
+   "path": "Check the height, the alignment of the front and back edges and the marrow signal. Bone spurs of the uncinate process narrow the foramen from the front."
+  },
+  {
+   "k": "c5_body",
+   "en": "C5 vertebral body",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It lies at the middle of the cervical curve. Its raised side edges, the uncinate processes, hug the disc above.",
+   "path": "Check the height, the alignment of the front and back edges and the marrow signal. Bone spurs of the uncinate process narrow the foramen from the front."
+  },
+  {
+   "k": "c6_body",
+   "en": "C6 vertebral body",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It lies at about the level of the cricoid cartilage, where the larynx becomes the trachea. Its raised side edges, the uncinate processes, hug the disc above.",
+   "path": "Check the height, the alignment of the front and back edges and the marrow signal. Bone spurs of the uncinate process narrow the foramen from the front."
+  },
+  {
+   "k": "c7_body",
+   "en": "C7 vertebral body",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The largest cervical body, with small or no uncinate processes.",
+   "path": "Check the height, the alignment of the front and back edges and the marrow signal. Edema after trauma is best seen on STIR or fat-suppressed T2, which this data does not have."
+  },
+  {
+   "k": "t1_body",
+   "en": "T1 vertebral body",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The first vertebra that carries a rib.",
+   "path": "Check the height, the alignment of the front and back edges and the marrow signal. Edema after trauma is best seen on STIR or fat-suppressed T2, which this data does not have."
+  },
+  {
+   "k": "c2_pil_right",
+   "en": "Right C2 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c2_pil_left",
+   "en": "Left C2 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c3_unc_right",
+   "en": "Right C3 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c3_unc_left",
+   "en": "Left C3 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c3_pil_right",
+   "en": "Right C3 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c3_pil_left",
+   "en": "Left C3 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c4_unc_right",
+   "en": "Right C4 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c4_unc_left",
+   "en": "Left C4 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c4_pil_right",
+   "en": "Right C4 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c4_pil_left",
+   "en": "Left C4 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c5_unc_right",
+   "en": "Right C5 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c5_unc_left",
+   "en": "Left C5 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c5_pil_right",
+   "en": "Right C5 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c5_pil_left",
+   "en": "Left C5 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c6_unc_right",
+   "en": "Right C6 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c6_unc_left",
+   "en": "Left C6 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c6_pil_right",
+   "en": "Right C6 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c6_pil_left",
+   "en": "Left C6 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c7_unc_right",
+   "en": "Right C7 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c7_unc_left",
+   "en": "Left C7 uncinate process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The raised side edge on top of the vertebral body. With the vertebra above it forms the uncovertebral joint.",
+   "path": "Bone spurs here narrow the foramen from the front and are a common cause of arm pain."
+  },
+  {
+   "k": "c7_pil_right",
+   "en": "Right C7 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "c7_pil_left",
+   "en": "Left C7 articular pillar",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The column of bone between the upper and lower joint surfaces, with the pedicle. The border with the body and the lamina is not a visible line, so it is approximate.",
+   "path": "On sagittal slices the pillars overlap like roof tiles. One that has slipped forward, with an empty joint, is a dislocated facet."
+  },
+  {
+   "k": "t1_pil_right",
+   "en": "Right T1 articular and transverse processes",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The transverse process of T1 points out and back and carries the first rib.",
+   "path": "A long C7 transverse process or a cervical rib above it can press on the brachial plexus."
+  },
+  {
+   "k": "t1_pil_left",
+   "en": "Left T1 articular and transverse processes",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The transverse process of T1 points out and back and carries the first rib.",
+   "path": "A long C7 transverse process or a cervical rib above it can press on the brachial plexus."
+  },
+  {
+   "k": "c2_spin",
+   "en": "C2 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The thickest spinous process of the upper neck, split at its tip. Deep neck muscles attach to it.",
+   "path": "A fracture through both sides of the C2 arch is a hangman fracture."
+  },
+  {
+   "k": "c3_spin",
+   "en": "C3 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The two laminae meet in a short spinous process.",
+   "path": "Fluid between two spinous processes after trauma suggests a ligament tear."
+  },
+  {
+   "k": "c4_spin",
+   "en": "C4 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The two laminae meet in a short spinous process.",
+   "path": "Fluid between two spinous processes after trauma suggests a ligament tear."
+  },
+  {
+   "k": "c5_spin",
+   "en": "C5 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The two laminae meet in a short spinous process.",
+   "path": "Fluid between two spinous processes after trauma suggests a ligament tear."
+  },
+  {
+   "k": "c6_spin",
+   "en": "C6 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The two laminae meet in a short spinous process.",
+   "path": "Fluid between two spinous processes after trauma suggests a ligament tear."
+  },
+  {
+   "k": "c7_spin",
+   "en": "C7 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The long spinous process that you can feel at the base of the neck.",
+   "path": "A pulled-off tip of C7 or T1 is a clay-shoveler fracture and is stable."
+  },
+  {
+   "k": "t1_spin",
+   "en": "T1 laminae and spinous process",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "Often as prominent as C7.",
+   "path": "Do not use the most prominent process alone to count levels."
+  },
+  {
+   "k": "t2",
+   "en": "T2 vertebra",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "Only its upper edge is on these images.",
+   "path": "Use a thoracic spine MRI to assess it."
+  },
+  {
+   "k": "rib1_right",
+   "en": "Right first rib",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It starts at T1 and curves around the lung apex. Only its back part is on these images.",
+   "path": "The brachial plexus and the subclavian artery cross it. Follow it to T1 to check that you counted the levels correctly."
+  },
+  {
+   "k": "rib1_left",
+   "en": "Left first rib",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It starts at T1 and curves around the lung apex. Only its back part is on these images.",
+   "path": "The brachial plexus and the subclavian artery cross it. Follow it to T1 to check that you counted the levels correctly."
+  },
+  {
+   "k": "rib2_right",
+   "en": "Right second rib",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The posterior scalene is attached to it. Only its back part is on these images.",
+   "path": "Use the ribs to confirm the level of T1 and T2."
+  },
+  {
+   "k": "rib2_left",
+   "en": "Left second rib",
+   "sys": "Vertebrae",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "The posterior scalene is attached to it. Only its back part is on these images.",
+   "path": "Use the ribs to confirm the level of T1 and T2."
+  },
+  {
+   "k": "aoj_right",
+   "en": "Right atlanto-occipital joint",
+   "sys": "Joints & foramina",
+   "hu": "T1: thin bright line of cartilage between dark bones",
+   "tip": "The joint between the occipital condyle and the cup of the C1 lateral mass. Nodding happens here.",
+   "path": "After high-energy trauma, a wide or uneven joint space suggests atlanto-occipital dissociation."
+  },
+  {
+   "k": "aoj_left",
+   "en": "Left atlanto-occipital joint",
+   "sys": "Joints & foramina",
+   "hu": "T1: thin bright line of cartilage between dark bones",
+   "tip": "The joint between the occipital condyle and the cup of the C1 lateral mass. Nodding happens here.",
+   "path": "After high-energy trauma, a wide or uneven joint space suggests atlanto-occipital dissociation."
+  },
+  {
+   "k": "laa_right",
+   "en": "Right lateral atlanto-axial joint",
+   "sys": "Joints & foramina",
+   "hu": "T1: bright line of cartilage between dark bones. T2: thin line between dark bone edges",
+   "tip": "The joint between C1 and C2 on each side. About half of the turning of the head happens at C1–C2.",
+   "path": "It is a common and overlooked site of osteoarthritis, and causes pain at the back of the head."
+  },
+  {
+   "k": "laa_left",
+   "en": "Left lateral atlanto-axial joint",
+   "sys": "Joints & foramina",
+   "hu": "T1: bright line of cartilage between dark bones. T2: thin line between dark bone edges",
+   "tip": "The joint between C1 and C2 on each side. About half of the turning of the head happens at C1–C2.",
+   "path": "It is a common and overlooked site of osteoarthritis, and causes pain at the back of the head."
+  },
+  {
+   "k": "fj_c2c3_right",
+   "en": "Right C2–C3 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c2c3_left",
+   "en": "Left C2–C3 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c3c4_right",
+   "en": "Right C3–C4 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c3c4_left",
+   "en": "Left C3–C4 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c4c5_right",
+   "en": "Right C4–C5 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c4c5_left",
+   "en": "Left C4–C5 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c5c6_right",
+   "en": "Right C5–C6 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c5c6_left",
+   "en": "Left C5–C6 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c6c7_right",
+   "en": "Right C6–C7 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c6c7_left",
+   "en": "Left C6–C7 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c7t1_right",
+   "en": "Right C7–T1 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "fj_c7t1_left",
+   "en": "Left C7–T1 facet joint",
+   "sys": "Joints & foramina",
+   "hu": "T2: thin gray to bright line between dark bone edges",
+   "tip": "It slopes down and back, so sagittal slices through the pillars show it best. The label covers the joint space and the thin bone edges.",
+   "path": "Look for osteoarthritis, fluid and widening. Overgrowth narrows the foramen from behind."
+  },
+  {
+   "k": "nf_c2c3_right",
+   "en": "Right C2–C3 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C3 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c2c3_left",
+   "en": "Left C2–C3 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C3 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c3c4_right",
+   "en": "Right C3–C4 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C4 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c3c4_left",
+   "en": "Left C3–C4 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C4 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c4c5_right",
+   "en": "Right C4–C5 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C5 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c4c5_left",
+   "en": "Left C4–C5 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C5 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c5c6_right",
+   "en": "Right C5–C6 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C6 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c5c6_left",
+   "en": "Left C5–C6 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C6 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c6c7_right",
+   "en": "Right C6–C7 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C7 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c6c7_left",
+   "en": "Left C6–C7 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C7 root leaves here. In the neck a root leaves above the vertebra with its number. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c7t1_right",
+   "en": "Right C7–T1 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C8 root leaves here. In the neck a root leaves above the vertebra with its number; C8 leaves below C7. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "nf_c7t1_left",
+   "en": "Left C7–T1 intervertebral foramen",
+   "sys": "Joints & foramina",
+   "hu": "T1 and T2: bright fat and veins",
+   "tip": "The C8 root leaves here. In the neck a root leaves above the vertebra with its number; C8 leaves below C7. The foramen points forward and out, so axial and oblique slices show it better than sagittal ones. The label covers the fat and veins around the nerve; its outer border is approximate.",
+   "path": "Disc or uncinate spurs narrow it from the front, the facet joint from behind."
+  },
+  {
+   "k": "all",
+   "en": "Anterior longitudinal ligament",
+   "sys": "Ligaments",
+   "hu": "Dark on T2; dark on T1",
+   "tip": "It runs along the front of the bodies and discs. MRI cannot separate it from the outer disc fibers, so the label is approximate.",
+   "path": "A gap in this black line after trauma, with fluid in front of the spine, suggests an extension injury."
+  },
+  {
+   "k": "pll",
+   "en": "Posterior longitudinal ligament",
+   "sys": "Ligaments",
+   "hu": "Dark on T2; dark on T1",
+   "tip": "It runs along the back of the bodies and discs, inside the canal. It is fused with the dura on the image, so the label is approximate.",
+   "path": "Ossification (OPLL) makes a thick black band behind the bodies and narrows the canal; CT confirms it."
+  },
+  {
+   "k": "tl",
+   "en": "Transverse ligament of the atlas",
+   "sys": "Ligaments",
+   "hu": "Dark on T2; dark on T1",
+   "tip": "It holds the dens against the front arch of C1. The thin tectorial membrane behind it touches it and is not labeled.",
+   "path": "A torn or lax transverse ligament lets C1 slip forward and can compress the cord. Rheumatoid arthritis and trauma are typical causes."
+  },
+  {
+   "k": "lf_c2c3",
+   "en": "C2–C3 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "T2: dark. T1: gray to dark",
+   "tip": "It joins neighboring laminae and forms the back wall of the canal.",
+   "path": "It thickens and buckles forward with age, most of all in extension, and then narrows the canal from behind."
+  },
+  {
+   "k": "lf_c3c4",
+   "en": "C3–C4 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "T2: dark. T1: gray to dark",
+   "tip": "It joins neighboring laminae and forms the back wall of the canal.",
+   "path": "It thickens and buckles forward with age, most of all in extension, and then narrows the canal from behind."
+  },
+  {
+   "k": "lf_c4c5",
+   "en": "C4–C5 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "T2: dark. T1: gray to dark",
+   "tip": "It joins neighboring laminae and forms the back wall of the canal.",
+   "path": "It thickens and buckles forward with age, most of all in extension, and then narrows the canal from behind."
+  },
+  {
+   "k": "lf_c5c6",
+   "en": "C5–C6 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "T2: dark. T1: gray to dark",
+   "tip": "It joins neighboring laminae and forms the back wall of the canal.",
+   "path": "It thickens and buckles forward with age, most of all in extension, and then narrows the canal from behind."
+  },
+  {
+   "k": "lf_c6c7",
+   "en": "C6–C7 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "T2: dark. T1: gray to dark",
+   "tip": "It joins neighboring laminae and forms the back wall of the canal.",
+   "path": "It thickens and buckles forward with age, most of all in extension, and then narrows the canal from behind."
+  },
+  {
+   "k": "lf_c7t1",
+   "en": "C7–T1 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "T2: dark. T1: gray to dark",
+   "tip": "It joins neighboring laminae and forms the back wall of the canal.",
+   "path": "It thickens and buckles forward with age, most of all in extension, and then narrows the canal from behind."
+  },
+  {
+   "k": "nuchal",
+   "en": "Nuchal and interspinous ligaments",
+   "sys": "Ligaments",
+   "hu": "Dark lines with bright fat between them",
+   "tip": "The midline septum from the skull to C7, with the ligaments between the spinous processes. It separates the right and left neck muscles.",
+   "path": "Bright T2 signal with fat suppression after trauma suggests a tear. Small ossifications are common and harmless."
+  },
+  {
+   "k": "pons",
+   "en": "Pons",
+   "sys": "Brain & skull base",
+   "hu": "T2: gray. T1: bright",
+   "tip": "The bulge in front of the fourth ventricle. The basilar artery lies on its front surface.",
+   "path": "Only its lower part is on these images. A brain MRI is needed to assess it."
+  },
+  {
+   "k": "cbl",
+   "en": "Cerebellum",
+   "sys": "Brain & skull base",
+   "hu": "T2: gray with thin bright folds. T1: bright",
+   "tip": "Only the lower part is covered here.",
+   "path": "Look at it on every cervical spine MRI: tumors and infarcts are found here by chance."
+  },
+  {
+   "k": "ton_right",
+   "en": "Right cerebellar tonsil",
+   "sys": "Brain & skull base",
+   "hu": "T2: gray. T1: bright",
+   "tip": "The lowest part of the cerebellum, on both sides of the midline. In this person both tonsils end above the foramen magnum.",
+   "path": "Tonsils 5 mm or more below the foramen magnum suggest a Chiari I malformation. Then look for a syrinx in the cord."
+  },
+  {
+   "k": "ton_left",
+   "en": "Left cerebellar tonsil",
+   "sys": "Brain & skull base",
+   "hu": "T2: gray. T1: bright",
+   "tip": "The lowest part of the cerebellum, on both sides of the midline. In this person both tonsils end above the foramen magnum.",
+   "path": "Tonsils 5 mm or more below the foramen magnum suggest a Chiari I malformation. Then look for a syrinx in the cord."
+  },
+  {
+   "k": "cond_right",
+   "en": "Right occipital condyle",
+   "sys": "Brain & skull base",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It sits in the cup of the C1 lateral mass. Its upper border with the rest of the skull base is not a visible line, so it is approximate.",
+   "path": "Condyle fractures are hard to see on radiographs. CT shows them best."
+  },
+  {
+   "k": "cond_left",
+   "en": "Left occipital condyle",
+   "sys": "Brain & skull base",
+   "hu": "T2: dark to intermediate gray. T1: dark on this MPRAGE; a routine T1 spin echo shows normal marrow brighter than disc",
+   "tip": "It sits in the cup of the C1 lateral mass. Its upper border with the rest of the skull base is not a visible line, so it is approximate.",
+   "path": "Condyle fractures are hard to see on radiographs. CT shows them best."
+  },
+  {
+   "k": "cliv",
+   "en": "Clivus and basiocciput",
+   "sys": "Brain & skull base",
+   "hu": "T2: gray. T1: dark on this MPRAGE; bright on a routine adult T1 spin echo because of fatty marrow",
+   "tip": "The slope of bone in front of the brainstem. Its lower tip is the basion.",
+   "path": "On CT the distance from the basion to the tip of the dens is under 8.5 mm in 95% of adults. Dark marrow on a routine T1 can mean metastasis or chordoma."
+  },
+  {
+   "k": "va_right",
+   "en": "Right vertebral artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "It enters the transverse foramen of C6 in about 9 of 10 people, runs up to C1, turns behind the lateral mass and enters the skull. In this person the left artery is larger, a common variant. The loops beside C1 and C2 are labeled only in part, because they could not be followed reliably.",
+   "path": "A missing flow void, or a bright crescent in the wall on fat-suppressed T1, suggests dissection. Think of it in neck pain after trauma or with a posterior stroke."
+  },
+  {
+   "k": "va_left",
+   "en": "Left vertebral artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "It enters the transverse foramen of C6 in about 9 of 10 people, runs up to C1, turns behind the lateral mass and enters the skull. In this person the left artery is larger, a common variant. The loops beside C1 and C2 are labeled only in part, because they could not be followed reliably.",
+   "path": "A missing flow void, or a bright crescent in the wall on fat-suppressed T1, suggests dissection. Think of it in neck pain after trauma or with a posterior stroke."
+  },
+  {
+   "k": "bas",
+   "en": "Basilar artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "Both vertebral arteries join in front of the lower pons to form it.",
+   "path": "A missing flow void can mean thrombosis, which is an emergency."
+  },
+  {
+   "k": "cca_right",
+   "en": "Right common carotid artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "It runs beside the trachea and thyroid and divides at about C3 to C4 in this person.",
+   "path": "It lies next to the path of an anterior approach to the cervical spine."
+  },
+  {
+   "k": "cca_left",
+   "en": "Left common carotid artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "It runs beside the trachea and thyroid and divides at about C3 to C4 in this person.",
+   "path": "It lies next to the path of an anterior approach to the cervical spine."
+  },
+  {
+   "k": "ica_right",
+   "en": "Right internal carotid artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "It lies behind and lateral to the external carotid artery at first and has no branches in the neck. This label is approximate near the skull.",
+   "path": "Dissection makes a bright crescent in the wall on fat-suppressed T1."
+  },
+  {
+   "k": "ica_left",
+   "en": "Left internal carotid artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "It lies behind and lateral to the external carotid artery at first and has no branches in the neck. This label is approximate near the skull.",
+   "path": "Dissection makes a bright crescent in the wall on fat-suppressed T1."
+  },
+  {
+   "k": "eca_right",
+   "en": "Right external carotid artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "The front branch of the carotid fork. It supplies the face. Only its first part is labeled, and approximately.",
+   "path": "Tell it from the internal carotid artery by its branches."
+  },
+  {
+   "k": "eca_left",
+   "en": "Left external carotid artery",
+   "sys": "Vessels",
+   "hu": "T2: mostly dark, because blood flows (flow void). T1: often bright, because fresh blood flows into the slab",
+   "tip": "The front branch of the carotid fork. It supplies the face. Only its first part is labeled, and approximately.",
+   "path": "Tell it from the internal carotid artery by its branches."
+  },
+  {
+   "k": "ijv_right",
+   "en": "Right internal jugular vein",
+   "sys": "Vessels",
+   "hu": "T2: variable. T1: gray to dark",
+   "tip": "It lies lateral to the carotid artery. In this person the left vein is much larger; one side is often larger.",
+   "path": "Slow flow can look like a clot. Check a second sequence before you call thrombosis."
+  },
+  {
+   "k": "ijv_left",
+   "en": "Left internal jugular vein",
+   "sys": "Vessels",
+   "hu": "T2: variable. T1: gray to dark",
+   "tip": "It lies lateral to the carotid artery. In this person the left vein is much larger; one side is often larger.",
+   "path": "Slow flow can look like a clot. Check a second sequence before you call thrombosis."
+  },
+  {
+   "k": "ejv_right",
+   "en": "Right external jugular vein",
+   "sys": "Vessels",
+   "hu": "T2: variable. T1: gray to dark",
+   "tip": "It runs down over the sternocleidomastoid muscle under the skin. Only the parts that can be seen clearly are labeled.",
+   "path": "Do not mistake its round cross-section for a lymph node; follow it up and down."
+  },
+  {
+   "k": "ejv_left",
+   "en": "Left external jugular vein",
+   "sys": "Vessels",
+   "hu": "T2: variable. T1: gray to dark",
+   "tip": "It runs down over the sternocleidomastoid muscle under the skin. Only the parts that can be seen clearly are labeled.",
+   "path": "Do not mistake its round cross-section for a lymph node; follow it up and down."
+  },
+  {
+   "k": "vvp_right",
+   "en": "Right vertebral venous plexus",
+   "sys": "Vessels",
+   "hu": "T2 and T1: bright",
+   "tip": "Veins and fat around the vertebral artery in the transverse foramina. They cannot be told apart here, so they share one label.",
+   "path": "It shows the artery as a dark dot on T2. Do not mistake asymmetric veins for a dissection."
+  },
+  {
+   "k": "vvp_left",
+   "en": "Left vertebral venous plexus",
+   "sys": "Vessels",
+   "hu": "T2 and T1: bright",
+   "tip": "Veins and fat around the vertebral artery in the transverse foramina. They cannot be told apart here, so they share one label.",
+   "path": "It shows the artery as a dark dot on T2. Do not mistake asymmetric veins for a dissection."
+  },
+  {
+   "k": "aev",
+   "en": "Anterior and lateral epidural veins and fat",
+   "sys": "Vessels",
+   "hu": "T2: bright, but less than the spinal fluid. T1: bright",
+   "tip": "The veins and fat between the dura and the walls of the canal, in front and at the sides.",
+   "path": "It is normally thin. A wider layer after a spinal tap suggests low fluid pressure; a one-sided mass suggests a herniation or hematoma."
+  },
+  {
+   "k": "trap_right",
+   "en": "Right trapezius",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The outermost muscle at the back of the neck and shoulder. It is thin above C4.",
+   "path": "Shrinkage of one side suggests damage of the accessory nerve, for example after neck surgery."
+  },
+  {
+   "k": "trap_left",
+   "en": "Left trapezius",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The outermost muscle at the back of the neck and shoulder. It is thin above C4.",
+   "path": "Shrinkage of one side suggests damage of the accessory nerve, for example after neck surgery."
+  },
+  {
+   "k": "spl_right",
+   "en": "Right splenius capitis and cervicis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It wraps around the deeper muscles from the midline to the mastoid and the upper transverse processes. The two parts share one label.",
+   "path": "It turns the head to the same side. Compare its size on both sides in torticollis."
+  },
+  {
+   "k": "spl_left",
+   "en": "Left splenius capitis and cervicis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It wraps around the deeper muscles from the midline to the mastoid and the upper transverse processes. The two parts share one label.",
+   "path": "It turns the head to the same side. Compare its size on both sides in torticollis."
+  },
+  {
+   "k": "ssc_right",
+   "en": "Right semispinalis capitis and longissimus capitis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Semispinalis capitis is the large muscle under the splenius. A tendon crosses it near C2–C3. The thin longissimus capitis at its side shares the label.",
+   "path": "The greater occipital nerve passes through it."
+  },
+  {
+   "k": "ssc_left",
+   "en": "Left semispinalis capitis and longissimus capitis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Semispinalis capitis is the large muscle under the splenius. A tendon crosses it near C2–C3. The thin longissimus capitis at its side shares the label.",
+   "path": "The greater occipital nerve passes through it."
+  },
+  {
+   "k": "deep_right",
+   "en": "Right semispinalis cervicis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It lies under the semispinalis capitis and runs from the upper thoracic transverse processes to the spinous processes of C2 to C5.",
+   "path": "It holds the neck upright. Surgery that detaches it from C2 can lead to a forward-bent neck."
+  },
+  {
+   "k": "deep_left",
+   "en": "Left semispinalis cervicis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It lies under the semispinalis capitis and runs from the upper thoracic transverse processes to the spinous processes of C2 to C5.",
+   "path": "It holds the neck upright. Surgery that detaches it from C2 can lead to a forward-bent neck."
+  },
+  {
+   "k": "mult_right",
+   "en": "Right multifidus",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The deepest of the larger muscles, directly on the laminae and facet joints. It is separated from the semispinalis cervicis by a dark line at C4 to C7; above and below that the border is approximate.",
+   "path": "Fatty change is common in long-standing neck pain and after whiplash or surgery from behind."
+  },
+  {
+   "k": "mult_left",
+   "en": "Left multifidus",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The deepest of the larger muscles, directly on the laminae and facet joints. It is separated from the semispinalis cervicis by a dark line at C4 to C7; above and below that the border is approximate.",
+   "path": "Fatty change is common in long-standing neck pain and after whiplash or surgery from behind."
+  },
+  {
+   "k": "intsp_right",
+   "en": "Right interspinal muscles",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Small paired muscles between neighboring spinous processes, beside the midline.",
+   "path": "Edema here after trauma suggests an injury of the ligaments between the spinous processes."
+  },
+  {
+   "k": "intsp_left",
+   "en": "Left interspinal muscles",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Small paired muscles between neighboring spinous processes, beside the midline.",
+   "path": "Edema here after trauma suggests an injury of the ligaments between the spinous processes."
+  },
+  {
+   "k": "lev_right",
+   "en": "Right levator scapulae",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the upper transverse processes to the shoulder blade. Its border with the splenius is not always visible, so it is approximate there.",
+   "path": "It forms part of the floor of the posterior triangle."
+  },
+  {
+   "k": "lev_left",
+   "en": "Left levator scapulae",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the upper transverse processes to the shoulder blade. Its border with the splenius is not always visible, so it is approximate there.",
+   "path": "It forms part of the floor of the posterior triangle."
+  },
+  {
+   "k": "lsp_right",
+   "en": "Right longissimus and iliocostalis cervicis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Thin muscles at the side of the lower neck. Their borders are hard to see, so this label is approximate.",
+   "path": "They matter little for diagnosis but help to orient on axial slices."
+  },
+  {
+   "k": "lsp_left",
+   "en": "Left longissimus and iliocostalis cervicis",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Thin muscles at the side of the lower neck. Their borders are hard to see, so this label is approximate.",
+   "path": "They matter little for diagnosis but help to orient on axial slices."
+  },
+  {
+   "k": "rhom_right",
+   "en": "Right rhomboid minor",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It lies under the trapezius at C7 to T1 and runs to the shoulder blade.",
+   "path": "Only its upper part is on these images."
+  },
+  {
+   "k": "rhom_left",
+   "en": "Left rhomboid minor",
+   "sys": "Back of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It lies under the trapezius at C7 to T1 and runs to the shoulder blade.",
+   "path": "Only its upper part is on these images."
+  },
+  {
+   "k": "oci_right",
+   "en": "Right obliquus capitis inferior",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the spinous process of C2 to the transverse process of C1 and turns the head.",
+   "path": "The greater occipital nerve curves around its lower edge."
+  },
+  {
+   "k": "oci_left",
+   "en": "Left obliquus capitis inferior",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the spinous process of C2 to the transverse process of C1 and turns the head.",
+   "path": "The greater occipital nerve curves around its lower edge."
+  },
+  {
+   "k": "ocs_right",
+   "en": "Right obliquus capitis superior",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the transverse process of C1 up to the skull. Its borders are faint here, so the label is approximate.",
+   "path": "With the two muscles below it, it borders the suboccipital triangle, where the vertebral artery lies."
+  },
+  {
+   "k": "ocs_left",
+   "en": "Left obliquus capitis superior",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the transverse process of C1 up to the skull. Its borders are faint here, so the label is approximate.",
+   "path": "With the two muscles below it, it borders the suboccipital triangle, where the vertebral artery lies."
+  },
+  {
+   "k": "rcpmaj_right",
+   "en": "Right rectus capitis posterior major",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the spinous process of C2 to the skull.",
+   "path": "The suboccipital triangle lies lateral to it."
+  },
+  {
+   "k": "rcpmaj_left",
+   "en": "Left rectus capitis posterior major",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the spinous process of C2 to the skull.",
+   "path": "The suboccipital triangle lies lateral to it."
+  },
+  {
+   "k": "rcpmin_right",
+   "en": "Right rectus capitis posterior minor",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The small muscle beside the midline between the back arch of C1 and the skull.",
+   "path": "It is connected to the dura and has been linked to headache that starts in the neck."
+  },
+  {
+   "k": "rcpmin_left",
+   "en": "Left rectus capitis posterior minor",
+   "sys": "Suboccipital muscles",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The small muscle beside the midline between the back arch of C1 and the skull.",
+   "path": "It is connected to the dura and has been linked to headache that starts in the neck."
+  },
+  {
+   "k": "scm_right",
+   "en": "Right sternocleidomastoid",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the mastoid to the sternum and clavicle, and divides the neck into front and back triangles.",
+   "path": "A swelling in a newborn with a tilted head suggests congenital torticollis."
+  },
+  {
+   "k": "scm_left",
+   "en": "Left sternocleidomastoid",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the mastoid to the sternum and clavicle, and divides the neck into front and back triangles.",
+   "path": "A swelling in a newborn with a tilted head suggests congenital torticollis."
+  },
+  {
+   "k": "sca_right",
+   "en": "Right anterior scalene",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs to the first rib. The phrenic nerve lies on its front surface.",
+   "path": "The brachial plexus and subclavian artery pass between it and the middle scalene. Look here in thoracic outlet syndrome."
+  },
+  {
+   "k": "sca_left",
+   "en": "Left anterior scalene",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs to the first rib. The phrenic nerve lies on its front surface.",
+   "path": "The brachial plexus and subclavian artery pass between it and the middle scalene. Look here in thoracic outlet syndrome."
+  },
+  {
+   "k": "scm2_right",
+   "en": "Right middle scalene",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The largest scalene muscle, behind the brachial plexus.",
+   "path": "It borders the gap through which the brachial plexus leaves the neck."
+  },
+  {
+   "k": "scm2_left",
+   "en": "Left middle scalene",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The largest scalene muscle, behind the brachial plexus.",
+   "path": "It borders the gap through which the brachial plexus leaves the neck."
+  },
+  {
+   "k": "sp_right",
+   "en": "Right posterior scalene",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The smallest scalene, behind the middle scalene. It runs to the second rib. The border between the two is often faint.",
+   "path": "It helps to tell the scalene group from the levator scapulae behind it."
+  },
+  {
+   "k": "sp_left",
+   "en": "Left posterior scalene",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The smallest scalene, behind the middle scalene. It runs to the second rib. The border between the two is often faint.",
+   "path": "It helps to tell the scalene group from the levator scapulae behind it."
+  },
+  {
+   "k": "lcol_right",
+   "en": "Right longus colli and longus capitis",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The muscles in front of the spine. Longus capitis is the bulky upper part near the skull. No continuous line separates the two on these images, so they share one label. It is approximate at C6 to T1.",
+   "path": "Fluid in front of them after trauma or infection widens the prevertebral space. On CT the soft tissue here is normally up to 6 mm at C2 and 18 mm at C6."
+  },
+  {
+   "k": "lcol_left",
+   "en": "Left longus colli and longus capitis",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The muscles in front of the spine. Longus capitis is the bulky upper part near the skull. No continuous line separates the two on these images, so they share one label. It is approximate at C6 to T1.",
+   "path": "Fluid in front of them after trauma or infection widens the prevertebral space. On CT the soft tissue here is normally up to 6 mm at C2 and 18 mm at C6."
+  },
+  {
+   "k": "strap_right",
+   "en": "Right infrahyoid (strap) muscles",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Thin muscles in front of the larynx and thyroid. The individual muscles share one label, and it is approximate near the hyoid.",
+   "path": "They mark the front border of the thyroid gland."
+  },
+  {
+   "k": "strap_left",
+   "en": "Left infrahyoid (strap) muscles",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "Thin muscles in front of the larynx and thyroid. The individual muscles share one label, and it is approximate near the hyoid.",
+   "path": "They mark the front border of the thyroid gland."
+  },
+  {
+   "k": "dig_right",
+   "en": "Right digastric muscle, posterior belly",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the mastoid toward the hyoid. The carotid arteries and jugular vein lie deep to it.",
+   "path": "It is a landmark between the parotid space and the carotid space."
+  },
+  {
+   "k": "dig_left",
+   "en": "Left digastric muscle, posterior belly",
+   "sys": "Front and side of the neck",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the mastoid toward the hyoid. The carotid arteries and jugular vein lie deep to it.",
+   "path": "It is a landmark between the parotid space and the carotid space."
+  },
+  {
+   "k": "air",
+   "en": "Airway: pharynx, larynx and trachea",
+   "sys": "Airway & glands",
+   "hu": "Black on both sequences",
+   "tip": "From top to bottom: nasopharynx, oropharynx, larynx and trachea. Air is continuous and no visible line separates the parts, so they share one label. The larynx ends at the cricoid cartilage, at about C6.",
+   "path": "A narrow or shifted airway suggests a mass. Swallowing blurs the images at this level."
+  },
+  {
+   "k": "piri_right",
+   "en": "Right piriform sinus",
+   "sys": "Airway & glands",
+   "hu": "Black on both sequences",
+   "tip": "The pocket of the hypopharynx beside the larynx. It is labeled only where tissue separates it from the rest of the airway.",
+   "path": "A common hidden site of throat cancer. The two sides often differ in how much air they hold."
+  },
+  {
+   "k": "piri_left",
+   "en": "Left piriform sinus",
+   "sys": "Airway & glands",
+   "hu": "Black on both sequences",
+   "tip": "The pocket of the hypopharynx beside the larynx. It is labeled only where tissue separates it from the rest of the airway.",
+   "path": "A common hidden site of throat cancer. The two sides often differ in how much air they hold."
+  },
+  {
+   "k": "phw_right",
+   "en": "Right lateral pharyngeal wall and palatine tonsil",
+   "sys": "Airway & glands",
+   "hu": "T1: similar to muscle",
+   "tip": "The soft tissue beside the throat. The tonsil and the muscle around it share one label.",
+   "path": "Tonsils are often large in young adults. One-sided enlargement needs a look in the mouth."
+  },
+  {
+   "k": "phw_left",
+   "en": "Left lateral pharyngeal wall and palatine tonsil",
+   "sys": "Airway & glands",
+   "hu": "T1: similar to muscle",
+   "tip": "The soft tissue beside the throat. The tonsil and the muscle around it share one label.",
+   "path": "Tonsils are often large in young adults. One-sided enlargement needs a look in the mouth."
+  },
+  {
+   "k": "epi",
+   "en": "Epiglottis",
+   "sys": "Airway & glands",
+   "hu": "T1: gray, between dark air",
+   "tip": "The thin flap behind the tongue base.",
+   "path": "Thickening suggests inflammation or a tumor."
+  },
+  {
+   "k": "hyoid",
+   "en": "Hyoid bone",
+   "sys": "Airway & glands",
+   "hu": "T1: gray marrow with a thin dark edge",
+   "tip": "The U-shaped bone above the thyroid cartilage, at about C3. Only its body is labeled.",
+   "path": "It is a landmark on axial slices: the submandibular glands lie above and beside it, and the larynx below it."
+  },
+  {
+   "k": "peg",
+   "en": "Pre-epiglottic fat",
+   "sys": "Airway & glands",
+   "hu": "T1: bright",
+   "tip": "The fat in front of the epiglottis.",
+   "path": "Tumor that replaces this fat changes the stage of a cancer of the larynx."
+  },
+  {
+   "k": "lar",
+   "en": "Larynx: vocal folds and soft tissue",
+   "sys": "Airway & glands",
+   "hu": "T1: gray, with cartilage around it",
+   "tip": "It lies in front of C5 in this person.",
+   "path": "A fixed vocal fold can come from a recurrent nerve injury, for example after surgery on the front of the spine."
+  },
+  {
+   "k": "tcl_right",
+   "en": "Right thyroid cartilage lamina",
+   "sys": "Airway & glands",
+   "hu": "T1: bright fatty marrow inside a dark edge where it has turned to bone; gray to dark elsewhere",
+   "tip": "The two laminae meet in front at the Adam’s apple.",
+   "path": "Uneven bone formation is normal and can look like tumor invasion."
+  },
+  {
+   "k": "tcl_left",
+   "en": "Left thyroid cartilage lamina",
+   "sys": "Airway & glands",
+   "hu": "T1: bright fatty marrow inside a dark edge where it has turned to bone; gray to dark elsewhere",
+   "tip": "The two laminae meet in front at the Adam’s apple.",
+   "path": "Uneven bone formation is normal and can look like tumor invasion."
+  },
+  {
+   "k": "tch_right",
+   "en": "Right superior horn of the thyroid cartilage",
+   "sys": "Airway & glands",
+   "hu": "T1: dark",
+   "tip": "It points up from the back edge of the lamina toward the hyoid.",
+   "path": "It can break in strangulation. Do not mistake it for a foreign body or a vessel."
+  },
+  {
+   "k": "tch_left",
+   "en": "Left superior horn of the thyroid cartilage",
+   "sys": "Airway & glands",
+   "hu": "T1: dark",
+   "tip": "It points up from the back edge of the lamina toward the hyoid.",
+   "path": "It can break in strangulation. Do not mistake it for a foreign body or a vessel."
+  },
+  {
+   "k": "cric",
+   "en": "Cricoid cartilage",
+   "sys": "Airway & glands",
+   "hu": "T1: bright fatty marrow inside a dark edge where it has turned to bone; gray to dark elsewhere",
+   "tip": "The only full ring of the airway, at about C6. It marks the lower end of the larynx.",
+   "path": "Cancer that destroys it usually rules out surgery that saves the voice."
+  },
+  {
+   "k": "aryt_right",
+   "en": "Right arytenoid cartilage",
+   "sys": "Airway & glands",
+   "hu": "T1: bright fatty marrow inside a dark edge where it has turned to bone; gray to dark elsewhere",
+   "tip": "It sits on top of the back of the cricoid and moves the vocal fold. The label is approximate.",
+   "path": "It can be dislocated by a breathing tube."
+  },
+  {
+   "k": "aryt_left",
+   "en": "Left arytenoid cartilage",
+   "sys": "Airway & glands",
+   "hu": "T1: bright fatty marrow inside a dark edge where it has turned to bone; gray to dark elsewhere",
+   "tip": "It sits on top of the back of the cricoid and moves the vocal fold. The label is approximate.",
+   "path": "It can be dislocated by a breathing tube."
+  },
+  {
+   "k": "hypo",
+   "en": "Hypopharynx and pharyngeal constrictors",
+   "sys": "Airway & glands",
+   "hu": "T1: similar to muscle",
+   "tip": "The muscular tube behind the larynx. It passes into the esophagus at about C6.",
+   "path": "Swelling here is common after anterior cervical surgery."
+  },
+  {
+   "k": "eso",
+   "en": "Esophagus",
+   "sys": "Airway & glands",
+   "hu": "T1: similar to muscle",
+   "tip": "It starts at about C6 and lies behind the trachea.",
+   "path": "It lies directly in front of the spine and can be hurt by a loose screw or during anterior surgery."
+  },
+  {
+   "k": "thy_right",
+   "en": "Right thyroid lobe",
+   "sys": "Airway & glands",
+   "hu": "T1: slightly brighter than muscle",
+   "tip": "It lies beside the lower larynx and upper trachea, medial to the carotid artery.",
+   "path": "Nodules are a common chance finding on cervical spine MRI. Ultrasound is the next step when one is needed."
+  },
+  {
+   "k": "thy_left",
+   "en": "Left thyroid lobe",
+   "sys": "Airway & glands",
+   "hu": "T1: slightly brighter than muscle",
+   "tip": "It lies beside the lower larynx and upper trachea, medial to the carotid artery.",
+   "path": "Nodules are a common chance finding on cervical spine MRI. Ultrasound is the next step when one is needed."
+  },
+  {
+   "k": "par_right",
+   "en": "Right parotid gland",
+   "sys": "Airway & glands",
+   "hu": "T1: darker than muscle on this MPRAGE",
+   "tip": "It lies behind and outside the jaw. The label covers the part that can be seen clearly.",
+   "path": "Most parotid masses are benign, but every one needs a workup."
+  },
+  {
+   "k": "par_left",
+   "en": "Left parotid gland",
+   "sys": "Airway & glands",
+   "hu": "T1: darker than muscle on this MPRAGE",
+   "tip": "It lies behind and outside the jaw. The label covers the part that can be seen clearly.",
+   "path": "Most parotid masses are benign, but every one needs a workup."
+  },
+  {
+   "k": "smg_right",
+   "en": "Right submandibular gland",
+   "sys": "Airway & glands",
+   "hu": "T1: darker than muscle on this MPRAGE",
+   "tip": "It lies below the jaw. Its label is approximate.",
+   "path": "A swollen gland that hurts at meals suggests a duct stone."
+  },
+  {
+   "k": "smg_left",
+   "en": "Left submandibular gland",
+   "sys": "Airway & glands",
+   "hu": "T1: darker than muscle on this MPRAGE",
+   "tip": "It lies below the jaw. Its label is approximate.",
+   "path": "A swollen gland that hurts at meals suggests a duct stone."
+  },
+  {
+   "k": "pal",
+   "en": "Soft palate and uvula",
+   "sys": "Airway & glands",
+   "hu": "T1: gray to bright",
+   "tip": "It separates the nose from the mouth part of the throat.",
+   "path": "A long, thick palate is common in snoring and sleep apnea."
+  },
+  {
+   "k": "tong",
+   "en": "Tongue",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T1: gray, streaked with fat",
+   "tip": "Only the back part is shown, because the face was removed from the public data.",
+   "path": "It is not the target of a spine MRI, but look for a mass at its base."
+  },
+  {
+   "k": "mass_right",
+   "en": "Right masseter",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The chewing muscle outside the jaw.",
+   "path": "Enlargement on both sides is common in people who grind their teeth."
+  },
+  {
+   "k": "mass_left",
+   "en": "Left masseter",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The chewing muscle outside the jaw.",
+   "path": "Enlargement on both sides is common in people who grind their teeth."
+  },
+  {
+   "k": "mpt_right",
+   "en": "Right medial pterygoid",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The chewing muscle inside the jaw.",
+   "path": "Dental infection can spread into it and lock the jaw."
+  },
+  {
+   "k": "mpt_left",
+   "en": "Left medial pterygoid",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "The chewing muscle inside the jaw.",
+   "path": "Dental infection can spread into it and lock the jaw."
+  },
+  {
+   "k": "lpt_right",
+   "en": "Right lateral pterygoid",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It opens the jaw and pulls the joint disc forward.",
+   "path": "Only its lower part is on these images."
+  },
+  {
+   "k": "lpt_left",
+   "en": "Left lateral pterygoid",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It opens the jaw and pulls the joint disc forward.",
+   "path": "Only its lower part is on these images."
+  },
+  {
+   "k": "tem_right",
+   "en": "Right temporalis",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the side of the skull to the coronoid process of the jaw. Only its lower end is on these images.",
+   "path": "It closes the jaw. Shrinkage on one side suggests damage of the mandibular nerve."
+  },
+  {
+   "k": "tem_left",
+   "en": "Left temporalis",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T2: dark. T1: intermediate gray, with thin dark fascia between muscles",
+   "tip": "It runs from the side of the skull to the coronoid process of the jaw. Only its lower end is on these images.",
+   "path": "It closes the jaw. Shrinkage on one side suggests damage of the mandibular nerve."
+  },
+  {
+   "k": "mand_right",
+   "en": "Right mandible",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T1: dark edge with bright fatty marrow",
+   "tip": "The ramus and angle of the jaw, between the masseter and the medial pterygoid. The front part is not on these images.",
+   "path": "Dark marrow on one side suggests infection, radiation damage or tumor."
+  },
+  {
+   "k": "mand_left",
+   "en": "Left mandible",
+   "sys": "Chewing muscles & tongue",
+   "hu": "T1: dark edge with bright fatty marrow",
+   "tip": "The ramus and angle of the jaw, between the masseter and the medial pterygoid. The front part is not on these images.",
+   "path": "Dark marrow on one side suggests infection, radiation damage or tumor."
+  },
+  {
+   "k": "efat",
+   "en": "Posterior epidural and interlaminar fat",
+   "sys": "Fat",
+   "hu": "Bright on T1; bright on T2 without fat suppression",
+   "tip": "Fat behind the dura, between the laminae. The neck has much less than the lumbar spine.",
+   "path": "Fluid or soft tissue that replaces it suggests a hematoma or abscess."
+  },
+  {
+   "k": "subq",
+   "en": "Subcutaneous fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "Fat under the skin.",
+   "path": "A thick pad at the base of the neck can be normal, or occur with steroid use."
+  },
+  {
+   "k": "rpf",
+   "en": "Retropharyngeal fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "A thin layer between the pharynx and the muscles in front of the spine.",
+   "path": "Infection from the throat can spread down here into the chest. Look for fluid or a wide space."
+  },
+  {
+   "k": "ppf_right",
+   "en": "Right parapharyngeal fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "The triangle of fat beside the pharynx.",
+   "path": "The direction in which it is pushed shows where a mass comes from."
+  },
+  {
+   "k": "ppf_left",
+   "en": "Left parapharyngeal fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "The triangle of fat beside the pharynx.",
+   "path": "The direction in which it is pushed shows where a mass comes from."
+  },
+  {
+   "k": "pgf_right",
+   "en": "Right paraglottic fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "The thin fat between the vocal folds and the thyroid cartilage.",
+   "path": "Cancer of the larynx can spread through it from one level to another."
+  },
+  {
+   "k": "pgf_left",
+   "en": "Left paraglottic fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "The thin fat between the vocal folds and the thyroid cartilage.",
+   "path": "Cancer of the larynx can spread through it from one level to another."
+  },
+  {
+   "k": "sof",
+   "en": "Suboccipital and interspinous fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "Fat between the skull, the arches of C1 and C2 and the small muscles below the skull.",
+   "path": "Edema here after trauma suggests a ligament injury."
+  },
+  {
+   "k": "pcf_right",
+   "en": "Right posterior cervical space fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "Fat behind the sternocleidomastoid muscle, in the posterior triangle. It holds the accessory nerve and lymph nodes. Small vessels and nodes in it are not labeled one by one.",
+   "path": "Look here for enlarged lymph nodes."
+  },
+  {
+   "k": "pcf_left",
+   "en": "Left posterior cervical space fat",
+   "sys": "Fat",
+   "hu": "Bright on T1",
+   "tip": "Fat behind the sternocleidomastoid muscle, in the posterior triangle. It holds the accessory nerve and lymph nodes. Small vessels and nodes in it are not labeled one by one.",
+   "path": "Look here for enlarged lymph nodes."
+  }
+ ]
+}

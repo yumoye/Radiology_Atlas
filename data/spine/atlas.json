@@ -1,0 +1,1883 @@
+{
+ "cols": 230,
+ "rows": 296,
+ "n": 626,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 40,
+ "label": {
+  "scale": 1,
+  "cols": 230,
+  "rows": 296,
+  "n": 626,
+  "files": 40,
+  "smooth": 1
+ },
+ "pixel": [
+  0.469,
+  0.469
+ ],
+ "thick": 0.469,
+ "offset": -1024,
+ "regions": [
+  [
+   "T10–T11",
+   0
+  ],
+  [
+   "T12",
+   113
+  ],
+  [
+   "L1",
+   174
+  ],
+  [
+   "L2",
+   237
+  ],
+  [
+   "L3",
+   306
+  ],
+  [
+   "L4",
+   381
+  ],
+  [
+   "L5",
+   457
+  ],
+  [
+   "Sacrum",
+   537
+  ]
+ ],
+ "systems": {
+  "Nerve roots": "#f2ec7a",
+  "Cord & thecal sac": "#7cc4ff",
+  "Discs": "#4fd8d0",
+  "Ligaments": "#ffc46b",
+  "Facet joints": "#ffd0e6",
+  "Vertebral bodies": "#c5ccd6",
+  "Posterior elements": "#e3b98f",
+  "Sacrum & pelvis": "#a9b8cf",
+  "Back muscles": "#ff9d7a",
+  "Vessels": "#ff6b78",
+  "Epidural space": "#9ad48f",
+  "Abdominal organs": "#c49bff",
+  "Fascia & fat": "#a9b3a0"
+ },
+ "structures": [
+  {
+   "k": "cord",
+   "en": "Spinal cord",
+   "sys": "Cord & thecal sac",
+   "hu": "Gray, darker than the fluid around it",
+   "tip": "The lower thoracic cord, with the lumbar enlargement behind T10 to T12.",
+   "path": "Look for bright signal inside the cord on two planes: ischemia, inflammation, compression or tumor. Dark flow voids on its surface suggest a dural arteriovenous fistula."
+  },
+  {
+   "k": "conus",
+   "en": "Conus medullaris",
+   "sys": "Cord & thecal sac",
+   "hu": "Gray, tapering in bright fluid",
+   "tip": "The tapered end of the cord. Here it ends close to the L1–L2 disc, which is within the usual range in adults (T12 to L2, most often near L1).",
+   "path": "A conus below L2 in an adult is low and should prompt a search for a tethered cord, a thick or fatty filum and a hidden spinal defect."
+  },
+  {
+   "k": "cauda",
+   "en": "Cauda equina, other roots",
+   "sys": "Cord & thecal sac",
+   "hu": "Thin gray lines and dots in bright fluid",
+   "tip": "The lumbar, sacral and coccygeal roots below the conus, with the filum terminale. Roots that can be followed one by one have labels of their own. In a person lying on the back they sink to the back of the sac, and the roots that leave next lie at the front and side.",
+   "path": "Crowded, wavy roots mean stenosis. Roots stuck together or to the wall (empty-looking sac) suggest arachnoiditis. A large central disc herniation can compress all of them: cauda equina syndrome is an emergency."
+  },
+  {
+   "k": "csf",
+   "en": "Cerebrospinal fluid in the thecal sac",
+   "sys": "Cord & thecal sac",
+   "hu": "The brightest tissue here",
+   "tip": "Fluid in the dural sac, which ends at about S2. The dura is the thin dark line around it.",
+   "path": "Judge central stenosis by how much fluid is left around the roots. Dark streaks in the fluid, mostly in the thoracic part, are often flow artifacts."
+  },
+  {
+   "k": "dura",
+   "en": "Dura and arachnoid",
+   "sys": "Cord & thecal sac",
+   "hu": "Thin dark line between bright fluid and bright fat",
+   "tip": "The wall of the thecal sac. On MRI dura and arachnoid look like one line.",
+   "path": "In an epidural collection this line is pushed toward the roots. A subdural collection lies inside it."
+  },
+  {
+   "k": "l4i_right",
+   "en": "Right L4 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies at the front and side of the sac and leaves it just above the L4 pedicle.",
+   "path": "Compression at L3–L4 in the lateral part of the sac affects this root before it leaves."
+  },
+  {
+   "k": "l4i_left",
+   "en": "Left L4 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies at the front and side of the sac and leaves it just above the L4 pedicle.",
+   "path": "Compression at L3–L4 in the lateral part of the sac affects this root before it leaves."
+  },
+  {
+   "k": "l5i_right",
+   "en": "Right L5 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies at the front and side of the sac at L4–L5 and leaves it behind the body of L5.",
+   "path": "This is the traversing root at L4–L5. A paracentral herniation at that level meets it here or in the lateral recess."
+  },
+  {
+   "k": "l5i_left",
+   "en": "Left L5 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies at the front and side of the sac at L4–L5 and leaves it behind the body of L5.",
+   "path": "This is the traversing root at L4–L5. A paracentral herniation at that level meets it here or in the lateral recess."
+  },
+  {
+   "k": "s1i_right",
+   "en": "Right S1 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "Below the exit of L5 it is the thickest root at the front and side of the sac.",
+   "path": "This is the traversing root at L5–S1. Compare its size and position with the other side."
+  },
+  {
+   "k": "s1i_left",
+   "en": "Left S1 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "Below the exit of L5 it is the thickest root at the front and side of the sac.",
+   "path": "This is the traversing root at L5–S1. Compare its size and position with the other side."
+  },
+  {
+   "k": "s2i_right",
+   "en": "Right S2 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies behind and medial to the S1 root and leaves near the lower end of the sac.",
+   "path": "The roots S2 to S4 supply the bladder and bowel. Loss of the fluid around them fits with cauda equina compression."
+  },
+  {
+   "k": "s2i_left",
+   "en": "Left S2 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies behind and medial to the S1 root and leaves near the lower end of the sac.",
+   "path": "The roots S2 to S4 supply the bladder and bowel. Loss of the fluid around them fits with cauda equina compression."
+  },
+  {
+   "k": "s3i_right",
+   "en": "Right S3 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies close to the midline at the back of the sac. This label ends where the root can no longer be followed.",
+   "path": "The roots S2 to S4 supply the bladder and bowel. Loss of the fluid around them fits with cauda equina compression."
+  },
+  {
+   "k": "s3i_left",
+   "en": "Left S3 root in the thecal sac",
+   "sys": "Nerve roots",
+   "hu": "Dark dot or short line in bright fluid on axial slices",
+   "tip": "It lies close to the midline at the back of the sac. This label ends where the root can no longer be followed.",
+   "path": "The roots S2 to S4 supply the bladder and bowel. Loss of the fluid around them fits with cauda equina compression."
+  },
+  {
+   "k": "l1_right",
+   "en": "Right L1 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves the canal under the pedicle of L1 and passes the L1–L2 disc. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "Disc herniation is uncommon at this level. Groin pain with a normal lumbar MRI should turn attention to the hip and the abdominal wall. The gray L1 nerve has little contrast to the veins around it, so this label is approximate."
+  },
+  {
+   "k": "l1_left",
+   "en": "Left L1 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves the canal under the pedicle of L1 and passes the L1–L2 disc. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "Disc herniation is uncommon at this level. Groin pain with a normal lumbar MRI should turn attention to the hip and the abdominal wall. The gray L1 nerve has little contrast to the veins around it, so this label is approximate."
+  },
+  {
+   "k": "l2_right",
+   "en": "Right L2 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L2 and enters the psoas muscle, where it joins the lumbar plexus. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "A far lateral L2–L3 herniation can press on it outside the canal. Always look beside the disc, not only behind it."
+  },
+  {
+   "k": "l2_left",
+   "en": "Left L2 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L2 and enters the psoas muscle, where it joins the lumbar plexus. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "A far lateral L2–L3 herniation can press on it outside the canal. Always look beside the disc, not only behind it."
+  },
+  {
+   "k": "l3_right",
+   "en": "Right L3 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L3 and contributes to the femoral and obturator nerves. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "Compression causes pain in the front of the thigh and a weak knee extension. Look for a lateral L3–L4 herniation or a paracentral L2–L3 herniation."
+  },
+  {
+   "k": "l3_left",
+   "en": "Left L3 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L3 and contributes to the femoral and obturator nerves. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "Compression causes pain in the front of the thigh and a weak knee extension. Look for a lateral L3–L4 herniation or a paracentral L2–L3 herniation."
+  },
+  {
+   "k": "l4_right",
+   "en": "Right L4 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L4 through the L4–L5 foramen. It contributes to the femoral nerve and, through the lumbosacral trunk, to the sciatic nerve. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "A paracentral L3–L4 herniation and a foraminal L4–L5 herniation can both press on L4. The knee reflex may be reduced."
+  },
+  {
+   "k": "l4_left",
+   "en": "Left L4 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L4 through the L4–L5 foramen. It contributes to the femoral nerve and, through the lumbosacral trunk, to the sciatic nerve. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "A paracentral L3–L4 herniation and a foraminal L4–L5 herniation can both press on L4. The knee reflex may be reduced."
+  },
+  {
+   "k": "l5_right",
+   "en": "Right L5 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L5 through the L5–S1 foramen and runs over the sacral ala. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "A paracentral L4–L5 herniation is the classic cause of L5 compression. Spondylolysis with slip narrows the L5–S1 foramen. Weak lifting of the foot is typical."
+  },
+  {
+   "k": "l5_left",
+   "en": "Left L5 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves under the pedicle of L5 through the L5–S1 foramen and runs over the sacral ala. The dorsal root ganglion is the oval swelling of the nerve in the foramen.",
+   "path": "A paracentral L4–L5 herniation is the classic cause of L5 compression. Spondylolysis with slip narrows the L5–S1 foramen. Weak lifting of the foot is typical."
+  },
+  {
+   "k": "s1_right",
+   "en": "Right S1 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves the sac near the L5–S1 disc, runs down in the lateral recess and passes through the first sacral foramen. It is the thickest root here. The ganglion usually lies inside the sacral canal.",
+   "path": "A paracentral L5–S1 herniation pushes it backward. Compare both sides on axial slices: one root that is displaced or swollen stands out. The ankle reflex may be reduced."
+  },
+  {
+   "k": "s1_left",
+   "en": "Left S1 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves the sac near the L5–S1 disc, runs down in the lateral recess and passes through the first sacral foramen. It is the thickest root here. The ganglion usually lies inside the sacral canal.",
+   "path": "A paracentral L5–S1 herniation pushes it backward. Compare both sides on axial slices: one root that is displaced or swollen stands out. The ankle reflex may be reduced."
+  },
+  {
+   "k": "s2_right",
+   "en": "Right S2 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves the sac near its lower end and passes through the second sacral foramen. The ganglion usually lies inside the sacral canal.",
+   "path": "Tarlov (perineural) cysts are common here. They have the signal of fluid and most cause no symptoms."
+  },
+  {
+   "k": "s2_left",
+   "en": "Left S2 nerve root and ganglion",
+   "sys": "Nerve roots",
+   "hu": "Intermediate gray in bright fat, with fine darker bundles inside",
+   "tip": "It leaves the sac near its lower end and passes through the second sacral foramen. The ganglion usually lies inside the sacral canal.",
+   "path": "Tarlov (perineural) cysts are common here. They have the signal of fluid and most cause no symptoms."
+  },
+  {
+   "k": "l5s1_np",
+   "en": "L5–S1 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "The lowest disc, wedge-shaped and tilted. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. With L4–L5 the most common level of herniation. A paracentral herniation meets the S1 root, a foraminal one the L5 root. Epidural fat is thick here, so a herniation may not reach the sac."
+  },
+  {
+   "k": "l5s1_af",
+   "en": "L5–S1 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "The lowest disc, wedge-shaped and tilted. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. With L4–L5 the most common level of herniation. A paracentral herniation meets the S1 root, a foraminal one the L5 root. Epidural fat is thick here, so a herniation may not reach the sac."
+  },
+  {
+   "k": "l4l5_np",
+   "en": "L4–L5 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "It lies near the line between the iliac crests. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. With L5–S1 the most common level of herniation. A paracentral herniation meets the L5 root. Degenerative slip is most common at this level."
+  },
+  {
+   "k": "l4l5_af",
+   "en": "L4–L5 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "It lies near the line between the iliac crests. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. With L5–S1 the most common level of herniation. A paracentral herniation meets the L5 root. Degenerative slip is most common at this level."
+  },
+  {
+   "k": "l3l4_np",
+   "en": "L3–L4 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "It lies just above the usual level of the aortic bifurcation. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. A paracentral herniation meets the L4 root, a foraminal or far lateral one the L3 root."
+  },
+  {
+   "k": "l3l4_af",
+   "en": "L3–L4 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "It lies just above the usual level of the aortic bifurcation. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. A paracentral herniation meets the L4 root, a foraminal or far lateral one the L3 root."
+  },
+  {
+   "k": "l2l3_np",
+   "en": "L2–L3 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "The canal behind it is wide and holds the full cauda equina. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. Herniations are less common here. Foraminal and far lateral ones make up a larger share than at the lower levels."
+  },
+  {
+   "k": "l2l3_af",
+   "en": "L2–L3 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "The canal behind it is wide and holds the full cauda equina. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. Herniations are less common here. Foraminal and far lateral ones make up a larger share than at the lower levels."
+  },
+  {
+   "k": "l1l2_np",
+   "en": "L1–L2 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "The tip of the conus lies close to this level. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. A herniation here can press on the conus as well as on the roots."
+  },
+  {
+   "k": "l1l2_af",
+   "en": "L1–L2 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "The tip of the conus lies close to this level. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. A herniation here can press on the conus as well as on the roots."
+  },
+  {
+   "k": "t12l1_np",
+   "en": "T12–L1 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "The disc of the thoracolumbar junction. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. The junction takes much of the load in falls, so look for fractures of the bodies next to it."
+  },
+  {
+   "k": "t12l1_af",
+   "en": "T12–L1 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "The disc of the thoracolumbar junction. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. The junction takes much of the load in falls, so look for fractures of the bodies next to it."
+  },
+  {
+   "k": "t11t12_np",
+   "en": "T11–T12 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "A thin disc in front of the cord. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. Herniations here can compress the cord and are often calcified, which is seen better on CT."
+  },
+  {
+   "k": "t11t12_af",
+   "en": "T11–T12 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "A thin disc in front of the cord. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. Herniations here can compress the cord and are often calcified, which is seen better on CT."
+  },
+  {
+   "k": "t10t11_np",
+   "en": "T10–T11 disc, nucleus pulposus",
+   "sys": "Discs",
+   "hu": "Brighter than the annulus in a healthy disc, because it is rich in water",
+   "tip": "A thin thoracic disc in front of the cord. The nucleus is the soft center of the disc. A thin dark cleft across it is normal in adults.",
+   "path": "Loss of brightness and of height marks degeneration; the Pfirrmann scale grades it from I to V on T2-weighted sagittal images. Search it on sagittal slices; routine axial slices often stop below this level."
+  },
+  {
+   "k": "t10t11_af",
+   "en": "T10–T11 disc, annulus fibrosus",
+   "sys": "Discs",
+   "hu": "Very dark",
+   "tip": "A thin thoracic disc in front of the cord. The annulus is the firm ring of collagen around the nucleus. It blends with the longitudinal ligaments.",
+   "path": "A small bright spot in the back of the annulus is a fissure (high-intensity zone). It is also found in people without pain. Search it on sagittal slices; routine axial slices often stop below this level."
+  },
+  {
+   "k": "s1s2",
+   "en": "Remnant S1–S2 disc",
+   "sys": "Discs",
+   "hu": "Dark, with a slightly brighter center",
+   "tip": "A thin remainder of the disc between the first two sacral segments, common and normal.",
+   "path": "If this disc is as large as a lumbar disc, think of a transitional vertebra and check the numbering of all levels before you report."
+  },
+  {
+   "k": "t10_iep",
+   "en": "T10 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "t11_sep",
+   "en": "T11 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "t11_iep",
+   "en": "T11 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "t12_sep",
+   "en": "T12 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "t12_iep",
+   "en": "T12 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l1_sep",
+   "en": "L1 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l1_iep",
+   "en": "L1 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l2_sep",
+   "en": "L2 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l2_iep",
+   "en": "L2 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l3_sep",
+   "en": "L3 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l3_iep",
+   "en": "L3 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l4_sep",
+   "en": "L4 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l4_iep",
+   "en": "L4 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l5_sep",
+   "en": "L5 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "l5_iep",
+   "en": "L5 inferior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node."
+  },
+  {
+   "k": "s1_sep",
+   "en": "S1 superior end plate",
+   "sys": "Discs",
+   "hu": "Thin black line",
+   "tip": "Bone and cartilage between disc and vertebral body. The disc receives most of its nutrition through it.",
+   "path": "Modic changes are signal changes of the marrow beside the end plate: type 1 dark on T1 and bright on T2, type 2 bright on T1, type 3 dark on both. A dent is a Schmorl node. The angle of this end plate to the horizontal is the sacral slope."
+  },
+  {
+   "k": "all",
+   "en": "Anterior longitudinal ligament",
+   "sys": "Ligaments",
+   "hu": "Black",
+   "tip": "A band along the front of the bodies and discs. It limits extension.",
+   "path": "It cannot be told apart from cortical bone and annulus. After extension trauma, look for a gap with bright fluid in front of the disc."
+  },
+  {
+   "k": "pll",
+   "en": "Posterior longitudinal ligament",
+   "sys": "Ligaments",
+   "hu": "Black",
+   "tip": "Runs along the back of the bodies, narrow behind the bodies and wide behind the discs. Behind the bodies, veins and fat lift it away from the bone.",
+   "path": "It is strong in the midline, so herniations tend to pass beside it. It often cannot be told apart from the dura or the annulus."
+  },
+  {
+   "k": "lf_t11t12",
+   "en": "T11–T12 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "lf_t12l1",
+   "en": "T12–L1 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "lf_l1l2",
+   "en": "L1–L2 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "lf_l2l3",
+   "en": "L2–L3 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "lf_l3l4",
+   "en": "L3–L4 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "lf_l4l5",
+   "en": "L4–L5 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "lf_l5s1",
+   "en": "L5–S1 ligamentum flavum",
+   "sys": "Ligaments",
+   "hu": "Black to dark gray",
+   "tip": "Joins the laminae of the two vertebrae and forms the back wall of the canal. Its two halves form a V on axial slices, with fat in the angle. At the side it blends with the capsule of the facet joint.",
+   "path": "Thickening, often given as more than 4 mm, narrows the canal from behind, together with the facet joints. Bright cysts beside it usually come from the facet joint."
+  },
+  {
+   "k": "isl_t11t12",
+   "en": "T11–T12 interspinous ligament",
+   "sys": "Ligaments",
+   "hu": "Mixed dark and bright streaks",
+   "tip": "A thin sheet between two spinous processes. Streaks of fat inside it are normal.",
+   "path": "Bright fluid signal on fat-suppressed images after trauma means injury of the posterior ligaments. Fluid between spinous processes that touch each other is typical of Baastrup disease."
+  },
+  {
+   "k": "isl_t12l1",
+   "en": "T12–L1 interspinous ligament",
+   "sys": "Ligaments",
+   "hu": "Mixed dark and bright streaks",
+   "tip": "A thin sheet between two spinous processes. Streaks of fat inside it are normal.",
+   "path": "Bright fluid signal on fat-suppressed images after trauma means injury of the posterior ligaments. Fluid between spinous processes that touch each other is typical of Baastrup disease."
+  },
+  {
+   "k": "isl_l1l2",
+   "en": "L1–L2 interspinous ligament",
+   "sys": "Ligaments",
+   "hu": "Mixed dark and bright streaks",
+   "tip": "A thin sheet between two spinous processes. Streaks of fat inside it are normal.",
+   "path": "Bright fluid signal on fat-suppressed images after trauma means injury of the posterior ligaments. Fluid between spinous processes that touch each other is typical of Baastrup disease."
+  },
+  {
+   "k": "isl_l2l3",
+   "en": "L2–L3 interspinous ligament",
+   "sys": "Ligaments",
+   "hu": "Mixed dark and bright streaks",
+   "tip": "A thin sheet between two spinous processes. Streaks of fat inside it are normal.",
+   "path": "Bright fluid signal on fat-suppressed images after trauma means injury of the posterior ligaments. Fluid between spinous processes that touch each other is typical of Baastrup disease."
+  },
+  {
+   "k": "isl_l3l4",
+   "en": "L3–L4 interspinous ligament",
+   "sys": "Ligaments",
+   "hu": "Mixed dark and bright streaks",
+   "tip": "A thin sheet between two spinous processes. Streaks of fat inside it are normal.",
+   "path": "Bright fluid signal on fat-suppressed images after trauma means injury of the posterior ligaments. Fluid between spinous processes that touch each other is typical of Baastrup disease."
+  },
+  {
+   "k": "isl_l4l5",
+   "en": "L4–L5 interspinous ligament",
+   "sys": "Ligaments",
+   "hu": "Mixed dark and bright streaks",
+   "tip": "A thin sheet between two spinous processes. Streaks of fat inside it are normal.",
+   "path": "Bright fluid signal on fat-suppressed images after trauma means injury of the posterior ligaments. Fluid between spinous processes that touch each other is typical of Baastrup disease."
+  },
+  {
+   "k": "ssl",
+   "en": "Supraspinous ligament and midline fascia",
+   "sys": "Ligaments",
+   "hu": "Black",
+   "tip": "A cord over the tips of the spinous processes. It usually ends at L4; below that, only fascia covers the midline.",
+   "path": "A break in this black line is a sign of an unstable flexion injury."
+  },
+  {
+   "k": "slam",
+   "en": "Sacral laminae",
+   "sys": "Sacrum & pelvis",
+   "hu": "Black",
+   "tip": "The dark, thin back wall of the sacral canal.",
+   "path": "A gap in the laminae of S1 (spina bifida occulta) is a common harmless variant."
+  },
+  {
+   "k": "fj_l1_right",
+   "en": "Right T12–L1 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l1_left",
+   "en": "Left T12–L1 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l2_right",
+   "en": "Right L1–L2 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l2_left",
+   "en": "Left L1–L2 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l3_right",
+   "en": "Right L2–L3 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l3_left",
+   "en": "Left L2–L3 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l4_right",
+   "en": "Right L3–L4 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l4_left",
+   "en": "Left L3–L4 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l5_right",
+   "en": "Right L4–L5 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_l5_left",
+   "en": "Left L4–L5 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_s1_right",
+   "en": "Right L5–S1 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "fj_s1_left",
+   "en": "Left L5–S1 facet joint",
+   "sys": "Facet joints",
+   "hu": "Dark bone edges with a thin gray to bright line of cartilage and fluid",
+   "tip": "The joint between the superior articular process of the lower vertebra, which lies in front and to the side, and the inferior process of the upper vertebra.",
+   "path": "Osteoarthritis enlarges the joint and narrows the lateral recess and the foramen. A wide joint full of fluid suggests instability; check standing radiographs. The label is a band along the joint and thicker than the joint space."
+  },
+  {
+   "k": "t11_ped_right",
+   "en": "Right T11 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The T11 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "t11_ped_left",
+   "en": "Left T11 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The T11 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "t11_lam_right",
+   "en": "Right T11 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "t11_lam_left",
+   "en": "Left T11 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "t12_ped_right",
+   "en": "Right T12 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The T12 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "t12_ped_left",
+   "en": "Left T12 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The T12 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "t12_lam_right",
+   "en": "Right T12 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "t12_lam_left",
+   "en": "Left T12 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l1_ped_right",
+   "en": "Right L1 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L1 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l1_ped_left",
+   "en": "Left L1 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L1 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l1_lam_right",
+   "en": "Right L1 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l1_lam_left",
+   "en": "Left L1 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l2_ped_right",
+   "en": "Right L2 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L2 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l2_ped_left",
+   "en": "Left L2 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L2 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l2_lam_right",
+   "en": "Right L2 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l2_lam_left",
+   "en": "Left L2 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l3_ped_right",
+   "en": "Right L3 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L3 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l3_ped_left",
+   "en": "Left L3 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L3 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l3_lam_right",
+   "en": "Right L3 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l3_lam_left",
+   "en": "Left L3 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l4_ped_right",
+   "en": "Right L4 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L4 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l4_ped_left",
+   "en": "Left L4 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L4 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal."
+  },
+  {
+   "k": "l4_lam_right",
+   "en": "Right L4 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l4_lam_left",
+   "en": "Left L4 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "After laminectomy this bone is missing. Look for scar, fluid or recurrent narrowing in the gap."
+  },
+  {
+   "k": "l5_ped_right",
+   "en": "Right L5 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L5 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal. Edema here can be the earliest sign of a stress reaction of the pars."
+  },
+  {
+   "k": "l5_ped_left",
+   "en": "Left L5 pedicle",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The short bridge between body and arch. The L5 nerve passes under it.",
+   "path": "Count the levels at the pedicles. Metastases often destroy a pedicle; compare both sides on sagittal slices beside the canal. Edema here can be the earliest sign of a stress reaction of the pars."
+  },
+  {
+   "k": "l5_lam_right",
+   "en": "Right L5 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "The pars interarticularis lies at its upper outer end. A defect there (spondylolysis) is most common at this level."
+  },
+  {
+   "k": "l5_lam_left",
+   "en": "Left L5 lamina",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that closes the canal at the back, from the articular processes to the spinous process.",
+   "path": "The pars interarticularis lies at its upper outer end. A defect there (spondylolysis) is most common at this level."
+  },
+  {
+   "k": "t11_spin",
+   "en": "T11 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. It is shorter than in the middle of the thoracic spine.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "t12_spin",
+   "en": "T12 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. It is shorter than in the middle of the thoracic spine.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "l1_spin",
+   "en": "L1 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. In the lumbar spine it is broad and nearly horizontal.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "l2_spin",
+   "en": "L2 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. In the lumbar spine it is broad and nearly horizontal.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "l3_spin",
+   "en": "L3 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. In the lumbar spine it is broad and nearly horizontal.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "l4_spin",
+   "en": "L4 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. In the lumbar spine it is broad and nearly horizontal.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "l5_spin",
+   "en": "L5 spinous process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The plate of bone that points backward in the midline. At L5 it is small.",
+   "path": "Look for fractures after trauma and for contact with the neighbouring process (Baastrup disease)."
+  },
+  {
+   "k": "l1_tp_right",
+   "en": "Right L1 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l1_tp_left",
+   "en": "Left L1 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l2_tp_right",
+   "en": "Right L2 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l2_tp_left",
+   "en": "Left L2 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l3_tp_right",
+   "en": "Right L3 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l3_tp_left",
+   "en": "Left L3 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l4_tp_right",
+   "en": "Right L4 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l4_tp_left",
+   "en": "Left L4 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Points to the side from the junction of pedicle and lamina. The psoas lies in front of it, the quadratus lumborum at its tip and the erector spinae behind it.",
+   "path": "Fractures are easy to miss on MRI; CT shows them better, and they can come with kidney injury."
+  },
+  {
+   "k": "l5_tp_right",
+   "en": "Right L5 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Short and thick. The iliolumbar ligament runs from it to the iliac crest.",
+   "path": "A large process that forms a joint with the sacrum or fuses with it is a transitional vertebra. Number the levels with care."
+  },
+  {
+   "k": "l5_tp_left",
+   "en": "Left L5 transverse process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Short and thick. The iliolumbar ligament runs from it to the iliac crest.",
+   "path": "A large process that forms a joint with the sacrum or fuses with it is a transitional vertebra. Number the levels with care."
+  },
+  {
+   "k": "l1_sap_right",
+   "en": "Right L1 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l1_sap_left",
+   "en": "Left L1 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l2_sap_right",
+   "en": "Right L2 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l2_sap_left",
+   "en": "Left L2 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l3_sap_right",
+   "en": "Right L3 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l3_sap_left",
+   "en": "Left L3 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l4_sap_right",
+   "en": "Right L4 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l4_sap_left",
+   "en": "Left L4 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l5_sap_right",
+   "en": "Right L5 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "l5_sap_left",
+   "en": "Left L5 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess."
+  },
+  {
+   "k": "s1_sap_right",
+   "en": "Right S1 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess. This label was outlined by hand and is approximate."
+  },
+  {
+   "k": "s1_sap_left",
+   "en": "Left S1 superior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches up to the inferior process of the vertebra above. It forms the back wall of the foramen and of the lateral recess.",
+   "path": "When it enlarges or moves up as the disc loses height, it narrows the foramen and the lateral recess. This label was outlined by hand and is approximate."
+  },
+  {
+   "k": "l1_iap_right",
+   "en": "Right L1 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l1_iap_left",
+   "en": "Left L1 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l2_iap_right",
+   "en": "Right L2 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l2_iap_left",
+   "en": "Left L2 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l3_iap_right",
+   "en": "Right L3 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l3_iap_left",
+   "en": "Left L3 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l4_iap_right",
+   "en": "Right L4 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l4_iap_left",
+   "en": "Left L4 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l5_iap_right",
+   "en": "Right L5 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "l5_iap_left",
+   "en": "Left L5 inferior articular process",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Reaches down to the superior process of the vertebra below. On axial slices it lies behind and medial to it.",
+   "path": "With degenerative slip, the two processes no longer face each other and the canal narrows from behind."
+  },
+  {
+   "k": "t12_art_right",
+   "en": "Right T12 articular processes",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Superior and inferior articular process in one label, with the short transverse process.",
+   "path": "The facet joints change from a nearly coronal to a sagittal position near this junction, one reason why it is prone to injury."
+  },
+  {
+   "k": "t12_art_left",
+   "en": "Left T12 articular processes",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Superior and inferior articular process in one label, with the short transverse process.",
+   "path": "The facet joints change from a nearly coronal to a sagittal position near this junction, one reason why it is prone to injury."
+  },
+  {
+   "k": "t11_art_right",
+   "en": "Right T11 articular processes",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Superior and inferior articular process in one label, with the short transverse process.",
+   "path": "The facet joints change from a nearly coronal to a sagittal position near this junction, one reason why it is prone to injury."
+  },
+  {
+   "k": "t11_art_left",
+   "en": "Left T11 articular processes",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Superior and inferior articular process in one label, with the short transverse process.",
+   "path": "The facet joints change from a nearly coronal to a sagittal position near this junction, one reason why it is prone to injury."
+  },
+  {
+   "k": "t10_post",
+   "en": "T10 posterior elements",
+   "sys": "Posterior elements",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Pedicles, laminae, articular and spinous processes in one label.",
+   "path": "Only partly inside the scan. Epidural metastases often start in the posterior elements or the back of the body."
+  },
+  {
+   "k": "l5_body",
+   "en": "L5 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The lowest lumbar body, taller in front than behind. In a young adult, red marrow makes the bodies rather dark.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. A round bright area with coarse dark dots is usually a hemangioma."
+  },
+  {
+   "k": "l4_body",
+   "en": "L4 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The aorta divides in front of it. In a young adult, red marrow makes the bodies rather dark.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. A round bright area with coarse dark dots is usually a hemangioma."
+  },
+  {
+   "k": "l3_body",
+   "en": "L3 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "In the middle of the lumbar curve. In a young adult, red marrow makes the bodies rather dark.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. A round bright area with coarse dark dots is usually a hemangioma."
+  },
+  {
+   "k": "l2_body",
+   "en": "L2 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The lumbar part of the diaphragm reaches down to this level. In a young adult, red marrow makes the bodies rather dark.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. A round bright area with coarse dark dots is usually a hemangioma."
+  },
+  {
+   "k": "l1_body",
+   "en": "L1 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The conus usually ends at its lower edge or at the disc below. In a young adult, red marrow makes the bodies rather dark. Levels were counted up from the sacrum, since the scan does not show all ribs.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. L1 and T12 are the most common sites of compression fractures."
+  },
+  {
+   "k": "t12_body",
+   "en": "T12 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The last thoracic body. In a young adult, red marrow makes the bodies rather dark. Levels were counted up from the sacrum, since the scan does not show all ribs.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. T12 and L1 are the most common sites of compression fractures."
+  },
+  {
+   "k": "t11_body",
+   "en": "T11 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The cord behind it holds part of the lumbar enlargement. In a young adult, red marrow makes the bodies rather dark.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. A round bright area with coarse dark dots is usually a hemangioma."
+  },
+  {
+   "k": "t10_body",
+   "en": "T10 vertebral body",
+   "sys": "Vertebral bodies",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "At the upper edge of the scan. In a young adult, red marrow makes the bodies rather dark.",
+   "path": "Marrow darker than disc and muscle on T1-weighted images is suspicious; T2 alone is not enough. A round bright area with coarse dark dots is usually a hemangioma."
+  },
+  {
+   "k": "bvv",
+   "en": "Basivertebral veins",
+   "sys": "Vertebral bodies",
+   "hu": "Brighter than marrow",
+   "tip": "Veins that drain the marrow and leave the body at the middle of its back wall into the epidural veins.",
+   "path": "The gap in the back wall is normal and not a fracture. Fractures and metastases often start near this entry of vessels."
+  },
+  {
+   "k": "s1_body",
+   "en": "S1 vertebral body",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The first sacral segment. Its front upper edge is the promontory.",
+   "path": "The slope of its end plate decides how strongly the lumbar spine curves."
+  },
+  {
+   "k": "s2_body",
+   "en": "S2 vertebral body",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The second sacral segment. The thecal sac usually ends behind it.",
+   "path": "Bright cysts behind it are usually Tarlov cysts."
+  },
+  {
+   "k": "s3_body",
+   "en": "S3 vertebral body",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The third sacral segment, at the lower edge of the scan.",
+   "path": "Chordoma typically starts in the lower sacrum near the midline, so look at the last slices again."
+  },
+  {
+   "k": "ala_right",
+   "en": "Right sacral ala",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The wing of the sacrum, which carries the weight to the pelvis. The L5 nerve runs over its front.",
+   "path": "Insufficiency fractures run vertically through the ala, beside the foramina. They show as bright bands on fat-suppressed images and are often missed on lumbar MRI. No line marks its border to the sacral bodies, so that border was drawn by hand."
+  },
+  {
+   "k": "ala_left",
+   "en": "Left sacral ala",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "The wing of the sacrum, which carries the weight to the pelvis. The L5 nerve runs over its front.",
+   "path": "Insufficiency fractures run vertically through the ala, beside the foramina. They show as bright bands on fat-suppressed images and are often missed on lumbar MRI. No line marks its border to the sacral bodies, so that border was drawn by hand."
+  },
+  {
+   "k": "ilium_left",
+   "en": "Left ilium",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark to intermediate gray: marrow with a thin black line of cortical bone around it",
+   "tip": "Only the back part is inside the scan. The right ilium is cut off and not labeled.",
+   "path": "Check the visible marrow for metastases."
+  },
+  {
+   "k": "sil_left",
+   "en": "Left interosseous sacroiliac ligament",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark strands with bright fat between them",
+   "tip": "Short, strong strands that fill the space behind the sacroiliac joint.",
+   "path": "Do not mistake the fat between the strands for edema. Fat-suppressed images settle it."
+  },
+  {
+   "k": "sij_left",
+   "en": "Left sacroiliac joint",
+   "sys": "Sacrum & pelvis",
+   "hu": "Dark bone edges with a thin gray line",
+   "tip": "Synovial in the lower front part, fibrous in the upper back part. Only a small part is visible.",
+   "path": "Marrow edema on both sides of the joint suggests sacroiliitis. It needs dedicated oblique sequences. The label is approximate."
+  },
+  {
+   "k": "efat_post",
+   "en": "Posterior epidural fat",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "Fat behind the sac, in the angle between the two halves of the ligamentum flavum. On sagittal slices it forms a triangle at each level.",
+   "path": "Too much fat that squeezes the sac is epidural lipomatosis. Epidural abscess and hematoma often lie here."
+  },
+  {
+   "k": "efat_ant",
+   "en": "Anterior epidural fat",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "Fat with veins between the bodies and the sac. It is thickest at L5–S1.",
+   "path": "A fragment of disc replaces the fat. At L5–S1 a herniation can lie in thick fat without touching the sac."
+  },
+  {
+   "k": "sfat",
+   "en": "Fat of the sacral canal",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "Fills the canal below the end of the sac, around the lower sacral nerves.",
+   "path": "Tarlov cysts and tumors of the sacral nerves show up well against this fat."
+  },
+  {
+   "k": "nf_l1l2_right",
+   "en": "Right L1–L2 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L1 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l1l2_left",
+   "en": "Left L1–L2 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L1 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l2l3_right",
+   "en": "Right L2–L3 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L2 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l2l3_left",
+   "en": "Left L2–L3 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L2 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l3l4_right",
+   "en": "Right L3–L4 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L3 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l3l4_left",
+   "en": "Left L3–L4 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L3 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l4l5_right",
+   "en": "Right L4–L5 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L4 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l4l5_left",
+   "en": "Left L4–L5 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L4 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l5s1_right",
+   "en": "Right L5–S1 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L5 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "nf_l5s1_left",
+   "en": "Left L5–S1 foramen (fat and vessels)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "On sagittal slices the foramen looks like a keyhole. The L5 nerve lies in its wide upper part, the disc borders its narrow lower part, and the facet joint lies behind it.",
+   "path": "Loss of the fat around the nerve is the key sign of foraminal stenosis. Check front and back, then above and below the nerve, on sagittal slices of both sides."
+  },
+  {
+   "k": "sf_s1_right",
+   "en": "Right S1 sacral foramen (fat)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "The first sacral foramen, filled with fat around the S1 nerve.",
+   "path": "Fractures of the sacral ala often run beside the foramina. Compare the fat of both sides."
+  },
+  {
+   "k": "sf_s1_left",
+   "en": "Left S1 sacral foramen (fat)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "The first sacral foramen, filled with fat around the S1 nerve.",
+   "path": "Fractures of the sacral ala often run beside the foramina. Compare the fat of both sides."
+  },
+  {
+   "k": "sf_s2_right",
+   "en": "Right S2 sacral foramen (fat)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "The second sacral foramen, filled with fat around the S2 nerve.",
+   "path": "Fractures of the sacral ala often run beside the foramina. Compare the fat of both sides."
+  },
+  {
+   "k": "sf_s2_left",
+   "en": "Left S2 sacral foramen (fat)",
+   "sys": "Epidural space",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "The second sacral foramen, filled with fat around the S2 nerve.",
+   "path": "Fractures of the sacral ala often run beside the foramina. Compare the fat of both sides."
+  },
+  {
+   "k": "epiv",
+   "en": "Epidural veins and septa",
+   "sys": "Epidural space",
+   "hu": "Gray to dark strands between the fat",
+   "tip": "The internal vertebral venous plexus lies mostly in front of the sac, behind the bodies. This label also includes thin membranes.",
+   "path": "Wide veins can imitate a herniation. They are seen with low CSF pressure and with a blocked vena cava."
+  },
+  {
+   "k": "aorta",
+   "en": "Abdominal aorta",
+   "sys": "Vessels",
+   "hu": "Black: flowing blood gives no signal",
+   "tip": "Runs in front and slightly to the left of the spine and divides at L4.",
+   "path": "Measure it on every lumbar MRI: 3 cm or more is an aneurysm, which can also cause back pain."
+  },
+  {
+   "k": "ivc",
+   "en": "Inferior vena cava",
+   "sys": "Vessels",
+   "hu": "Dark to gray, depending on flow",
+   "tip": "Runs on the right side of the aorta. It forms at about L5 behind the right common iliac artery.",
+   "path": "Slow flow makes it gray, which can look like thrombus on a single sequence."
+  },
+  {
+   "k": "cia_right",
+   "en": "Right common iliac artery",
+   "sys": "Vessels",
+   "hu": "Black: flowing blood gives no signal",
+   "tip": "Branch of the aorta that starts at L4 and divides in front of the sacroiliac joint. It crosses in front of the left common iliac vein.",
+   "path": "Narrowing here can cause leg pain on walking, which imitates spinal stenosis."
+  },
+  {
+   "k": "cia_left",
+   "en": "Left common iliac artery",
+   "sys": "Vessels",
+   "hu": "Black: flowing blood gives no signal",
+   "tip": "Branch of the aorta that starts at L4 and divides in front of the sacroiliac joint. The label may include the start of the external iliac artery.",
+   "path": "Narrowing here can cause leg pain on walking, which imitates spinal stenosis."
+  },
+  {
+   "k": "civ_right",
+   "en": "Right common iliac vein",
+   "sys": "Vessels",
+   "hu": "Gray, because the flow is slow",
+   "tip": "Joins the vein of the other side at about L5 to form the inferior vena cava.",
+   "path": "It lies close to the L5–S1 disc and is at risk in anterior surgery."
+  },
+  {
+   "k": "civ_left",
+   "en": "Left common iliac vein",
+   "sys": "Vessels",
+   "hu": "Gray, because the flow is slow",
+   "tip": "Joins the vein of the other side at about L5 to form the inferior vena cava. It passes between the right common iliac artery and the spine and is flat there.",
+   "path": "Compression of the left vein by the right artery (May–Thurner) favors thrombosis."
+  },
+  {
+   "k": "mfat_right",
+   "en": "Right fat between the back muscles",
+   "sys": "Fascia & fat",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "Fat beside the spinous processes and in the planes between the multifidus and the erector spinae.",
+   "path": "Some fat between multifidus and lamina is normal. Compare both sides: fat inside the muscle itself means atrophy."
+  },
+  {
+   "k": "mfat_left",
+   "en": "Left fat between the back muscles",
+   "sys": "Fascia & fat",
+   "hu": "Bright: turbo spin echo T2 keeps the signal of fat unless it is suppressed",
+   "tip": "Fat beside the spinous processes and in the planes between the multifidus and the erector spinae.",
+   "path": "Some fat between multifidus and lamina is normal. Compare both sides: fat inside the muscle itself means atrophy."
+  },
+  {
+   "k": "mf_right",
+   "en": "Right multifidus muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "The deepest and most medial of the large back muscles, beside the spinous processes. It is thickest at L4 to S1. In the thoracic part, this label includes the semispinalis and rotator muscles.",
+   "path": "Fat replacement starts here and is most common at L4–L5 and L5–S1. A small amount of fat between muscle and lamina is normal."
+  },
+  {
+   "k": "mf_left",
+   "en": "Left multifidus muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "The deepest and most medial of the large back muscles, beside the spinous processes. It is thickest at L4 to S1. In the thoracic part, this label includes the semispinalis and rotator muscles.",
+   "path": "Fat replacement starts here and is most common at L4–L5 and L5–S1. A small amount of fat between muscle and lamina is normal."
+  },
+  {
+   "k": "lg_right",
+   "en": "Right longissimus muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "The middle column of the erector spinae, lateral to the multifidus. A plane of fat separates the two and is used in the Wiltse approach.",
+   "path": "The border to the iliocostalis is hard to see at the lower levels and is approximate here."
+  },
+  {
+   "k": "lg_left",
+   "en": "Left longissimus muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "The middle column of the erector spinae, lateral to the multifidus. A plane of fat separates the two and is used in the Wiltse approach.",
+   "path": "The border to the iliocostalis is hard to see at the lower levels and is approximate here."
+  },
+  {
+   "k": "il_right",
+   "en": "Right iliocostalis muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "The lateral column of the erector spinae. In the lumbar region its fibers lie beside and behind the quadratus lumborum.",
+   "path": "It leaves the scan at the side. Its border to the longissimus and the muscles of the chest wall is approximate."
+  },
+  {
+   "k": "il_left",
+   "en": "Left iliocostalis muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "The lateral column of the erector spinae. In the lumbar region its fibers lie beside and behind the quadratus lumborum.",
+   "path": "It leaves the scan at the side. Its border to the longissimus and the muscles of the chest wall is approximate."
+  },
+  {
+   "k": "ql_right",
+   "en": "Right quadratus lumborum muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "Runs from the iliac crest to the 12th rib and the transverse processes, behind the psoas. Only its medial part is in the scan.",
+   "path": "The plane around it is used for nerve blocks. The label is approximate at its lateral end."
+  },
+  {
+   "k": "ql_left",
+   "en": "Left quadratus lumborum muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "Runs from the iliac crest to the 12th rib and the transverse processes, behind the psoas. Only its medial part is in the scan.",
+   "path": "The plane around it is used for nerve blocks. The label is approximate at its lateral end."
+  },
+  {
+   "k": "psoas_right",
+   "en": "Right psoas major muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "Runs beside the lumbar bodies to the hip. The lumbar plexus lies inside its back part.",
+   "path": "Compare both sides: an abscess after infection of a disc or a hematoma makes the muscle wide and bright."
+  },
+  {
+   "k": "psoas_left",
+   "en": "Left psoas major muscle",
+   "sys": "Back muscles",
+   "hu": "Dark, with bright streaks of fat between the bundles",
+   "tip": "Runs beside the lumbar bodies to the hip. The lumbar plexus lies inside its back part.",
+   "path": "Compare both sides: an abscess after infection of a disc or a hematoma makes the muscle wide and bright."
+  },
+  {
+   "k": "crus_right",
+   "en": "Right crus of the diaphragm",
+   "sys": "Back muscles",
+   "hu": "Black to dark gray",
+   "tip": "Tendon and muscle that hold the diaphragm to the upper lumbar bodies. The right crus is longer and thicker.",
+   "path": "Its nodular parts can imitate lymph nodes. Follow them from slice to slice."
+  },
+  {
+   "k": "crus_left",
+   "en": "Left crus of the diaphragm",
+   "sys": "Back muscles",
+   "hu": "Black to dark gray",
+   "tip": "Tendon and muscle that hold the diaphragm to the upper lumbar bodies. The right crus is longer and thicker.",
+   "path": "Its nodular parts can imitate lymph nodes. Follow them from slice to slice."
+  },
+  {
+   "k": "kidney_right",
+   "en": "Right kidney",
+   "sys": "Abdominal organs",
+   "hu": "Intermediate; urine and simple cysts are bright",
+   "tip": "Beside the psoas at T12 to L3. Only the medial part is in the scan.",
+   "path": "Look at the kidneys on every spine MRI: hydronephrosis, stones and tumors can cause back pain. The outline is approximate."
+  },
+  {
+   "k": "sinus_right",
+   "en": "Right renal sinus",
+   "sys": "Abdominal organs",
+   "hu": "Bright fat with darker vessels",
+   "tip": "Fat, vessels and collecting system at the hilum of the kidney.",
+   "path": "A wide, fluid-bright collecting system means hydronephrosis. A cyst beside the pelvis can look alike."
+  },
+  {
+   "k": "kidney_left",
+   "en": "Left kidney",
+   "sys": "Abdominal organs",
+   "hu": "Intermediate; urine and simple cysts are bright",
+   "tip": "Beside the psoas at T12 to L3. Only the medial part is in the scan.",
+   "path": "Look at the kidneys on every spine MRI: hydronephrosis, stones and tumors can cause back pain. The outline is approximate."
+  },
+  {
+   "k": "sinus_left",
+   "en": "Left renal sinus",
+   "sys": "Abdominal organs",
+   "hu": "Bright fat with darker vessels",
+   "tip": "Fat, vessels and collecting system at the hilum of the kidney.",
+   "path": "A wide, fluid-bright collecting system means hydronephrosis. A cyst beside the pelvis can look alike."
+  },
+  {
+   "k": "liver",
+   "en": "Liver",
+   "sys": "Abdominal organs",
+   "hu": "Dark gray",
+   "tip": "The part next to the spine is visible on the right side.",
+   "path": "Far from the coil the image is noisy, so small lesions cannot be excluded here."
+  },
+  {
+   "k": "spleen",
+   "en": "Spleen",
+   "sys": "Abdominal organs",
+   "hu": "Dark gray in this scan",
+   "tip": "Visible on the left side of the upper slices.",
+   "path": "Its borders are approximate, and the signal is weak so far from the midline."
+  },
+  {
+   "k": "tlf",
+   "en": "Thoracolumbar fascia",
+   "sys": "Fascia & fat",
+   "hu": "Black",
+   "tip": "The strong layer over the back muscles. The latissimus dorsi and the abdominal wall attach to it.",
+   "path": "Edema in the fat just behind the fascia is common in people who lie for long and in obesity. After surgery, a collection that crosses the fascia needs attention."
+  },
+  {
+   "k": "subq",
+   "en": "Subcutaneous fat",
+   "sys": "Fascia & fat",
+   "hu": "Very bright, especially close to the coil",
+   "tip": "Fat between fascia and skin.",
+   "path": "A bright layer of fluid behind the lower lumbar spine is often edema from lying. A dimple with a tract toward the canal suggests a dermal sinus."
+  }
+ ]
+}

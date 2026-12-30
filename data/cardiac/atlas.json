@@ -1,0 +1,459 @@
+{
+ "cols": 195,
+ "rows": 180,
+ "n": 262,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 17,
+ "label": {
+  "scale": 2,
+  "cols": 389,
+  "rows": 359,
+  "n": 523,
+  "files": 33,
+  "smooth": 2
+ },
+ "pixel": [
+  0.7,
+  0.7
+ ],
+ "thick": 0.7,
+ "offset": -1024,
+ "regions": [
+  [
+   "Arch branches and great veins",
+   0
+  ],
+  [
+   "Aortic arch",
+   10
+  ],
+  [
+   "Pulmonary arteries",
+   46
+  ],
+  [
+   "Aortic root and coronary origins",
+   78
+  ],
+  [
+   "Four chambers",
+   112
+  ],
+  [
+   "Ventricles and papillary muscles",
+   156
+  ],
+  [
+   "Lower heart and diaphragm",
+   200
+  ]
+ ],
+ "systems": {
+  "Heart chambers": "#ff9fb2",
+  "Heart muscle": "#ff9d7a",
+  "Coronary vessels": "#ffd166",
+  "Arteries": "#ff6b78",
+  "Veins": "#7cb8ff",
+  "Pericardial space": "#4fd8d0",
+  "Mediastinum": "#c49bff",
+  "Lungs & spine": "#c5ccd6",
+  "Upper abdomen": "#b9a58f"
+ },
+ "structures": [
+  {
+   "k": "lv",
+   "en": "Left ventricle",
+   "sys": "Heart chambers",
+   "hu": "Bright: blood is bright on this sequence without contrast",
+   "tip": "Lies to the left and behind the right ventricle and forms the apex. The label is the cavity without the papillary muscles.",
+   "path": "Volumes come from cine images at end-diastole and end-systole, not from a single 3D scan like this one. With papillary muscles counted as muscle, the normal ejection fraction on MRI is about 49–79% in men and 52–79% in women; use the limits for your own method. Look at the apex for thrombus."
+  },
+  {
+   "k": "rv",
+   "en": "Right ventricle",
+   "sys": "Heart chambers",
+   "hu": "Bright: blood is bright on this sequence without contrast",
+   "tip": "The most anterior chamber, behind the sternum. It is coarsely trabeculated and wraps around the septum. The outflow tract, up to the pulmonary valve, is part of this label.",
+   "path": "The right ventricle is crescent-shaped, so one diameter says little about its size; volumes are better. Small outpouchings near the moderator band can be normal. Report regional wall motion before you suggest arrhythmogenic cardiomyopathy."
+  },
+  {
+   "k": "la",
+   "en": "Left atrium",
+   "sys": "Heart chambers",
+   "hu": "A little darker than the left ventricle on this scan",
+   "tip": "The most posterior chamber, directly in front of the esophagus. Receives the pulmonary veins, usually two on each side.",
+   "path": "Its closeness to the esophagus matters in catheter ablation. The border with the left ventricle is drawn as a flat plane at the mitral valve; the thin leaflets are not labeled."
+  },
+  {
+   "k": "laa",
+   "en": "Left atrial appendage",
+   "sys": "Heart chambers",
+   "hu": "Bright, brightest at its tip",
+   "tip": "A narrow pouch that points forward along the left side of the pulmonary trunk. It covers the start of the left main and circumflex arteries.",
+   "path": "The usual site of thrombus in atrial fibrillation. Slow flow and the pectinate muscles can look like a filling defect; early and late images after contrast help. The neck of the appendage is cut where it is narrowest, so this border is approximate."
+  },
+  {
+   "k": "ra",
+   "en": "Right atrium",
+   "sys": "Heart chambers",
+   "hu": "Bright: blood is bright on this sequence without contrast",
+   "tip": "Forms the right border of the heart. Receives both venae cavae and the coronary sinus. Its broad appendage points forward over the right coronary artery and is part of this label.",
+   "path": "The crista terminalis, a muscle ridge at the back wall, and a prominent Eustachian valve at the opening of the inferior vena cava are normal and can look like a mass."
+  },
+  {
+   "k": "lvw",
+   "en": "Left ventricular wall",
+   "sys": "Heart muscle",
+   "hu": "Dark gray, the reference tissue here (about 400)",
+   "tip": "The free wall of the left ventricle: anterior, lateral and inferior. The septum has its own label. The outline near the mitral valve and at the diaphragm is approximate.",
+   "path": "Measure thickness on short-axis cine images at end-diastole, not on this scan. In adults, 15 mm or more without another cause fits hypertrophic cardiomyopathy, and 13 mm or more in relatives of a patient. A thin segment suggests an old infarct; late enhancement shows the scar."
+  },
+  {
+   "k": "septum",
+   "en": "Interventricular septum",
+   "sys": "Heart muscle",
+   "hu": "Dark gray, the reference tissue here (about 400)",
+   "tip": "The muscle between the ventricles. It bulges toward the right ventricle. A small part next to the aortic root is only a thin membrane.",
+   "path": "A flat septum, or one that bulges to the left, means pressure or volume overload of the right ventricle. The membranous part can be thinner than one pixel and seem to be missing; check for a jet on cine or flow images before you call a defect. No clear gap is visible on this scan. The thin membranous part just below the aortic valve is not labeled."
+  },
+  {
+   "k": "rvw",
+   "en": "Right ventricular wall",
+   "sys": "Heart muscle",
+   "hu": "Dark gray, the reference tissue here (about 400)",
+   "tip": "The free wall is only a few millimeters thick. Small ridges and papillary muscles inside the right ventricle count as part of the cavity in this atlas.",
+   "path": "Fat in the groove beside the wall, and normal fat in the front wall, are often mistaken for disease. The thin wall is close to the pixel size, so its outline is approximate."
+  },
+  {
+   "k": "pap_al",
+   "en": "Anterolateral papillary muscle",
+   "sys": "Heart muscle",
+   "hu": "Dark gray in bright blood",
+   "tip": "Sends its tendons to both leaflets of the mitral valve. It usually has two blood supplies, from the left anterior descending and the circumflex artery.",
+   "path": "State whether papillary muscles count as cavity or as muscle when you report volumes, and do it the same way on follow-up."
+  },
+  {
+   "k": "pap_pm",
+   "en": "Posteromedial papillary muscle",
+   "sys": "Heart muscle",
+   "hu": "Dark gray in bright blood",
+   "tip": "Lies near the inferior wall, often with several heads. It usually has one blood supply, from the right coronary or the circumflex artery.",
+   "path": "With its single supply it ruptures more often than the anterolateral muscle after an infarct, which causes sudden mitral regurgitation."
+  },
+  {
+   "k": "ias",
+   "en": "Interatrial septum",
+   "sys": "Heart muscle",
+   "hu": "Dark line between the bright atria",
+   "tip": "The thin wall between the atria. The oval fossa in its middle is the thinnest part.",
+   "path": "On axial bright-blood images the thin fossa can vanish and look like a defect. Confirm an atrial septal defect with flow images and look for a large right ventricle. A sinus venosus defect lies high, next to the superior vena cava; check the right upper pulmonary vein too."
+  },
+  {
+   "k": "lm",
+   "en": "Left main coronary artery",
+   "sys": "Coronary vessels",
+   "hu": "Thin line, brighter than the dark, suppressed fat",
+   "tip": "Leaves the left sinus of the aortic root and runs behind the pulmonary trunk. It is short and divides into the anterior descending and circumflex arteries.",
+   "path": "Check that it does not start from the right sinus and run between the aorta and the pulmonary trunk; this course is linked to sudden death in young athletes. MRI without contrast can show the origins of the coronary arteries; here the vessel is only two to three pixels wide, so the label is approximate."
+  },
+  {
+   "k": "lad",
+   "en": "Left anterior descending artery",
+   "sys": "Coronary vessels",
+   "hu": "Thin line, brighter than the dark, suppressed fat",
+   "tip": "Runs in the groove between the ventricles, toward the apex. Supplies the anterior wall, most of the septum and usually the apex.",
+   "path": "Only the first part is labeled, as far as it can be followed. A part of the artery may run inside the muscle (myocardial bridge), a frequent finding that is usually harmless."
+  },
+  {
+   "k": "lcx",
+   "en": "Left circumflex artery",
+   "sys": "Coronary vessels",
+   "hu": "Thin line, brighter than the dark, suppressed fat",
+   "tip": "Runs under the left atrial appendage into the left atrioventricular groove and supplies the lateral wall.",
+   "path": "It lies beside the great cardiac vein, and on this scan the two are hard to tell apart further on. Only the first part is labeled."
+  },
+  {
+   "k": "rca",
+   "en": "Right coronary artery",
+   "sys": "Coronary vessels",
+   "hu": "Thin line, brighter than the dark, suppressed fat",
+   "tip": "Leaves the right sinus, passes under the right atrial appendage and runs in the right atrioventricular groove. In most people it also gives the posterior descending artery (right dominance).",
+   "path": "Trace its origin: a right coronary artery from the left sinus can run between the aorta and the pulmonary trunk. The label covers the first part, as far as the vessel can be followed."
+  },
+  {
+   "k": "cs",
+   "en": "Coronary sinus",
+   "sys": "Coronary vessels",
+   "hu": "Gray strip between two dark lines",
+   "tip": "Collects most of the venous blood of the heart. Runs in the back of the left atrioventricular groove and opens into the right atrium beside the inferior vena cava. Only the short last part at its opening is labeled.",
+   "path": "A wide coronary sinus should prompt a search for a persistent left superior vena cava (0.3–0.5% of people, more often with congenital heart disease) or high right atrial pressure."
+  },
+  {
+   "k": "root",
+   "en": "Aortic root",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "From the aortic valve to the sinotubular junction, with three sinuses. The right and left coronary arteries leave from the two sinuses in front.",
+   "path": "Measure it on a plane at right angles to its axis; axial slices cut it obliquely and give false values. In Marfan syndrome the root is typically the widest part. The leaflets of the valve are not labeled."
+  },
+  {
+   "k": "aao",
+   "en": "Ascending aorta",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "From the sinotubular junction to the origin of the brachiocephalic trunk.",
+   "path": "For an aneurysm of the root or ascending aorta without a known cause, surgery is advised at 5.5 cm, or at 5.0 cm in selected patients in experienced centers. Heritable disease and fast growth lower the limit."
+  },
+  {
+   "k": "arch",
+   "en": "Aortic arch",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "Runs back and to the left over the left main bronchus. Gives off the brachiocephalic trunk, the left common carotid and the left subclavian artery.",
+   "path": "A common origin of the brachiocephalic trunk and the left common carotid artery is the most common variant. Just beyond the left subclavian artery, look for coarctation."
+  },
+  {
+   "k": "dao",
+   "en": "Descending thoracic aorta",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "Begins just beyond the left subclavian artery and runs along the left front of the spine.",
+   "path": "Compare its flow with that of the ascending aorta in coarctation. Pulsation can blur the wall on scans without ECG gating; this scan is gated."
+  },
+  {
+   "k": "bct",
+   "en": "Brachiocephalic trunk",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "The first branch of the arch. Divides into the right common carotid and the right subclavian artery.",
+   "path": "Without this trunk, look for an aberrant right subclavian artery behind the esophagus."
+  },
+  {
+   "k": "lcca",
+   "en": "Left common carotid artery",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "The second branch of the arch.",
+   "path": "It may share its origin with the brachiocephalic trunk; this is a normal variant."
+  },
+  {
+   "k": "lsca",
+   "en": "Left subclavian artery",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "The third branch of the arch. Runs up along the top of the left lung.",
+   "path": "It is the landmark for coarctation and for the zones used to plan a stent graft. "
+  },
+  {
+   "k": "pt",
+   "en": "Pulmonary trunk",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "Starts at the pulmonary valve in front and to the left of the aortic root and divides below the arch. The two great arteries twist around each other.",
+   "path": "In adults, a diameter above 29 mm in men or 27 mm in women, or wider than the ascending aorta, raises the possibility of pulmonary hypertension. In young people a trunk a little wider than the aorta can be normal. If the great arteries run parallel, think of transposition."
+  },
+  {
+   "k": "rpa",
+   "en": "Right pulmonary artery",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "Passes behind the ascending aorta and the superior vena cava, above the left atrium.",
+   "path": "Flow is normally divided a little in favor of the right lung. Narrowing of a branch changes this balance, which MRI can measure. The outline in the hilum is approximate, because veins, arteries and lymph nodes have similar signal there."
+  },
+  {
+   "k": "lpa",
+   "en": "Left pulmonary artery",
+   "sys": "Arteries",
+   "hu": "Bright; signal depends on the distance to the receiver coils",
+   "tip": "Arches over the left main bronchus and descends behind it.",
+   "path": "An artery that starts from the right one and passes between trachea and esophagus is a pulmonary artery sling. The outline in the hilum is approximate, because veins, arteries and lymph nodes have similar signal there."
+  },
+  {
+   "k": "ita_right",
+   "en": "Right internal thoracic vessels",
+   "sys": "Arteries",
+   "hu": "Bright dot behind the ribs",
+   "tip": "Artery and veins run down beside the sternum. They cannot be separated on this scan and share one label.",
+   "path": "They are wide when they serve as collaterals, for example in coarctation."
+  },
+  {
+   "k": "ita_left",
+   "en": "Left internal thoracic vessels",
+   "sys": "Arteries",
+   "hu": "Bright dot behind the ribs",
+   "tip": "Artery and veins run down beside the sternum. They cannot be separated on this scan and share one label.",
+   "path": "The left artery is the preferred graft to the left anterior descending artery. Before another operation, check how close it lies to the sternum."
+  },
+  {
+   "k": "rspv",
+   "en": "Right superior pulmonary vein",
+   "sys": "Veins",
+   "hu": "Only gray here, darker than the superior vena cava beside it",
+   "tip": "Passes behind the superior vena cava and in front of the right pulmonary artery to reach the left atrium.",
+   "path": "Check that it enters the left atrium and not the superior vena cava (partial anomalous return, often with a sinus venosus defect). Only its last part has a visible border here; the other pulmonary veins are not labeled, because they fade before they reach the atrium on this scan."
+  },
+  {
+   "k": "svc",
+   "en": "Superior vena cava",
+   "sys": "Veins",
+   "hu": "Bright, like the blood in the heart",
+   "tip": "Descends to the right of the ascending aorta into the right atrium.",
+   "path": "Look at its lower back wall for a sinus venosus defect, and to the left of the arch for a second superior vena cava."
+  },
+  {
+   "k": "ivc",
+   "en": "Inferior vena cava",
+   "sys": "Veins",
+   "hu": "Bright, like the blood in the heart",
+   "tip": "Passes behind the liver and through the diaphragm into the right atrium.",
+   "path": "A wide vein suggests high right atrial pressure. If it is missing behind the liver, look for a wide azygos vein (interrupted inferior vena cava)."
+  },
+  {
+   "k": "rbcv",
+   "en": "Right brachiocephalic vein",
+   "sys": "Veins",
+   "hu": "Bright, like the blood in the heart",
+   "tip": "Short and nearly vertical. Joins the left one to form the superior vena cava.",
+   "path": "Follow it down to the junction to tell it from the arteries behind it."
+  },
+  {
+   "k": "lbcv",
+   "en": "Left brachiocephalic vein",
+   "sys": "Veins",
+   "hu": "Bright, like the blood in the heart",
+   "tip": "Crosses in front of the branches of the aortic arch, behind the thymus.",
+   "path": "If it is small or missing, look for a persistent left superior vena cava. In rare cases it passes below the arch."
+  },
+  {
+   "k": "azy",
+   "en": "Azygos vein",
+   "sys": "Veins",
+   "hu": "Bright, like the blood in the heart",
+   "tip": "Ascends on the right front of the spine and arches over the right main bronchus into the superior vena cava.",
+   "path": "Wide when an inferior or superior vena cava is blocked or interrupted. On this scan it lies in front of the spine beside the aorta and crosses to the right behind the left atrium. The part between this crossing and the arch is not labeled, because it cannot be followed with certainty."
+  },
+  {
+   "k": "hv",
+   "en": "Hepatic veins",
+   "sys": "Veins",
+   "hu": "Bright, like the blood in the heart",
+   "tip": "Three main veins that join the inferior vena cava just below the diaphragm. Only the parts that stand out from the liver are labeled.",
+   "path": "Wide veins suggest congestion from right heart failure. The separate veins share one label."
+  },
+  {
+   "k": "pcf",
+   "en": "Pericardial fluid",
+   "sys": "Pericardial space",
+   "hu": "The brightest tissue on this scan",
+   "tip": "Fluid between the two layers of the pericardium. Here a thin layer lies below the left ventricle and in front of the apex.",
+   "path": "The sac normally holds about 10–50 ml, and a space wider than 4 mm is generally called abnormal. This case shows a small amount, as is common in healthy people. The pericardium itself is a thin dark line; more than 4 mm suggests constriction in the right clinical setting, but a normal thickness does not exclude it."
+  },
+  {
+   "k": "sar",
+   "en": "Superior aortic recess",
+   "sys": "Pericardial space",
+   "hu": "The brightest tissue on this scan",
+   "tip": "The part of the pericardial space that surrounds the ascending aorta. In front it fills the triangle between the aorta and the pulmonary trunk; its back part is a crescent behind the aorta.",
+   "path": "A classic pitfall: it can look like a lymph node or a dissection. It has fluid signal, touches the aorta and has no mass effect."
+  },
+  {
+   "k": "trans",
+   "en": "Transverse sinus",
+   "sys": "Pericardial space",
+   "hu": "The brightest tissue on this scan",
+   "tip": "A passage behind the ascending aorta and the pulmonary trunk and above the left atrium.",
+   "path": "Fluid here can look like a dissection of the aorta or a lymph node. The limits between the recesses are set by position, not by a visible border."
+  },
+  {
+   "k": "thymus",
+   "en": "Thymus",
+   "sys": "Mediastinum",
+   "hu": "Gray, brighter than muscle",
+   "tip": "Lies in front of the great vessels. In young adults a small, flat or triangular remnant is common.",
+   "path": "A soft thymus that does not press on its neighbors is normal at this age. In adults, chemical-shift images help to tell a normal thymus from a tumor."
+  },
+  {
+   "k": "eso",
+   "en": "Esophagus",
+   "sys": "Mediastinum",
+   "hu": "Gray",
+   "tip": "Runs behind the left atrium and in front of the spine.",
+   "path": "It is collapsed and hard to separate from its surroundings on this scan. The outline is approximate."
+  },
+  {
+   "k": "tduct",
+   "en": "Thoracic duct",
+   "sys": "Mediastinum",
+   "hu": "Very bright: slow, clear fluid",
+   "tip": "Ascends between the azygos vein and the descending aorta, crosses to the left at about the level of the arch and runs up beside the left subclavian artery. Only the part beside the arch is labeled.",
+   "path": "Fluid-sensitive MRI can show it without contrast. It matters in chylothorax and in the lymphatic problems of patients with a single ventricle."
+  },
+  {
+   "k": "lung_right",
+   "en": "Right lung",
+   "sys": "Lungs & spine",
+   "hu": "Nearly black: little tissue, much air",
+   "tip": "Air-filled lung gives almost no signal on this sequence. The small vessels inside it are part of the label.",
+   "path": "Look for effusion, collapse and nodules on every heart MRI, but this sequence cannot exclude small nodules."
+  },
+  {
+   "k": "lung_left",
+   "en": "Left lung",
+   "sys": "Lungs & spine",
+   "hu": "Nearly black: little tissue, much air",
+   "tip": "Lies beside the left ventricle. The small vessels inside it are part of the label.",
+   "path": "Bright tissue in the lower lobe can be collapse, pneumonia or, with its own artery from the aorta, a sequestration."
+  },
+  {
+   "k": "vert",
+   "en": "Thoracic spine",
+   "sys": "Lungs & spine",
+   "hu": "Dark: the fat of the marrow is suppressed",
+   "tip": "Vertebral bodies and discs share one label.",
+   "path": "Focal bright marrow on images with fat suppression needs another look."
+  },
+  {
+   "k": "csf",
+   "en": "Cerebrospinal fluid",
+   "sys": "Lungs & spine",
+   "hu": "The brightest tissue on this scan",
+   "tip": "Surrounds the spinal cord in the spinal canal.",
+   "path": "A simple reference for the signal of fluid on this sequence."
+  },
+  {
+   "k": "cord",
+   "en": "Spinal cord",
+   "sys": "Lungs & spine",
+   "hu": "Gray in bright fluid",
+   "tip": "Runs in the thoracic spinal canal.",
+   "path": "The field of view and sequence do not allow a judgment of the cord."
+  },
+  {
+   "k": "liver",
+   "en": "Liver",
+   "sys": "Upper abdomen",
+   "hu": "Bright, similar to blood on this scan",
+   "tip": "Its dome lies below the right side of the heart.",
+   "path": "Look for cysts and for signs of congestion. Too much iron makes liver and heart muscle dark on T2*-weighted images."
+  },
+  {
+   "k": "stomach",
+   "en": "Stomach",
+   "sys": "Upper abdomen",
+   "hu": "Mixed, depends on its content",
+   "tip": "Its upper part lies below the left half of the diaphragm.",
+   "path": "A hiatal hernia can look like a mass behind the heart."
+  },
+  {
+   "k": "spleen",
+   "en": "Spleen",
+   "sys": "Upper abdomen",
+   "hu": "Similar to the liver on this scan",
+   "tip": "Only its top is on this scan.",
+   "path": "In stress perfusion, a drop of the signal of the spleen shows that adenosine works."
+  }
+ ]
+}

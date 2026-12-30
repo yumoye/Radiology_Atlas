@@ -1,0 +1,806 @@
+{
+ "cols": 289,
+ "rows": 185,
+ "n": 222,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 14,
+ "label": {
+  "scale": 2,
+  "cols": 577,
+  "rows": 369,
+  "n": 443,
+  "files": 28,
+  "smooth": 1
+ },
+ "pixel": [
+  1.5,
+  1.5
+ ],
+ "thick": 1.5,
+ "offset": -1024,
+ "start": 80,
+ "regions": [
+  [
+   "Thoracic inlet",
+   0
+  ],
+  [
+   "Arch to carina",
+   53
+  ],
+  [
+   "Hila & heart",
+   81
+  ],
+  [
+   "Diaphragm & upper abdomen",
+   163
+  ]
+ ],
+ "systems": {
+  "Lungs & airways": "#6fb7ff",
+  "Heart & great vessels": "#ff5d6c",
+  "Mediastinum & neck": "#c79bff",
+  "Upper abdomen": "#ffb347",
+  "Bones & muscles": "#4fd1c5",
+  "Spine": "#8fd694",
+  "Ribs": "#c9c9c9"
+ },
+ "structures": [
+  {
+   "k": "rul",
+   "en": "Right upper lobe",
+   "sys": "Lungs & airways",
+   "hu": "−700 to −900 HU; use the lung window",
+   "tip": "Separated from the middle lobe below by the horizontal fissure and from the lower lobe behind by the oblique fissure. The horizontal fissure is often incomplete. Contains the apical, posterior and anterior segments.",
+   "path": "The apex is easily hidden by the clavicle and first rib, so check it separately. Post-primary tuberculosis favors the apical and posterior segments, and the superior segment of the lower lobe."
+  },
+  {
+   "k": "rml",
+   "en": "Right middle lobe",
+   "sys": "Lungs & airways",
+   "hu": "−700 to −900 HU; use the lung window",
+   "tip": "Lies between the horizontal and oblique fissures, against the right heart border. Contains the lateral and medial segments.",
+   "path": "Middle lobe collapse or consolidation blurs the right heart border (silhouette sign). Chronic collapse is called middle lobe syndrome."
+  },
+  {
+   "k": "rll",
+   "en": "Right lower lobe",
+   "sys": "Lungs & airways",
+   "hu": "−700 to −900 HU; use the lung window",
+   "tip": "Lies behind and below the oblique fissure. The superior segment (S6) sits high and is already visible at hilar level.",
+   "path": "Aspiration while supine favors the superior segments of the lower lobes and the posterior segments of the upper lobes; aspiration while upright favors the basal segments. Distinguish it from dependent change."
+  },
+  {
+   "k": "lul",
+   "en": "Left upper lobe",
+   "sys": "Lungs & airways",
+   "hu": "−700 to −900 HU; use the lung window",
+   "tip": "Includes the upper division and the lingula. The left lung usually has no horizontal fissure; the lingula lies against the left heart border.",
+   "path": "The left upper lobe collapses forward against the anterior chest wall and can give the Luftsichel sign on radiographs."
+  },
+  {
+   "k": "lll",
+   "en": "Left lower lobe",
+   "sys": "Lungs & airways",
+   "hu": "−700 to −900 HU; use the lung window",
+   "tip": "Lies behind and below the oblique fissure, with the descending aorta medially and the heart in front.",
+   "path": "Retrocardiac lesions are easily missed on radiographs, so review this area specifically on CT. Its posterior basal segment is the most common site of intralobar sequestration."
+  },
+  {
+   "k": "ra",
+   "en": "Right atrium",
+   "sys": "Heart & great vessels",
+   "hu": "Cavity about 100–180 HU in the venous phase",
+   "tip": "Forms the right border of the heart. Receives the SVC from above, and the IVC and coronary sinus from below. The label includes its thin wall.",
+   "path": "The crista terminalis, a normal muscular ridge from the SVC to the IVC, can look like a mass. Unmixed blood from the IVC can mimic thrombus on early scans."
+  },
+  {
+   "k": "rv",
+   "en": "Right ventricle",
+   "sys": "Heart & great vessels",
+   "hu": "Cavity about 100–180 HU in the venous phase",
+   "tip": "The most anterior chamber, behind the sternum. Its outflow tract leads up to the pulmonary trunk. The wall is thinner and more trabeculated than that of the left ventricle and is included in the label.",
+   "path": "In acute pulmonary embolism, a right ventricle wider than the left (ratio above 1) suggests right heart strain. The moderator band, a muscular band from the septum to the lateral wall, is normal."
+  },
+  {
+   "k": "la",
+   "en": "Left atrium",
+   "sys": "Heart & great vessels",
+   "hu": "Cavity about 100–180 HU in the venous phase",
+   "tip": "The most posterior chamber, directly in front of the esophagus. Receives the pulmonary veins, usually two on each side. Its appendage has a separate label.",
+   "path": "On scans without ECG gating, an anteroposterior diameter above 4.5 cm at the level of the aortic valve suggests enlargement; a smaller diameter does not exclude it."
+  },
+  {
+   "k": "lv",
+   "en": "Left ventricle",
+   "sys": "Heart & great vessels",
+   "hu": "Cavity about 100–180 HU in the venous phase",
+   "tip": "Lies to the left and behind the right ventricle, and forms the apex. The label covers the cavity; the muscle around it is labeled as myocardium. The papillary muscles are normal darker bands in the cavity.",
+   "path": "A thrombus is a filling defect, most often at the apex. On scans without ECG gating, a diameter above 5.6 cm suggests enlargement."
+  },
+  {
+   "k": "myo",
+   "en": "Left ventricular myocardium",
+   "sys": "Heart & great vessels",
+   "hu": "Darker than the blood in the cavity after contrast; the difference is small in the venous phase",
+   "tip": "The muscle around the left ventricle, including the interventricular septum. Its normal thickness is about 6–11 mm. Use a narrow window to separate it from the cavity.",
+   "path": "A thin segment, or a thin line of fat under the endocardium, suggests an old infarct. Without ECG gating the phase is unknown and motion blurs the wall, so measure its thickness with caution."
+  },
+  {
+   "k": "laa",
+   "en": "Left atrial appendage",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Projects anteriorly and to the left from the left atrium, to the left of the pulmonary trunk and in front of the left superior pulmonary vein.",
+   "path": "Common site of thrombus in atrial fibrillation. Uneven filling on early scans may be slow flow; a delayed phase helps to tell them apart."
+  },
+  {
+   "k": "liver",
+   "en": "Liver",
+   "sys": "Upper abdomen",
+   "hu": "About 100–130 HU in the venous phase",
+   "tip": "The largest solid organ, under the right hemidiaphragm. Chest CT usually covers only its upper part.",
+   "path": "Always check the visible liver on chest CT: metastases, cysts, steatosis."
+  },
+  {
+   "k": "spleen",
+   "en": "Spleen",
+   "sys": "Upper abdomen",
+   "hu": "About 100–140 HU in the venous phase",
+   "tip": "Lies posterolaterally under the left hemidiaphragm, separated from the left lung base by the diaphragm and pleura.",
+   "path": "Splenomegaly, infarction. Exclude splenic rupture after left lower chest trauma."
+  },
+  {
+   "k": "stomach",
+   "en": "Stomach",
+   "sys": "Upper abdomen",
+   "hu": "Wall about 40–100 HU",
+   "tip": "The fundus lies against the left hemidiaphragm and often contains gas and fluid.",
+   "path": "In hiatal hernia, part of the stomach lies in the posterior mediastinum and can appear as a retrocardiac mass with an air–fluid level."
+  },
+  {
+   "k": "panc",
+   "en": "Pancreas",
+   "sys": "Upper abdomen",
+   "hu": "About 80–120 HU in the venous phase",
+   "tip": "Part of the body and tail is visible at the lower edge of the scan, behind the stomach and in front of the splenic vein.",
+   "path": "Coverage is incomplete, so this scan cannot exclude pancreatic disease."
+  },
+  {
+   "k": "colon",
+   "en": "Colon",
+   "sys": "Upper abdomen",
+   "hu": "Wall about 40–100 HU; the lumen contains gas and stool",
+   "tip": "The splenic flexure sits high and can touch the left hemidiaphragm.",
+   "path": "Colon between the liver and diaphragm (Chilaiditi sign) should not be mistaken for free gas under the diaphragm."
+  },
+  {
+   "k": "sb",
+   "en": "Small bowel and duodenum",
+   "sys": "Upper abdomen",
+   "hu": "Wall about 40–100 HU",
+   "tip": "A few loops are visible at the lower edge of the scan.",
+   "path": "Coverage is incomplete; use for orientation only."
+  },
+  {
+   "k": "rkid",
+   "en": "Right kidney",
+   "sys": "Upper abdomen",
+   "hu": "About 140–200 HU in the venous phase",
+   "tip": "Its upper part is visible at the lower edge of the scan, below and behind the liver.",
+   "path": "Incidental renal cysts and tumors."
+  },
+  {
+   "k": "lkid",
+   "en": "Left kidney",
+   "sys": "Upper abdomen",
+   "hu": "About 140–200 HU in the venous phase",
+   "tip": "Its upper part is visible at the lower edge of the scan, usually higher than the right kidney.",
+   "path": "Incidental renal cysts and tumors."
+  },
+  {
+   "k": "gb",
+   "en": "Gallbladder",
+   "sys": "Upper abdomen",
+   "hu": "Bile about 0–20 HU",
+   "tip": "Lies in the gallbladder fossa on the visceral surface of the liver.",
+   "path": "Gallstones can have the same attenuation as bile, so a negative CT does not exclude them."
+  },
+  {
+   "k": "pv",
+   "en": "Portal and splenic veins",
+   "sys": "Upper abdomen",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The splenic vein runs along the posterior surface of the pancreatic body and tail and joins the superior mesenteric vein to form the portal vein.",
+   "path": "Portal vein thrombosis, collaterals in portal hypertension."
+  },
+  {
+   "k": "adr",
+   "en": "Adrenal glands",
+   "sys": "Upper abdomen",
+   "hu": "About 20–40 HU unenhanced, higher after contrast",
+   "tip": "The right gland lies behind the inferior vena cava; the left lies lateral to the left crus of the diaphragm and the aorta, and anteromedial to the upper pole of the left kidney. Shaped like a Y or an inverted V.",
+   "path": "A common site of lung cancer metastasis. Always check both adrenals when staging on chest CT."
+  },
+  {
+   "k": "esm",
+   "en": "Erector spinae",
+   "sys": "Bones & muscles",
+   "hu": "About 40–70 HU",
+   "tip": "Longitudinal muscles on both sides of the spinous processes. The label covers the deep back muscles as a whole.",
+   "path": "Loss of muscle mass and fatty infiltration occur in chronic wasting. Look for intramuscular hematoma."
+  },
+  {
+   "k": "stern",
+   "en": "Sternum",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Made up of the manubrium, body and xiphoid process. The sternal angle marks the second costal cartilage. It is usually taught as T4–T5, but on CT it ranges from about T3 to T7.",
+   "path": "Sternal fractures are easily missed on axial images; check the sagittal plane. Retrosternal hematoma."
+  },
+  {
+   "k": "cart",
+   "en": "Costal cartilages",
+   "sys": "Bones & muscles",
+   "hu": "About 80–150 HU; may calcify",
+   "tip": "Connect the anterior ends of the ribs to the sternum. Attenuation is between muscle and bone.",
+   "path": "They calcify with age and can be mistaken for lung nodules on radiographs."
+  },
+  {
+   "k": "clav_right",
+   "en": "Right clavicle",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "The medial end forms the sternoclavicular joint with the manubrium. The bone crosses in front of the lung apex.",
+   "path": "Posterior sternoclavicular dislocation can compress the great vessels and trachea. Fractures are most common in the middle third."
+  },
+  {
+   "k": "scap_right",
+   "en": "Right scapula",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Lies posterolateral to the rib cage, covering about ribs 2–7.",
+   "path": "A scapular fracture usually indicates high-energy trauma; look for associated lung contusion and rib fractures."
+  },
+  {
+   "k": "hum_right",
+   "en": "Right humeral head",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Visible at the upper edge of the scan. Forms the glenohumeral joint with the glenoid of the scapula.",
+   "path": "Often at the edge of the scan, where bone metastases are easily missed."
+  },
+  {
+   "k": "clav_left",
+   "en": "Left clavicle",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "The medial end forms the sternoclavicular joint with the manubrium. The bone crosses in front of the lung apex.",
+   "path": "Posterior sternoclavicular dislocation can compress the great vessels and trachea. Fractures are most common in the middle third."
+  },
+  {
+   "k": "scap_left",
+   "en": "Left scapula",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Lies posterolateral to the rib cage, covering about ribs 2–7.",
+   "path": "A scapular fracture usually indicates high-energy trauma; look for associated lung contusion and rib fractures."
+  },
+  {
+   "k": "hum_left",
+   "en": "Left humeral head",
+   "sys": "Bones & muscles",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Visible at the upper edge of the scan. Forms the glenohumeral joint with the glenoid of the scapula.",
+   "path": "Often at the edge of the scan, where bone metastases are easily missed."
+  },
+  {
+   "k": "c7",
+   "en": "C7 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Its long spinous process is a surface landmark for counting. It normally carries no rib, which distinguishes it from T1, but about 0.5% of people have a cervical rib here.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t1",
+   "en": "T1 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Articulates with the first rib. Start counting the thoracic vertebrae downward from here.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t2",
+   "en": "T2 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Count from the top down using the attached ribs. Check vertebral body height, endplates and pedicles at every level.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t3",
+   "en": "T3 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Count from the top down using the attached ribs. Check vertebral body height, endplates and pedicles at every level.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t4",
+   "en": "T4 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "On CT the aortic arch most often lies at this level.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t5",
+   "en": "T5 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "On supine CT the carina most often lies at about T5, with a range of about T3–T7. Many textbooks give T4–T5.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t6",
+   "en": "T6 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "In this case the carina lies near the upper edge of T6, which is within the normal range.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t7",
+   "en": "T7 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Count from the top down using the attached ribs. Check vertebral body height, endplates and pedicles at every level.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t8",
+   "en": "T8 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Textbooks place the opening for the inferior vena cava here, but on supine CT it is usually lower, at about T10–T11.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t9",
+   "en": "T9 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Count from the top down using the attached ribs. Check vertebral body height, endplates and pedicles at every level.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t10",
+   "en": "T10 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "On supine CT the inferior vena cava and the esophagus usually pass through the diaphragm at about T10–T11.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t11",
+   "en": "T11 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Count from the top down using the attached ribs. Check vertebral body height, endplates and pedicles at every level.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "t12",
+   "en": "T12 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Textbooks place the aortic opening of the diaphragm here; on CT it is usually at T11–T12. Articulates with the 12th rib.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "l1",
+   "en": "L1 vertebra",
+   "sys": "Spine",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "The conus medullaris usually ends near L1, with a normal range of about T12–L2.",
+   "path": "Compression fracture, bone metastasis (lytic or sclerotic), disc space infection. Use the bone window and sagittal images."
+  },
+  {
+   "k": "rib_right_1",
+   "en": "Right rib 1",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Short, broad and the most curved of all the ribs. Its anterior end lies just below the medial end of the clavicle, and the subclavian vessels cross over it.",
+   "path": "Fractures of ribs 1–3 suggest high-energy trauma; check the great vessels and airways."
+  },
+  {
+   "k": "rib_left_1",
+   "en": "Left rib 1",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Short, broad and the most curved of all the ribs. Its anterior end lies just below the medial end of the clavicle, and the subclavian vessels cross over it.",
+   "path": "Fractures of ribs 1–3 suggest high-energy trauma; check the great vessels and airways."
+  },
+  {
+   "k": "rib_right_2",
+   "en": "Right rib 2",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Its anterior end joins the sternal angle through the costal cartilage, the starting point for counting from the front.",
+   "path": "Fractures of ribs 1–3 suggest high-energy trauma; check the great vessels and airways."
+  },
+  {
+   "k": "rib_left_2",
+   "en": "Left rib 2",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Its anterior end joins the sternal angle through the costal cartilage, the starting point for counting from the front.",
+   "path": "Fractures of ribs 1–3 suggest high-energy trauma; check the great vessels and airways."
+  },
+  {
+   "k": "rib_right_3",
+   "en": "Right rib 3",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "Fractures of ribs 1–3 suggest high-energy trauma; check the great vessels and airways."
+  },
+  {
+   "k": "rib_left_3",
+   "en": "Left rib 3",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "Fractures of ribs 1–3 suggest high-energy trauma; check the great vessels and airways."
+  },
+  {
+   "k": "rib_right_4",
+   "en": "Right rib 4",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_left_4",
+   "en": "Left rib 4",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_right_5",
+   "en": "Right rib 5",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_left_5",
+   "en": "Left rib 5",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_right_6",
+   "en": "Right rib 6",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_left_6",
+   "en": "Left rib 6",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_right_7",
+   "en": "Right rib 7",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_left_7",
+   "en": "Left rib 7",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_right_8",
+   "en": "Right rib 8",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_left_8",
+   "en": "Left rib 8",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "The most common level for rib fractures. Three or more adjacent ribs each broken in two or more places can cause a flail chest."
+  },
+  {
+   "k": "rib_right_9",
+   "en": "Right rib 9",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_left_9",
+   "en": "Left rib 9",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_right_10",
+   "en": "Right rib 10",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_left_10",
+   "en": "Left rib 10",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "Start at the costovertebral joint and follow the same rib forward slice by slice to the costal cartilage.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_right_11",
+   "en": "Right rib 11",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "A floating rib; its anterior end lies free in the abdominal wall muscles.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_left_11",
+   "en": "Left rib 11",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "A floating rib; its anterior end lies free in the abdominal wall muscles.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_right_12",
+   "en": "Right rib 12",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "A floating rib, usually short and variable in length.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "rib_left_12",
+   "en": "Left rib 12",
+   "sys": "Ribs",
+   "hu": "Cancellous bone about 100–300 HU, lower with age, cortex higher; use the bone window",
+   "tip": "A floating rib, usually short and variable in length.",
+   "path": "With lower rib fractures, exclude injury to the liver, spleen and kidneys."
+  },
+  {
+   "k": "cord",
+   "en": "Spinal cord",
+   "sys": "Spine",
+   "hu": "About 30–50 HU",
+   "tip": "Lies in the center of the spinal canal. Contrast with the surrounding cerebrospinal fluid is poor on CT.",
+   "path": "Cord lesions need MRI. On CT, look mainly for bony canal stenosis and bone changes caused by a mass."
+  },
+  {
+   "k": "thy",
+   "en": "Thyroid gland",
+   "sys": "Mediastinum & neck",
+   "hu": "About 90–130 HU unenhanced, much higher after contrast",
+   "tip": "Lies on both sides of the trachea. Its iodine content makes it denser than muscle on unenhanced CT.",
+   "path": "Incidental nodules. A retrosternal goiter can extend into the upper mediastinum and compress the trachea."
+  },
+  {
+   "k": "eso",
+   "en": "Esophagus",
+   "sys": "Mediastinum & neck",
+   "hu": "About 40–70 HU",
+   "tip": "Lies behind the trachea, descends behind the left atrium, then turns anteriorly and to the left to join the stomach.",
+   "path": "Asymmetric wall thickening, or a wall over about 5 mm when distended; hiatal hernia. A little gas in the lumen can be normal."
+  },
+  {
+   "k": "pvein_right",
+   "en": "Right pulmonary veins",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The right superior vein passes in front of the right pulmonary artery and behind the superior vena cava. Superior and inferior veins drain into the left atrium. Within the lung they run between segments, away from the bronchi.",
+   "path": "Variation in the number of branches is common. Anomalous pulmonary venous drainage; stenosis after ablation."
+  },
+  {
+   "k": "pvein_left",
+   "en": "Left pulmonary veins",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The left superior vein passes in front of the left main bronchus. Superior and inferior veins drain into the left atrium. Within the lung they run between segments, away from the bronchi.",
+   "path": "Variation in the number of branches is common. Anomalous pulmonary venous drainage; stenosis after ablation."
+  },
+  {
+   "k": "pa_trunk",
+   "en": "Pulmonary trunk",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase; higher on CTPA",
+   "tip": "Starts in front of the aortic root, runs up and back along the left side of the ascending aorta, and divides into the right and left pulmonary arteries below the aortic arch.",
+   "path": "A diameter above 29 mm in men or 27 mm in women, or a trunk wider than the ascending aorta, raises the possibility of pulmonary hypertension. A saddle embolus straddles the bifurcation."
+  },
+  {
+   "k": "pa_right",
+   "en": "Right pulmonary artery",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase; higher on CTPA",
+   "tip": "Longer than the left. Passes behind the ascending aorta and superior vena cava, in front of and below the carina. Within the lung, the arteries run with the bronchi.",
+   "path": "Suspected pulmonary embolism needs a pulmonary arterial phase scan (CTPA), but look for incidental emboli on every contrast-enhanced chest CT."
+  },
+  {
+   "k": "pa_left",
+   "en": "Left pulmonary artery",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase; higher on CTPA",
+   "tip": "Shorter and higher than the right. Arches over the left main bronchus and descends behind it. Within the lung, the arteries run with the bronchi.",
+   "path": "Suspected pulmonary embolism needs a pulmonary arterial phase scan (CTPA), but look for incidental emboli on every contrast-enhanced chest CT. The aortopulmonary window lies between this artery and the arch."
+  },
+  {
+   "k": "svc",
+   "en": "Superior vena cava",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Formed by the union of the right and left brachiocephalic veins. Descends to the right of the ascending aorta into the right atrium.",
+   "path": "Superior vena cava syndrome, catheter-related thrombus. Do not mistake streak artifact from dense contrast, or mixing with unenhanced blood, for thrombus."
+  },
+  {
+   "k": "azy",
+   "en": "Azygos vein",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Ascends along the front of the spine, right of the midline, then arches forward over the right main bronchus to join the back of the SVC. Receives the hemiazygos, right posterior intercostal, esophageal and bronchial veins. Labeled from the arch down to about T11; below that it is too thin to follow on this scan.",
+   "path": "Enlarged when right atrial pressure is raised, when the SVC is obstructed, or when an interrupted IVC continues as the azygos vein. A lymph node beside the arch can look like a large vein, so scroll to see whether it is tubular."
+  },
+  {
+   "k": "ivc",
+   "en": "Inferior vena cava",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Ascends behind the liver and enters the right atrium soon after passing through the diaphragm.",
+   "path": "Reflux of contrast into the inferior vena cava and hepatic veins can be seen in right heart dysfunction, but a fast injection alone can also cause it."
+  },
+  {
+   "k": "abao",
+   "en": "Abdominal aorta",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The continuation of the aorta below the diaphragm. In this atlas the boundary is the lower edge of T12.",
+   "path": "A diameter of 3 cm or more is an aneurysm."
+  },
+  {
+   "k": "dao",
+   "en": "Descending thoracic aorta",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Begins just beyond the origin of the left subclavian artery, then descends along the left anterior side of the spine, with the left lower lobe on its left.",
+   "path": "The isthmus, just beyond the left subclavian artery, is the typical site of blunt aortic injury. Type B dissection, penetrating ulcer, intramural hematoma."
+  },
+  {
+   "k": "aao",
+   "en": "Ascending aorta",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Runs from the left ventricle to the origin of the brachiocephalic trunk. Its root lies posterior and to the right of the pulmonary trunk and to the left of the superior vena cava.",
+   "path": "Type A dissection is a surgical emergency. Pulsation artifact at the root can mimic an intimal flap."
+  },
+  {
+   "k": "arch",
+   "en": "Aortic arch",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Runs from right anterior to left posterior over the left main bronchus, from the origin of the brachiocephalic trunk to that of the left subclavian artery. It gives off the brachiocephalic trunk, left common carotid artery and left subclavian artery in order.",
+   "path": "A common origin of the brachiocephalic trunk and left common carotid artery is the most common branching variant (about 13%)."
+  },
+  {
+   "k": "bct",
+   "en": "Brachiocephalic trunk",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The first branch of the aortic arch. Runs up and to the right and divides into the right common carotid and right subclavian arteries.",
+   "path": "A tracheo-innominate artery fistula can develop after tracheostomy."
+  },
+  {
+   "k": "cca_right",
+   "en": "Right common carotid artery",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Arises from the brachiocephalic trunk.",
+   "path": "Aortic dissection can extend upward into it. Look for plaque and stenosis."
+  },
+  {
+   "k": "sca_right",
+   "en": "Right subclavian artery",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Arises from the brachiocephalic trunk. Becomes the axillary artery after crossing the first rib.",
+   "path": "An aberrant right subclavian artery usually (about 80%) passes behind the esophagus. Stenosis before the origin of the vertebral artery can cause subclavian steal, more often on the left."
+  },
+  {
+   "k": "bcv_right",
+   "en": "Right brachiocephalic vein",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Short; descends almost vertically.",
+   "path": "Chest wall collateral veins appear when it is blocked by thrombus or compressed by tumor."
+  },
+  {
+   "k": "cca_left",
+   "en": "Left common carotid artery",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The second branch of the aortic arch. Ascends to the left of the trachea.",
+   "path": "Aortic dissection can extend upward into it. Look for plaque and stenosis."
+  },
+  {
+   "k": "sca_left",
+   "en": "Left subclavian artery",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "The third branch of the aortic arch. Becomes the axillary artery after crossing the first rib.",
+   "path": "An aberrant right subclavian artery usually (about 80%) passes behind the esophagus. Stenosis before the origin of the vertebral artery can cause subclavian steal, more often on the left."
+  },
+  {
+   "k": "bcv_left",
+   "en": "Left brachiocephalic vein",
+   "sys": "Heart & great vessels",
+   "hu": "About 100–180 HU in the venous phase",
+   "tip": "Longer; crosses from left to right in front of the aortic arch branches and joins the right vein to form the superior vena cava.",
+   "path": "Chest wall collateral veins appear when it is blocked by thrombus or compressed by tumor."
+  },
+  {
+   "k": "bron_right",
+   "en": "Right bronchi",
+   "sys": "Lungs & airways",
+   "hu": "Gas in the lumen, about −1000 HU",
+   "tip": "The right main bronchus is shorter, wider and more vertical than the left. The label covers the lumen of the main bronchus and its branches.",
+   "path": "Bronchial cutoff, wall thickening and dilation. A lumen more than 1.5 times as wide as the accompanying artery indicates bronchiectasis; a ratio of 1–1.5 can be normal. Aspirated foreign bodies more often enter this side."
+  },
+  {
+   "k": "bron_left",
+   "en": "Left bronchi",
+   "sys": "Lungs & airways",
+   "hu": "Gas in the lumen, about −1000 HU",
+   "tip": "The left main bronchus is longer and more horizontal, and passes below the aortic arch. The label covers the lumen of the main bronchus and its branches.",
+   "path": "Bronchial cutoff, wall thickening and dilation. A lumen more than 1.5 times as wide as the accompanying artery indicates bronchiectasis; a ratio of 1–1.5 can be normal."
+  },
+  {
+   "k": "trach",
+   "en": "Trachea",
+   "sys": "Lungs & airways",
+   "hu": "Gas in the lumen, about −1000 HU",
+   "tip": "Lies in front of the esophagus and divides into the right and left main bronchi at the carina (about T5 on supine CT; upper T6 in this case).",
+   "path": "Tracheal deviation, stenosis. Secretions often contain air and lie on the posterior wall. They can clear or move after coughing, which helps to distinguish them from tumor."
+  }
+ ]
+}

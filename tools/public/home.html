@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="i18n/lang.js" data-dict="home"></script>
+<title>AI-Assisted Radiology Atlas</title>
+<!--HEAD-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#eef3f9;--mut:#a5b2c1;--blue:#a9cbff;--on:#0c1a2e;--pn:#151b23;--ln:#2f3b4b;--out:cubic-bezier(.2,.8,.2,1);--page:max(1160px,min(92vw,1640px))}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;overflow-x:clip;background:#000;color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.w{max-width:var(--page);margin:0 auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:center;padding-top:8px;padding-bottom:40px;min-height:min(780px,calc(100vh - 84px))}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:0 0 20px;text-wrap:balance}
+.hero p{margin:0 0 28px;font-size:19px;color:#cfd8e3;max-width:34em}
+.btn{display:inline-block;background:var(--blue);color:var(--on);font-weight:600;text-decoration:none;border-radius:12px;padding:13px 22px}.btn:hover{background:#c3dbff}
+.model{position:relative;height:min(660px,calc(100vh - 120px));min-height:460px}
+.model .stage{position:absolute;inset:0 -6% 64px 0}.model canvas,.model .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.model canvas{cursor:grab;touch-action:pan-y;opacity:0;transition:opacity .5s}.model.live canvas{opacity:1}.model.held canvas{cursor:grabbing}.model .stage img{transition:opacity .4s}.model.live .stage img{opacity:0}
+.model .pick{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
+.pick button,.pick a{font:inherit;font-size:16px;color:var(--mut);background:none;border:0;border-radius:12px;min-height:44px;padding:6px 14px;cursor:pointer;display:flex;align-items:center;text-decoration:none;transition:color .2s,background .3s}
+.pick button[aria-pressed=true]:not(.pause){background:var(--pn);color:var(--ink)}.pick .open{color:var(--blue)}.pick [hidden]{display:none}.pick button:hover,.pick a:hover{color:var(--ink)}
+.pause{width:44px;justify-content:center;padding:0!important}.pause svg{width:18px;height:18px;fill:currentColor}.pause .go,.pause[aria-pressed=true] .st{display:none}.pause[aria-pressed=true] .go{display:block}
+.show{padding:24px 0 96px;border:0;overflow:clip}.show .shot{max-width:1440px;margin:0 auto}.show img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--ln)}
+section{border-top:1px solid var(--ln);padding:64px 0 72px}
+h2{font-size:32px;line-height:1.2;letter-spacing:-.01em;font-weight:600;margin:0 0 8px}
+.total{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.sub{margin:0 0 32px;color:var(--mut);max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.page section{border:0;padding-top:48px;min-height:70vh}.page h1{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
+.card{display:block;height:100%;border:1px solid var(--ln);background:var(--pn);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;position:relative}
+.card img{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#000}
+.card .txt{padding:16px 20px 20px}
+.card h3{font-size:21px;line-height:1.3;font-weight:600;margin:0}
+.card p{margin:4px 0 0;font-size:16px;line-height:1.5;color:var(--mut)}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin:0}
+dt{font-weight:600;font-size:18px}dd{margin:2px 0 0;color:var(--mut)}
+.plan{list-style:none;margin:24px 0 0;padding:0;max-width:44em}
+.plan li{display:flex;gap:16px;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--ln)}.plan li:first-child{border-top:1px solid var(--ln)}
+.plan span{color:var(--mut)}
+footer{border-top:1px solid var(--ln);padding:32px 0 56px;color:var(--mut);font-size:16px}footer p{margin:0 0 8px;max-width:52em}
+@media(min-width:1000px){.four{grid-template-columns:repeat(4,minmax(0,1fr))}.four .txt{padding:14px 16px 18px}.four h3{font-size:19px}}
+@media(min-width:1400px){.hero{gap:48px;min-height:min(880px,calc(100vh - 84px))}h1{font-size:clamp(64px,4.4vw,80px)}.hero p{font-size:20px}.model{height:min(760px,calc(100vh - 120px))}.grid{gap:24px}dl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:24px;padding-bottom:32px}.model{height:480px}.model .stage{inset:0 -4% 96px}.show{padding-bottom:56px}.pause{position:absolute;right:0;bottom:calc(100% + 280px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}section{padding:48px 0 52px}h2{font-size:28px}dl{grid-template-columns:minmax(0,1fr);gap:22px}}
+@media(max-width:520px){.w{padding-left:18px;padding-right:18px}.card .txt{padding:12px 14px 16px}.card h3{font-size:18px}.card p{font-size:14px}}
+
+/* motion: everything below answers the pointer or the scroll position; it is switched off for people who ask for less motion */
+.btn{transition:background .2s,transform .35s var(--out),box-shadow .35s var(--out)}
+.btn:active{transform:scale(.97)}
+.shot{display:block;perspective:1400px}
+.shot img{transform-origin:50% 100%;will-change:transform;transition:border-color .3s,box-shadow .5s var(--out)}
+.grid>li{perspective:1000px}
+.card{--rx:0deg;--ry:0deg;transition:transform .35s var(--out),border-color .3s,background .3s,box-shadow .45s var(--out)}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(340px circle at var(--x,50%) var(--y,50%),rgba(169,203,255,.13),transparent 70%)}
+.pic{position:relative;overflow:hidden;background:#000}
+.slices{position:absolute;inset:0;opacity:0;transition:opacity .2s;background-repeat:no-repeat}.slices.on{opacity:1}
+.bar{position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--blue);transform:scaleX(var(--p,.5));transform-origin:left;opacity:0;transition:opacity .25s}
+.slices.on.by+.bar{opacity:1}
+.card h3{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card h3 svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--mut);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--out),stroke .2s}
+.card:active{transform:scale(.985)}
+@media(hover:hover){
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px rgba(169,203,255,.55)}.btn:hover:active{transform:scale(.97)}
+.shot:hover img{border-color:#54698a;box-shadow:0 30px 70px -30px rgba(120,165,235,.45)}
+.card:hover{transform:translateY(-10px) rotateX(var(--rx)) rotateY(var(--ry)) scale(1.02);z-index:1;border-color:#54698a;background:#19212c;box-shadow:0 24px 50px -24px rgba(120,165,235,.4)}.card:hover:active{transform:translateY(-3px) scale(.985)}
+.card:hover::after{opacity:1}
+.card:hover h3 svg{transform:translateX(4px);stroke:var(--blue)}
+}
+h1 span{display:inline-block;animation:word .9s var(--out) both;animation-delay:calc(var(--i)*70ms + .1s)}.hero p,.hero .btn{animation:word .9s var(--out) .75s both}.hero .btn{animation-delay:.9s}
+@keyframes word{from{opacity:0;transform:translateY(.7em) rotate(2deg);filter:blur(8px)}}
+.js .rise{opacity:0;transform:translateY(44px)}.js .grid>.rise{transform:translateY(90px) rotateX(-14deg) scale(.94)}
+.js .rise.in{opacity:1;transform:none;transition:opacity .8s var(--out) var(--d,0s),transform 1s var(--out) var(--d,0s)}.js .grid>.rise.in{transform:none}
+/* the bar at the top: a glass strip that stays in view; its menus share one sheet that changes height between them */
+.top{position:sticky;top:0;z-index:20;padding:12px 0;pointer-events:none}
+.top a,.top button{-webkit-tap-highlight-color:transparent}
+.hbar{position:relative;max-width:calc(var(--page) - 8px);margin:0 auto;height:60px;padding:0 8px 0 20px;display:flex;align-items:center;pointer-events:auto}
+.glass{position:absolute;inset:0;border-radius:18px;background:rgba(21,27,35,.5);box-shadow:inset 0 0 0 1px rgba(169,203,255,.1);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);transition:background .4s,box-shadow .4s}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(220px circle at var(--x,50%) var(--y,0),#a9cbff,transparent 75%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);opacity:0;transition:opacity .4s}
+.stuck .glass{background:rgba(14,19,26,.78);box-shadow:inset 0 0 0 1px rgba(169,203,255,.16),0 18px 40px -20px #000}
+.logo{position:relative;margin-right:auto;border-radius:8px}.logo img{display:block;height:32px;width:auto}
+.menu ul{list-style:none;margin:0;padding:0}
+.menu a{text-decoration:none}
+.atlas{position:relative;display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:12px;font-size:16px;font-weight:600;text-decoration:none;white-space:nowrap;color:var(--ink);background:rgba(169,203,255,.13);transition:background .35s,color .35s}
+.atlas svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--out)}
+.stuck .atlas{background:var(--blue);color:var(--on)}
+.burger{display:none}
+.veil{position:fixed;inset:0;z-index:19;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .35s}
+.top.is-open+.veil{opacity:1}
+.item{display:flex;align-items:center;gap:5px;color:#c3cedb;white-space:nowrap;transition:color .2s}
+.item svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:14px;height:14px;opacity:.7;transition:transform .35s var(--out)}
+[aria-expanded=true]>svg{transform:rotate(180deg)}
+.thumbs a{display:block;color:var(--ink);font-weight:500}
+.thumbs span{display:block;overflow:hidden;border-radius:10px;background:#000;box-shadow:0 0 0 1px var(--ln);transition:box-shadow .3s}
+.thumbs img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--out)}
+.all{color:var(--blue);font-weight:500}
+.drop:not(.warm *){display:none}
+@media(min-width:861px){
+.menu{position:static;display:flex;align-items:center;gap:20px}
+.menu>ul{display:flex}
+.item{position:relative;z-index:1;height:44px;padding:0 13px;font-size:16px;border-radius:12px}
+.item:hover,.item.here,.item[aria-expanded=true]{color:#fff}
+.pill{position:absolute;left:0;top:8px;height:44px;width:var(--w,0);transform:translateX(var(--l,0));border-radius:12px;background:rgba(169,203,255,.13);opacity:0;transition:opacity .25s}
+.pill.on{opacity:1}.pill.slide{transition:transform .4s var(--out),width .4s var(--out),opacity .25s}
+.sheet,.drop{position:absolute;right:0;width:min(100%,1152px);top:calc(100% + 8px)}
+.sheet{height:var(--h,0);border-radius:18px;background:#10161e;box-shadow:inset 0 0 0 1px rgba(169,203,255,.16),0 40px 80px -30px #000;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .25s,transform .4s var(--out),height .4s var(--out),visibility 0s .4s}
+.is-open .sheet{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.drop{padding:22px 24px 18px;max-height:calc(100vh - 100px);overflow:auto;opacity:0;visibility:hidden;transform:translateX(calc(var(--dir,0)*36px));transition:opacity .16s,transform .4s var(--out),visibility 0s .16s}
+.drop.on{opacity:1;visibility:visible;transform:none;transition:opacity .3s .06s,transform .45s var(--out)}
+.thumbs{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:18px 16px}
+.thumbs span{aspect-ratio:3/2;margin-bottom:8px}
+.all{display:inline-flex;align-items:center;min-height:40px;margin-top:8px}
+}
+@media(min-width:861px) and (max-width:1020px){.logo{flex:none}.hbar{margin:0 16px}.item{padding:0 9px}.menu{gap:10px}.logo img{content:url(brand/mark.svg)}}
+@media(max-width:1200px){.hbar{margin-left:16px;margin-right:16px}}
+@media(max-width:860px){
+.top{padding:8px 0}.hbar{height:56px;margin:0 10px;padding:0 6px 0 14px}.logo img{height:30px}
+.burger{position:relative;display:block;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:rgba(169,203,255,.13);cursor:pointer}
+.burger i{position:absolute;left:13px;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .35s var(--out)}.burger i:first-child{top:17px}.burger i:last-child{top:25px}
+.burger[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}.burger[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+.sheet,.pill{display:none}
+.menu{position:absolute;left:0;right:0;top:calc(100% + 8px);max-height:calc(100dvh - 84px);overflow:auto;overscroll-behavior:contain;padding:8px 18px 18px;border-radius:18px;background:#10161e;box-shadow:inset 0 0 0 1px rgba(169,203,255,.16);opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .4s var(--out),visibility 0s .3s}
+.unfold .menu{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.item{justify-content:space-between;min-height:54px;font-size:20px;font-weight:500;color:var(--ink)}.item svg{width:20px;height:20px}
+.menu>ul>li{border-bottom:1px solid var(--ln)}
+.drop:not(.on){display:none}.drop{padding:2px 0 14px}.drop.on{animation:unfold .4s var(--out)}
+.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.thumbs a{display:flex;align-items:center;gap:10px;min-height:52px;font-size:16px;line-height:1.25}.thumbs span{flex:none;width:52px;height:40px;border-radius:7px}
+.all{display:flex;align-items:center;min-height:44px}
+.atlas{justify-content:center;height:50px;margin-top:18px;background:var(--blue);color:var(--on)}
+}
+@media(max-width:360px){.logo img{height:28px}}
+@keyframes unfold{from{opacity:0;transform:translateY(-8px)}}
+@media(hover:hover){
+.hbar:hover .glass::after{opacity:.75}
+.atlas:hover{background:rgba(169,203,255,.24)}.stuck .atlas:hover{background:#c3dbff}.atlas:hover svg{transform:translateX(3px)}
+.thumbs a:hover span{box-shadow:0 0 0 2px var(--blue)}.thumbs a:hover img{transform:scale(1.07)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.card:hover,.btn:hover{transform:none}.shot img{will-change:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="hbar">
+<div class="glass"></div><div class="sheet"></div>
+<a class="logo" href="./"><picture><source media="(max-width:360px)" srcset="brand/mark.svg"><img src="brand/logo.svg?v=3" height="32" alt="AI-Assisted Radiology Atlas"></picture></a>
+<nav class="menu" id="menu" aria-label="Main"><ul>
+<!--MENU-->
+<li><a class="item" href="#features">Features</a></li>
+<li><a class="item" href="credits.html">Sources</a></li>
+</ul><a class="atlas" href="atlas.html">Open the atlas<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</div></header><div class="veil"></div>
+<main>
+<div class="w hero">
+<div>
+<h1 aria-label="Learn anatomy on real CT and MRI scans"><span aria-hidden="true" style="--i:0">Learn</span> <span aria-hidden="true" style="--i:1">anatomy</span> <span aria-hidden="true" style="--i:2">on</span> <span aria-hidden="true" style="--i:3">real</span> <span aria-hidden="true" style="--i:4">CT</span> <span aria-hidden="true" style="--i:5">and</span> <span aria-hidden="true" style="--i:6">MRI</span> <span aria-hidden="true" style="--i:7">scans</span></h1>
+<p>A free teaching atlas for medical students and radiology trainees. Scroll through a scan slice by slice, select any labeled structure, and read how it looks and what to check there.</p>
+<a class="btn" href="#regions">Choose a body region</a>
+</div>
+<div class="model">
+<div class="stage"><img src="img/3d/still.webp" width="626" height="596" alt="Model of the ribs, heart and great vessels made from the chest CT"><canvas aria-hidden="true"></canvas></div>
+<div class="pick"><button data-r="chest" aria-pressed="true">Chest</button><button data-r="abdomen" aria-pressed="false">Abdomen</button><button data-r="head" aria-pressed="false">Brain</button><button data-r="knee" aria-pressed="false">Knee</button><a class="open" data-to="atlas.html#*" href="atlas.html#chest">Open the&nbsp;<span>chest</span>&nbsp;atlas</a><button class="pause" aria-pressed="false" aria-label="Pause motion" hidden><svg class="st" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="go" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></button></div>
+</div>
+</div>
+<section class="show"><div class="w"><a class="shot" href="atlas.html#head"><img src="img/viewer.webp" width="1440" height="900" alt="The atlas viewer: a head CT slice with labeled brain structures, and notes on the right thalamus beside it"></a></div></section>
+<div id="regions">
+<!--REGIONS-->
+</div>
+<section id="cases"><div class="w">
+<h2>Common cases</h2>
+<p class="sub">CT of twenty-four common diseases and X-rays of eight fractures, grouped by body system. Normal images are shown beside each case. Read the images first, then show the findings.</p>
+<!--CASES-->
+</div></section>
+<section id="features"><div class="w">
+<h2>What you can do</h2>
+<p class="sub">Everything runs in the browser. There is nothing to install and no account.</p>
+<dl>
+<div><dt>Look up a structure</dt><dd>Click it on the image or search by name. You get its usual appearance, key points and common pitfalls.</dd></div>
+<div><dt>See it in three planes</dt><dd>Switch between axial, coronal and sagittal at the same point.</dd></div>
+<div><dt>Change the window</dt><dd>Use presets such as brain, lung and bone, or set your own.</dd></div>
+<div><dt>Practice a reading order</dt><dd>Review gives a checklist for each region and takes you to each structure.</dd></div>
+<div><dt>Test yourself</dt><dd>The quiz asks you to find a structure or to name one, ten questions a round.</dd></div>
+<div><dt>Open your own scans</dt><dd>Import DICOM files and add labels. The files stay on your computer.</dd></div>
+</dl>
+</div></section>
+<section id="planned"><div class="w">
+<h2>Planned</h2>
+<ul class="plan">
+<li>Common cases in other body regions <span>CT and MRI</span></li>
+</ul>
+</div></section>
+</main>
+<footer><div class="w">
+<p>For teaching only, not for diagnosis. Labels, findings and notes were prepared with AI and reviewed by a radiologist.</p>
+<p>The scans come from public research datasets under the CC BY 4.0 license; the head CT angiogram is free for non-commercial use only; the brain MRI, the cervical spine scan and four of the chest cases are in the public domain (CC0). The turning models are drawn from the same scans and labels, with many structures left out. <a href="credits.html">Sources, licenses and citations</a></p>
+</div></footer>
+<script>
+{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,mouse=matchMedia('(hover:hover)').matches;
+// the bar at the top turns denser once the page has moved
+const top=document.querySelector('.top'),stuck=()=>top.classList.toggle('stuck',scrollY>8);addEventListener('scroll',stuck,{passive:true});stuck();
+{
+const bar=top.querySelector('.hbar'),glass=top.querySelector('.glass'),sheet=top.querySelector('.sheet'),list=top.querySelector('.menu>ul'),burger=top.querySelector('.burger'),wide=matchMedia('(min-width:861px)');
+const items=[...list.querySelectorAll('.item')],drop=a=>a.parentNode.querySelector('.drop');
+const pill=document.createElement('li');pill.className='pill';pill.setAttribute('aria-hidden','true');list.append(pill);
+let open=null,here=null,timer=0;
+// the highlight slides to the item under the pointer and rests on the section being read
+const mark=a=>{if(!a){pill.classList.remove('on','slide');return}const li=a.parentNode;pill.style.setProperty('--l',li.offsetLeft+'px');pill.style.setProperty('--w',li.offsetWidth+'px');if(pill.classList.contains('on'))pill.classList.add('slide');else{pill.offsetWidth;pill.classList.add('on')}};
+const rest=()=>mark(open||here);
+const show=a=>{clearTimeout(timer);if(a===open)return;top.classList.add('warm');const was=open,dir=was&&a?Math.sign(items.indexOf(a)-items.indexOf(was)):0;
+ if(was){was.setAttribute('aria-expanded','false');drop(was).style.setProperty('--dir',-dir);drop(was).classList.remove('on')}
+ open=a;
+ if(a){const d=drop(a);d.style.transition='none';d.style.setProperty('--dir',dir);d.offsetWidth;d.style.transition='';a.setAttribute('aria-expanded','true');d.classList.add('on');sheet.style.setProperty('--h',d.offsetHeight+'px')}
+ top.classList.toggle('is-open',!!a||top.classList.contains('unfold'));if(wide.matches)rest()};
+const later=(a,ms)=>{clearTimeout(timer);timer=setTimeout(()=>show(a),ms)};
+const unfold=on=>{if(on)top.classList.add('warm');else show(null);top.classList.toggle('unfold',on);top.classList.toggle('is-open',on);burger.setAttribute('aria-expanded',on);document.documentElement.style.overflow=on?'hidden':''};
+const shut=()=>{unfold(false);rest()};
+for(const a of items){const d=drop(a);
+ a.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse'||!wide.matches)return;mark(a);later(d?a:null,open?40:90)});
+ // a mouse click goes to the section; touch and keyboard open the menu, which links to the section
+ if(d)a.addEventListener('click',e=>{if(wide.matches&&e.detail&&e.pointerType==='mouse')return;e.preventDefault();e.stopPropagation();show(open===a?null:a)})
+}
+bar.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')top.classList.add('warm');clearTimeout(timer)});
+bar.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&wide.matches){later(null,220);if(!open)mark(here)}});
+list.addEventListener('pointerleave',()=>{if(wide.matches)rest()});
+bar.addEventListener('pointermove',e=>{const r=bar.getBoundingClientRect();glass.style.setProperty('--x',e.clientX-r.left+'px');glass.style.setProperty('--y',e.clientY-r.top+'px')});
+bar.addEventListener('click',e=>{if(e.target.closest('a'))shut()});
+burger.addEventListener('click',()=>unfold(!top.classList.contains('unfold')));
+document.addEventListener('pointerdown',e=>{if((open||top.classList.contains('unfold'))&&!bar.contains(e.target))shut()});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const back=wide.matches?open:top.classList.contains('unfold')&&burger;if(back){const inside=bar.contains(document.activeElement);shut();if(inside)back.focus()}});
+bar.addEventListener('focusout',e=>{if(e.relatedTarget&&!bar.contains(e.relatedTarget))shut()});
+wide.addEventListener('change',shut);addEventListener('resize',()=>{if(!wide.matches)return;if(open)sheet.style.setProperty('--h',drop(open).offsetHeight+'px');rest()});
+document.fonts&&document.fonts.ready.then(rest);
+if('IntersectionObserver'in window){const live=new Set(),spy=new IntersectionObserver(l=>{l.forEach(e=>e.isIntersecting?live.add(e.target.id):live.delete(e.target.id));
+ const now=items.find(a=>live.has((a.getAttribute('href').split('#')[1]||'-')))||null;if(now===here)return;
+ if(here){here.classList.remove('here');here.removeAttribute('aria-current')}here=now;if(here){here.classList.add('here');here.setAttribute('aria-current','true')}if(wide.matches&&!list.matches(':hover'))rest()},{rootMargin:'-35% 0px -64% 0px'});
+ document.querySelectorAll('section[id]').forEach(s=>spy.observe(s))}
+}
+// sections and cards rise in once, when they first come into view
+if(!calm&&'IntersectionObserver'in window){
+ const see=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){see.unobserve(e.target);e.target.classList.add('in');setTimeout(()=>e.target.classList.remove('rise','in'),1300)}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('section h2,.sub,.grid>li,dl>div,.plan li').forEach(e=>{e.classList.add('rise');if(e.matches('.grid>li'))e.style.setProperty('--d',[...e.parentNode.children].indexOf(e)%3*.08+'s');see.observe(e)});
+ document.documentElement.classList.add('js')
+}
+if(mouse&&!calm){
+ // the main button gives way toward the pointer
+ const b=document.querySelector('.btn');if(b){b.addEventListener('animationend',()=>b.style.animation='none');
+ b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.12}px ${(e.clientY-r.top-r.height/2)*.2}px`});
+ b.addEventListener('pointerleave',()=>b.style.translate='')}
+}
+if(!calm){
+ // the screenshot stands up as it scrolls into view
+ const im=document.querySelector('.shot img'),turn=!im?()=>{}:()=>{const r=im.parentNode.getBoundingClientRect(),k=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.8))),e=1-(1-k)**2;im.style.transform=k<1?`rotateX(${(1-e)*38}deg) scale(${.8+.2*e})`:''};
+ addEventListener('scroll',turn,{passive:true});addEventListener('resize',turn);turn();
+ // the numbers of structures count up once
+ for(const n of document.querySelectorAll('.total')){const end=+n.textContent.replace(/\D/g,'');
+ new IntersectionObserver((l,o)=>{if(!l[0].isIntersecting)return;o.disconnect();const t0=performance.now(),f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1500));n.textContent=Math.round(end*(1-(1-k)**4)).toLocaleString('en');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}).observe(n)}
+}
+// each card plays slowly through its slices while it is on the screen. Moving the pointer across a card takes over
+for(const card of document.querySelectorAll('.card')){
+ const box=card.querySelector('.slices'),bar=card.querySelector('.bar');if(!box)continue;let ready=false,raf=0,over=false,seen=false,at=0,to=0,last=-1,t0=0;
+ const[C,R]=box?box.dataset.grid.split('x').map(Number):[1,1],n=C*R,mid=n-1>>1;
+ at=to=mid;
+ const put=()=>{const i=Math.round(at);if(i===last)return;last=i;box.style.backgroundPosition=`${C>1?i%C/(C-1)*100:0}% ${R>1?(i/C|0)/(R-1)*100:0}%`;bar.style.setProperty('--p',(i+1)/n)};
+ const idle=()=>!over&&seen&&!calm&&!document.documentElement.classList.contains('still');
+ const step=t=>{const dt=Math.min(50,t-t0);t0=t;if(idle()){clock+=dt/1000;to=mid+mid*Math.sin(clock*.6)}at+=(to-at)*(calm?1:over?.16:.07);if(!idle()&&Math.abs(to-at)<.05)at=to;put();if(idle()||at!==to)raf=requestAnimationFrame(step);else raf=0};
+ let clock=0;const run=()=>{if(ready&&!raf&&(over||seen))raf=requestAnimationFrame(step)};
+ const load=()=>{if(ready||box.dataset.wait)return;box.dataset.wait=1;const im=new Image();im.src=box.dataset.src;im.decode().then(()=>{box.style.backgroundImage=`url("${box.dataset.src}")`;box.style.backgroundSize=`${C*100}% ${R*100}%`;ready=true;put();box.classList.add('on');run()},()=>{delete box.dataset.wait})};
+ if(!calm)new IntersectionObserver(l=>{seen=l[0].isIntersecting;if(seen){load();run()}},{rootMargin:'0px 0px -15% 0px'}).observe(card);
+ new MutationObserver(run).observe(document.documentElement,{attributeFilter:['class']});
+ if(!mouse)continue;
+ card.addEventListener('pointerenter',()=>{over=true;box.classList.add('by');load()});
+ card.addEventListener('pointermove',e=>{const r=card.parentNode.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;card.style.setProperty('--ry',(x-.5)*12+'deg');card.style.setProperty('--rx',(.5-y)*9+'deg');card.style.setProperty('--x',e.clientX-r.left+'px');card.style.setProperty('--y',e.clientY-r.top+'px');to=Math.max(0,Math.min(n-1,Math.round((x-.06)/.88*(n-1))));run()});
+ card.addEventListener('pointerleave',()=>{over=false;box.classList.remove('by');to=mid;clock=0;run()})
+}
+}
+</script>
+<script src="model.js"></script>
+</body>
+</html>

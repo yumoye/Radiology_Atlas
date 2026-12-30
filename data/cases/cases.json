@@ -1,0 +1,3925 @@
+{
+ "regions": [
+  {
+   "id": "chest",
+   "name": "Chest",
+   "title": "Chest CT cases",
+   "noun": "normal chest",
+   "reviewed": true,
+   "fit": [
+    1.75,
+    1.36,
+    1.62,
+    0.08,
+    0.06
+   ],
+   "normal": {
+    "dir": "data/chest",
+    "box": [
+     31,
+     150,
+     57,
+     228
+    ],
+    "who": "31-year-old man",
+    "src": {
+     "name": "TotalSegmentator dataset v3",
+     "by": "Wasserthal and colleagues, University Hospital Basel",
+     "url": "https://doi.org/10.5281/zenodo.22688904",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "file": "s0913"
+   },
+   "cases": [
+    {
+     "id": "pe",
+     "title": "Acute pulmonary embolism",
+     "short": "Pulmonary embolism",
+     "win": [
+      150,
+      700
+     ],
+     "start": 94,
+     "tone": 0,
+     "prompt": "CT pulmonary angiogram. Follow the pulmonary arteries from the trunk outward on both sides, then look at the heart and the lung bases.",
+     "dx": "Bilateral central pulmonary emboli with an enlarged right ventricle.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Embolus, left pulmonary artery",
+       "short": "Embolus, left PA",
+       "at": 94,
+       "nk": [
+        "pa_left"
+       ],
+       "text": "A dark filling defect lies inside the bright left main pulmonary artery and continues into the lower lobe artery. The clot measures about 90 HU, the contrast around it about 500 HU."
+      },
+      {
+       "id": 2,
+       "name": "Embolus, right pulmonary artery",
+       "short": "Embolus, right PA",
+       "at": 107,
+       "nk": [
+        "pa_right"
+       ],
+       "text": "The clot sits in the right main artery behind the superior vena cava and runs into the interlobar and lower lobe arteries. Further down (slice 132) contrast surrounds it: the polo mint sign."
+      },
+      {
+       "pt": [
+        150,
+        112,
+        196
+       ],
+       "name": "Large right ventricle",
+       "short": "Right ventricle",
+       "nk": [
+        "rv",
+        "lv"
+       ],
+       "win": [
+        150,
+        700
+       ],
+       "text": "The right ventricle is wider than the left on this slice. A right-to-left ventricular diameter ratio of 1.0 or more is linked to a worse outcome. This scan is not ECG-gated, so confirm strain with echocardiography."
+      },
+      {
+       "pt": [
+        144,
+        226,
+        96
+       ],
+       "name": "Collapsed lung at the right base",
+       "short": "Collapsed lung",
+       "nk": [
+        "rll"
+       ],
+       "win": [
+        -300,
+        1500
+       ],
+       "text": "A dense, enhancing band lies above the raised right diaphragm. This fits atelectasis. A small infarct can look similar, but is usually a wedge against the pleura with little enhancement."
+      }
+     ],
+     "points": [
+      "Acute clot: central in the vessel, or at the wall with acute angles. The blocked artery may be wider than normal.",
+      "Chronic clot: obtuse angles with the wall, webs, calcification, and arteries smaller than their neighbors.",
+      "Report the most central level of clot on each side, the ventricular ratio, and any infarct."
+     ],
+     "pit": [
+      "Streaks from dense contrast in the superior vena cava cross the right main and upper lobe arteries. A real clot keeps its shape on the next slices.",
+      "Hilar lymph nodes and unopacified veins lie beside the artery, not inside it. Check in a second plane.",
+      "Breathing motion and partial volume can imitate small clots in segmental arteries."
+     ],
+     "q": {
+      "q": "A filling defect touches the wall of the artery and makes an obtuse angle with it. What does that suggest?",
+      "a": [
+       "Acute embolus",
+       "Chronic embolus",
+       "Streak artifact"
+      ],
+      "ok": 1,
+      "why": "Acute eccentric clots make acute angles with the wall. Obtuse angles suggest organized, chronic clot."
+     },
+     "refs": [
+      [
+       "CT angiography of pulmonary embolism, RadioGraphics 2004",
+       "https://pubs.rsna.org/doi/10.1148/rg.245045008"
+      ],
+      [
+       "2019 ESC guidelines on acute pulmonary embolism",
+       "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-pulmonary-embolism"
+      ]
+     ],
+     "match": [
+      [
+       18,
+       18
+      ],
+      [
+       63,
+       60
+      ],
+      [
+       88,
+       80
+      ],
+      [
+       107,
+       90
+      ],
+      [
+       128,
+       104
+      ],
+      [
+       150,
+       128
+      ],
+      [
+       183,
+       165
+      ],
+      [
+       211,
+       195
+      ]
+     ],
+     "box": [
+      72,
+      276,
+      72,
+      317
+     ],
+     "src": {
+      "name": "ChestPathCT5-S100",
+      "by": "Jesionowski, Rotzinger, Jayet and colleagues, Lausanne University Hospital (CHUV)",
+      "url": "https://doi.org/10.5281/zenodo.18256797",
+      "lic": "CC0 1.0",
+      "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+     },
+     "who": "",
+     "file": "PE_008",
+     "note": "Age and sex are not given in the dataset."
+    },
+    {
+     "id": "ad",
+     "title": "Type B aortic dissection",
+     "short": "Aortic dissection",
+     "win": [
+      200,
+      600
+     ],
+     "start": 60,
+     "tone": 0,
+     "prompt": "Contrast CT of the chest. Follow the aorta from the valve, over the arch, down to the diaphragm. Decide which parts are involved.",
+     "dx": "Dissection of the descending aorta (Stanford type B) with a dilated, partly thrombosed false lumen.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Front lumen, probably the true lumen",
+       "short": "True lumen (probable)",
+       "at": 60,
+       "nk": [
+        "dao"
+       ],
+       "text": "It continues straight from the undissected arch, is the smaller of the two below the arch, and has calcium in its outer wall. All three favor the true lumen."
+      },
+      {
+       "id": 2,
+       "name": "Back lumen, probably the false lumen",
+       "short": "False lumen (probable)",
+       "at": 60,
+       "nk": [
+        "dao"
+       ],
+       "text": "Below the arch it has the larger cross-section and carries the clot. Both lumens enhance almost equally here, so brightness does not separate them."
+      },
+      {
+       "id": 3,
+       "name": "Thrombus along the wall",
+       "short": "Mural thrombus",
+       "at": 45,
+       "nk": [
+        "dao"
+       ],
+       "text": "A crescent without contrast lines the outer side of the back lumen. Measure the aorta to its outer wall, clot included: about 5 cm across at this level."
+      },
+      {
+       "pt": [
+        60,
+        143,
+        169
+       ],
+       "name": "Intimal flap",
+       "short": "Intimal flap",
+       "nk": [
+        "dao"
+       ],
+       "text": "The thin dark line between the two lumens. It is nearly straight and reaches the lowest slice of this case, so the dissection continues into the abdomen."
+      },
+      {
+       "pt": [
+        29,
+        119,
+        160
+       ],
+       "name": "Opening between the lumens",
+       "short": "Flap ends here",
+       "nk": [
+        "arch",
+        "sca_left"
+       ],
+       "text": "At the end of the arch the flap stops short of the outer wall and both lumens join. This is the likely entry site."
+      },
+      {
+       "pt": [
+        62,
+        84,
+        126
+       ],
+       "name": "Ascending aorta, not dissected",
+       "short": "Ascending aorta",
+       "nk": [
+        "aao"
+       ],
+       "text": "No flap and no wall hematoma. The Stanford type depends on this: any involvement of the ascending aorta makes it type A."
+      }
+     ],
+     "points": [
+      "Type A involves the ascending aorta and is usually a surgical emergency. Type B does not involve it.",
+      "The false lumen often has the larger cross-section and meets the flap at a sharp corner, the beak sign.",
+      "Report the entry site, the full extent, the largest diameter, branch vessels, and signs of rupture or poor organ perfusion."
+     ],
+     "pit": [
+      "Pulsation blurs the aortic root and can imitate a flap there.",
+      "An aneurysm with wall thrombus has no flap. Calcium pushed inward from the outer wall points to dissection.",
+      "A straight flap, a dilated false lumen and thrombus suggest an older dissection, but only earlier scans prove its age."
+     ],
+     "q": {
+      "q": "Which finding decides between Stanford type A and type B?",
+      "a": [
+       "Thrombus in the false lumen",
+       "Involvement of the ascending aorta",
+       "Extension below the diaphragm"
+      ],
+      "ok": 1,
+      "why": "Type A means the ascending aorta is involved, wherever the entry tear lies. Extension into the abdomen can occur in both types."
+     },
+     "refs": [
+      [
+       "CT signs of the true and false lumen, LePage and colleagues, AJR 2001",
+       "https://doi.org/10.2214/ajr.177.1.1770207"
+      ],
+      [
+       "Imaging of aortic dissection, RadioGraphics 2003",
+       "https://pubs.rsna.org/doi/full/10.1148/rg.23si035507"
+      ],
+      [
+       "SVS/STS reporting standards for type B dissection",
+       "https://www.sts.org/sites/default/files/documents/STS-SVS-ReportingStandardsTypeBAorticDissections.pdf"
+      ]
+     ],
+     "match": [
+      [
+       8,
+       30
+      ],
+      [
+       30,
+       60
+      ],
+      [
+       62,
+       80
+      ],
+      [
+       76,
+       90
+      ],
+      [
+       96,
+       106
+      ],
+      [
+       118,
+       128
+      ],
+      [
+       140,
+       165
+      ],
+      [
+       174,
+       195
+      ]
+     ],
+     "box": [
+      52,
+      161,
+      60,
+      217
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "80-year-old man",
+     "file": "s1361",
+     "note": "The dataset gives no history or earlier scans."
+    },
+    {
+     "id": "pn",
+     "title": "Pneumonia with consolidation",
+     "short": "Pneumonia",
+     "win": [
+      -600,
+      1500
+     ],
+     "start": 68,
+     "tone": 0,
+     "prompt": "Contrast CT of the chest. Compare the back of both lungs. Look at the air spaces, the bronchi inside them, and the vessels.",
+     "dx": "Dense consolidation of the right lower lobe with smaller patchy opacities in the left lower lobe, fitting pneumonia.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Consolidation, right lower lobe",
+       "short": "Consolidation",
+       "at": 68,
+       "nk": [
+        "rll"
+       ],
+       "text": "The air spaces are filled, so vessels and bronchial walls no longer stand out against lung. The right chest is also a little smaller than the left, so some loss of volume may add to it."
+      },
+      {
+       "pt": [
+        60,
+        144,
+        114
+       ],
+       "name": "Air inside the consolidation",
+       "short": "Air bronchograms",
+       "nk": [
+        "bron_right"
+       ],
+       "text": "Dark dots and branches are bronchi and small air spaces that still hold air. They show that the opacity lies in the lung and not in the pleural space."
+      },
+      {
+       "pt": [
+        86,
+        137,
+        97
+       ],
+       "name": "Vessels through the consolidation",
+       "short": "Normal vessels",
+       "nk": [
+        "rll"
+       ],
+       "win": [
+        60,
+        450
+       ],
+       "text": "Enhancing vessels cross the opacity without being pushed aside or narrowed. A mass would usually displace them."
+      },
+      {
+       "pt": [
+        112,
+        118,
+        178
+       ],
+       "name": "Patchy opacity, left lower lobe",
+       "short": "Patchy opacity",
+       "nk": [
+        "lll"
+       ],
+       "text": "A second, less dense area with blurred edges. It has no sharp border, so it is marked with an arrow and not outlined."
+      },
+      {
+       "pt": [
+        68,
+        120,
+        180
+       ],
+       "name": "Small nodules around the airways",
+       "short": "Small nodules",
+       "nk": [
+        "lll"
+       ],
+       "text": "Clustered small nodules and branching lines suggest spread along the small airways."
+      }
+     ],
+     "points": [
+      "Both lower lobes are affected at the back. In a patient lying down, this pattern should raise the question of aspiration.",
+      "In a supine patient, aspiration favors the back of the upper lobes and the top of the lower lobes.",
+      "Look for complications: cavity, pleural fluid with enhancing pleura, and a blocked bronchus."
+     ],
+     "pit": [
+      "Atelectasis is also dense but loses volume: fissures and the diaphragm move toward it, and vessels crowd together.",
+      "Mucinous adenocarcinoma and lymphoma can look the same. Suspect them when the opacity persists after treatment.",
+      "CT shows the pattern, not the germ. The diagnosis rests on symptoms, laboratory results and follow-up."
+     ],
+     "q": {
+      "q": "Which sign favors consolidation over collapse of a lobe?",
+      "a": [
+       "The fissure moves toward the opacity",
+       "The lobe keeps its normal volume",
+       "The vessels crowd together"
+      ],
+      "ok": 1,
+      "why": "In consolidation, air is replaced by fluid or cells, so the volume stays about the same. In collapse, air is lost and the lobe shrinks."
+     },
+     "refs": [
+      [
+       "Aspiration pneumonia, Radiopaedia",
+       "https://radiopaedia.org/articles/aspiration-pneumonia"
+      ],
+      [
+       "Radiology of infectious pneumonia, review",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122935"
+      ]
+     ],
+     "match": [
+      [
+       10,
+       24
+      ],
+      [
+       37,
+       60
+      ],
+      [
+       55,
+       80
+      ],
+      [
+       70,
+       90
+      ],
+      [
+       90,
+       106
+      ],
+      [
+       122,
+       130
+      ],
+      [
+       149,
+       150
+      ]
+     ],
+     "box": [
+      30,
+      148,
+      57,
+      210
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "62-year-old man",
+     "file": "s1206",
+     "note": "The dataset lists chest inflammation as the finding. It gives no organism. The scan was a trauma protocol."
+    },
+    {
+     "id": "px",
+     "title": "Pneumothorax",
+     "short": "Pneumothorax",
+     "win": [
+      -600,
+      1500
+     ],
+     "start": 58,
+     "tone": 0,
+     "prompt": "CT of the chest in the lung window. Look for lung markings out to the chest wall on both sides.",
+     "dx": "Large left pneumothorax with a collapsed left upper lobe and thin-walled air spaces at its top.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Air in the left pleural space",
+       "short": "Pleural air",
+       "at": 80,
+       "nk": [
+        "lul"
+       ],
+       "text": "Air without any vessels fills the front of the left chest. In a patient lying on the back, pleural air collects first in front and at the base. Here it is large enough to reach the apex."
+      },
+      {
+       "pt": [
+        95,
+        166,
+        282
+       ],
+       "name": "Edge of the lung",
+       "short": "Lung edge",
+       "nk": [
+        "lll"
+       ],
+       "text": "The thin line of the visceral pleura marks where the lung ends. No vessel crosses it."
+      },
+      {
+       "pt": [
+        70,
+        197,
+        232
+       ],
+       "name": "Collapsed upper lobe",
+       "short": "Collapsed lobe",
+       "nk": [
+        "lul"
+       ],
+       "text": "The left upper lobe has shrunk toward the hilum and is dense because it holds almost no air. The lower lobe is still largely open."
+      },
+      {
+       "pt": [
+        68,
+        178,
+        262
+       ],
+       "name": "Thin-walled air space",
+       "short": "Bulla (probable)",
+       "nk": [
+        "lul"
+       ],
+       "text": "A rounded air space with a hair-thin wall at the edge of the collapsed lobe. Ruptured blebs and bullae are a common cause of spontaneous pneumothorax."
+      },
+      {
+       "pt": [
+        174,
+        142,
+        252
+       ],
+       "name": "Air at the lung base",
+       "short": "Air at the base",
+       "nk": [
+        "lll"
+       ],
+       "text": "The same air reaches down between lung and diaphragm. On a supine radiograph this area gives the deep sulcus sign."
+      }
+     ],
+     "points": [
+      "On CT, look for a pleural line with no vessels beyond it, in the lung window and in all three planes.",
+      "In supine patients the front and lower chest fills first. A small pneumothorax is easily missed on a supine radiograph.",
+      "Describe the size, the cause if visible, any fluid, and the position of the mediastinum. Here it is not pushed to the other side."
+     ],
+     "pit": [
+      "A large bulla can imitate a pneumothorax. Its wall curves away from the chest wall, and thin strands may cross it.",
+      "Air on both sides of a bulla wall, the double wall sign, supports a pneumothorax beside a bulla.",
+      "Tension is a clinical diagnosis. Do not delay treatment of an unstable patient for CT."
+     ],
+     "q": {
+      "q": "A patient lies on the back. Where does free pleural air usually collect first?",
+      "a": [
+       "At the apex",
+       "At the front and base of the chest",
+       "Behind the lower lobe"
+      ],
+      "ok": 1,
+      "why": "Air rises to the highest point. Lying on the back, that is the front and lower part of the pleural space."
+     },
+     "refs": [
+      [
+       "Abnormal air collections in the supine patient, Insights into Imaging 2020",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7066360"
+      ],
+      [
+       "Pneumothorax, Radiopaedia",
+       "https://radiopaedia.org/articles/pneumothorax"
+      ]
+     ],
+     "match": [
+      [
+       18,
+       18
+      ],
+      [
+       54,
+       60
+      ],
+      [
+       72,
+       80
+      ],
+      [
+       85,
+       90
+      ],
+      [
+       108,
+       106
+      ],
+      [
+       133,
+       130
+      ],
+      [
+       155,
+       150
+      ],
+      [
+       181,
+       176
+      ]
+     ],
+     "box": [
+      72,
+      268,
+      54,
+      298
+     ],
+     "src": {
+      "name": "ChestPathCT5-S100",
+      "by": "Jesionowski, Rotzinger, Jayet and colleagues, Lausanne University Hospital (CHUV)",
+      "url": "https://doi.org/10.5281/zenodo.18256797",
+      "lic": "CC0 1.0",
+      "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+     },
+     "who": "",
+     "file": "Pneumothorax_18",
+     "note": "Age, sex and cause are not given in the dataset."
+    },
+    {
+     "id": "ef",
+     "title": "Large pleural effusion",
+     "short": "Pleural effusion",
+     "win": [
+      40,
+      400
+     ],
+     "start": 128,
+     "tone": 0,
+     "prompt": "Contrast CT of the chest in the soft tissue window. Compare the two sides and separate fluid from lung.",
+     "dx": "Large right pleural effusion with collapse of the lower lobe.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Pleural fluid",
+       "short": "Pleural fluid",
+       "at": 140,
+       "nk": [
+        "rll"
+       ],
+       "text": "Even fluid of about 20 HU fills the back of the right chest and reaches the apex. The outlined volume is about 0.7 liters."
+      },
+      {
+       "id": 2,
+       "name": "Collapsed right lower lobe",
+       "short": "Collapsed lobe",
+       "at": 136,
+       "nk": [
+        "rll"
+       ],
+       "text": "The compressed lobe enhances strongly, about 150 HU, and floats in the fluid. Lung that enhances this well is collapsed. Poorly enhancing areas would suggest pneumonia or tumor."
+      },
+      {
+       "pt": [
+        114,
+        150,
+        84
+       ],
+       "name": "Fluid in the major fissure",
+       "short": "Fluid in fissure",
+       "nk": [
+        "rul",
+        "rll"
+       ],
+       "text": "Fluid enters the fissure between the lobes and can look like a mass on a radiograph."
+      },
+      {
+       "pt": [
+        176,
+        226,
+        80
+       ],
+       "name": "Fluid behind the liver",
+       "short": "Behind the liver",
+       "nk": [
+        "liver"
+       ],
+       "text": "Pleural fluid lies behind and outside the diaphragm. Ascites lies in front and inside it, next to the liver, and spares the bare area at the back."
+      }
+     ],
+     "points": [
+      "Free fluid collects at the lowest point and forms a crescent. Pockets with rounded edges suggest loculation.",
+      "Look for a cause: enhancing or thick pleura, nodules, a lung mass, heart failure, or disease below the diaphragm.",
+      "A large effusion with little mediastinal shift means that the lung has lost volume too, or that the mediastinum is fixed."
+     ],
+     "pit": [
+      "CT density does not reliably separate a transudate from an exudate. Sampling answers that question.",
+      "Fluid together with thick, enhancing pleura on both sides, the split pleura sign, suggests empyema.",
+      "A dense layer at the bottom of the fluid suggests blood."
+     ],
+     "q": {
+      "q": "The fluid measures 20 HU. What can you conclude about its type?",
+      "a": [
+       "It is a transudate",
+       "It is an exudate",
+       "Density alone cannot tell"
+      ],
+      "ok": 2,
+      "why": "The measured densities of transudates and exudates overlap widely, so CT numbers do not settle the question."
+     },
+     "refs": [
+      [
+       "CT density of pleural fluid, Abramowitz and colleagues, AJR 2009",
+       "https://pubmed.ncbi.nlm.nih.gov/19234255"
+      ],
+      [
+       "Imaging of pleural disease, review 2016",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC6100645"
+      ]
+     ],
+     "match": [
+      [
+       35,
+       18
+      ],
+      [
+       64,
+       60
+      ],
+      [
+       78,
+       80
+      ],
+      [
+       90,
+       90
+      ],
+      [
+       112,
+       106
+      ],
+      [
+       140,
+       130
+      ],
+      [
+       160,
+       160
+      ],
+      [
+       202,
+       195
+      ],
+      [
+       219,
+       210
+      ]
+     ],
+     "box": [
+      70,
+      219,
+      50,
+      256
+     ],
+     "src": {
+      "name": "ChestPathCT5-S100",
+      "by": "Jesionowski, Rotzinger, Jayet and colleagues, Lausanne University Hospital (CHUV)",
+      "url": "https://doi.org/10.5281/zenodo.18256797",
+      "lic": "CC0 1.0",
+      "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+     },
+     "who": "",
+     "file": "Fluid_007",
+     "note": "Age, sex and cause are not given in the dataset."
+    },
+    {
+     "id": "ms",
+     "title": "Lung mass with enlarged lymph nodes",
+     "short": "Lung mass",
+     "win": [
+      -600,
+      1500
+     ],
+     "start": 48,
+     "tone": 0,
+     "prompt": "Contrast CT of the chest. Check both upper lobes in the lung window, then the mediastinum in the soft tissue window.",
+     "dx": "Spiculated right upper lobe mass with enlarged mediastinal lymph nodes, highly suspicious for lung cancer. No tissue diagnosis is given.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Mass, right upper lobe",
+       "short": "Mass",
+       "at": 48,
+       "nk": [
+        "rul"
+       ],
+       "text": "A solid mass of about 4 cm. The inner part of the outline is an estimate, because the mass touches the mediastinum and no border is visible there."
+      },
+      {
+       "pt": [
+        48,
+        91,
+        142
+       ],
+       "name": "Spiculated edge",
+       "short": "Spiculated edge",
+       "nk": [
+        "rul"
+       ],
+       "text": "Fine strands spread from the mass into the lung. A spiculated edge is one of the strongest CT signs of malignancy."
+      },
+      {
+       "pt": [
+        51,
+        105,
+        169
+       ],
+       "name": "Contact with the mediastinum",
+       "short": "Lost fat plane",
+       "nk": [
+        "svc",
+        "trach"
+       ],
+       "win": [
+        50,
+        400
+       ],
+       "text": "No fat is visible between the mass and the mediastinum over a long distance. This raises concern for invasion, but contact alone does not prove it."
+      },
+      {
+       "pt": [
+        96,
+        120,
+        178
+       ],
+       "name": "Enlarged subcarinal nodes",
+       "short": "Subcarinal nodes",
+       "nk": [
+        "bron_right",
+        "bron_left",
+        "eso"
+       ],
+       "win": [
+        50,
+        400
+       ],
+       "text": "Bulky soft tissue fills the space below the carina, where the normal chest shows mostly fat. The nodes blend with the esophagus, so they are not outlined."
+      },
+      {
+       "pt": [
+        74,
+        104,
+        178
+       ],
+       "name": "Enlarged paratracheal nodes",
+       "short": "Paratracheal nodes",
+       "nk": [
+        "trach",
+        "azy"
+       ],
+       "win": [
+        50,
+        400
+       ],
+       "text": "Soft tissue in front of the trachea, behind the great vessels. This is a second lymph node station."
+      }
+     ],
+     "points": [
+      "Describe the size, the lobe, the edge, contact with pleura or mediastinum, and every enlarged node station.",
+      "If cancer is proven, the 9th edition TNM uses size (over 3 to 4 cm is T2a, over 4 to 5 cm is T2b), but invasion of the mediastinum makes it T4.",
+      "Disease in more than one mediastinal station on the same side counts as N2b in the 9th edition."
+     ],
+     "pit": [
+      "Enlarged nodes are not always malignant, and normal-sized nodes can hold tumor. PET-CT and sampling settle this.",
+      "Tuberculosis, organizing pneumonia and fungal infection can imitate a spiculated mass.",
+      "Look below the diaphragm and at the bones on every chest CT with a mass."
+     ],
+     "q": {
+      "q": "A proven 4 cm lung cancer invades the mediastinum. What is its T category?",
+      "a": [
+       "T2a",
+       "T3",
+       "T4"
+      ],
+      "ok": 2,
+      "why": "Invasion of the mediastinum is T4 whatever the size of the tumor."
+     },
+     "refs": [
+      [
+       "TNM classification of lung cancer, 9th edition, Radiology Assistant",
+       "https://radiologyassistant.nl/chest/lung-cancer/tnm-classification-8th-edition-1"
+      ]
+     ],
+     "match": [
+      [
+       22,
+       18
+      ],
+      [
+       68,
+       60
+      ],
+      [
+       79,
+       80
+      ],
+      [
+       96,
+       90
+      ],
+      [
+       125,
+       106
+      ],
+      [
+       160,
+       130
+      ],
+      [
+       178,
+       152
+      ],
+      [
+       194,
+       176
+      ],
+      [
+       210,
+       200
+      ]
+     ],
+     "box": [
+      36,
+      203,
+      70,
+      292
+     ],
+     "src": {
+      "name": "ChestPathCT5-S100",
+      "by": "Jesionowski, Rotzinger, Jayet and colleagues, Lausanne University Hospital (CHUV)",
+      "url": "https://doi.org/10.5281/zenodo.18256797",
+      "lic": "CC0 1.0",
+      "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+     },
+     "who": "",
+     "file": "Mass_002",
+     "note": "Age, sex and histology are not given in the dataset."
+    }
+   ]
+  },
+  {
+   "id": "abdomen",
+   "name": "Abdomen",
+   "title": "Abdominal CT cases",
+   "noun": "normal abdomen",
+   "reviewed": true,
+   "fit": [
+    1.12,
+    1.05,
+    1.08,
+    0,
+    0
+   ],
+   "normal": {
+    "dir": "data/abdomen",
+    "box": [
+     15,
+     285,
+     47,
+     438
+    ],
+    "who": "44-year-old man",
+    "src": {
+     "name": "FDG-PET-CT-Lesions",
+     "by": "Gatidis and Kuestner, The Cancer Imaging Archive",
+     "url": "https://doi.org/10.7937/gkr0-xv29",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "file": "PETCT_f47e31ceb5"
+   },
+   "cases": [
+    {
+     "id": "sb",
+     "title": "Small bowel obstruction",
+     "short": "Bowel obstruction",
+     "win": [
+      -50,
+      900
+     ],
+     "start": 150,
+     "tone": 0,
+     "prompt": "Contrast CT of the abdomen and pelvis. Decide which part of the bowel is wide, follow it to the point where it becomes narrow, and look at the colon.",
+     "dx": "Marked dilatation of the small bowel with a nearly empty colon. This fits a high-grade small bowel obstruction, with a probable transition in the right lower abdomen. The cause is not given in the dataset.",
+     "find": [
+      {
+       "pt": [
+        60,
+        72,
+        114
+       ],
+       "name": "Folds across the whole lumen",
+       "short": "Small bowel folds",
+       "nk": [
+        "jej"
+       ],
+       "text": "Thin folds lie close together and cross the full width of the loop. These valvulae conniventes identify small bowel. The widest loops in this scan measure about 5 cm."
+      },
+      {
+       "pt": [
+        180,
+        77,
+        95
+       ],
+       "name": "Gas-fluid level",
+       "short": "Gas-fluid level",
+       "nk": [
+        "ile"
+       ],
+       "text": "Gas lies in front and fluid behind, with a straight border between them. Levels alone do not prove obstruction. The change in caliber does."
+      },
+      {
+       "pt": [
+        174,
+        117,
+        47
+       ],
+       "name": "Narrow distal ileum with a thick wall",
+       "short": "Narrow ileum",
+       "nk": [
+        "ile",
+        "cec"
+       ],
+       "win": [
+        60,
+        400
+       ],
+       "text": "Close to very wide loops, this short ileal segment is narrow, with a thick, strongly enhancing wall. The transition is probably here. Inflammation, tumor and simple collapse can all look like this."
+      },
+      {
+       "pt": [
+        122,
+        111,
+        183
+       ],
+       "name": "Colon without dilatation",
+       "short": "Narrow colon",
+       "nk": [
+        "desc"
+       ],
+       "text": "The descending colon holds a little stool and gas and is not wide. A wide small bowel with a narrow colon places the obstruction before the colon."
+      }
+     ],
+     "points": [
+      "Small bowel wider than 2.5 to 3 cm, together with collapsed bowel further down, suggests mechanical obstruction.",
+      "Start at the rectum and follow the bowel backward to find the transition. Look there for a hernia, a mass, inflammation or a stone. If nothing is visible, consider adhesions.",
+      "Report signs of a closed loop and of ischemia: two transition points close together, a C or U shape, weak wall enhancement, mesenteric fluid and gas in the wall."
+     ],
+     "pit": [
+      "In ileus both small bowel and colon are often wide, and no transition is found.",
+      "Reduced enhancement of the wall is easier to see in a narrow window and by comparison with neighboring loops.",
+      "Check the groins and the abdominal wall. A small hernia is easy to miss."
+     ],
+     "q": {
+      "q": "The small bowel and the whole colon are both wide, and there is no transition point. What is more likely?",
+      "a": [
+       "Ileus",
+       "Adhesion in the ileum",
+       "Closed-loop obstruction"
+      ],
+      "ok": 0,
+      "why": "A mechanical obstruction of the ileum leaves the colon narrow. Wide small bowel and colon without a transition fit ileus, but first exclude an obstruction in the distal colon."
+     },
+     "refs": [
+      [
+       "Review of small-bowel obstruction, Paulson and Thompson, Radiology 2015",
+       "https://pubs.rsna.org/doi/full/10.1148/radiol.15131519"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "64-year-old woman",
+     "file": "s0965",
+     "note": "",
+     "match": [
+      [
+       7,
+       4
+      ],
+      [
+       46,
+       68
+      ],
+      [
+       66,
+       92
+      ],
+      [
+       87,
+       117
+      ],
+      [
+       109,
+       143
+      ],
+      [
+       131,
+       171
+      ],
+      [
+       151,
+       197
+      ],
+      [
+       181,
+       233
+      ],
+      [
+       275,
+       345
+      ]
+     ],
+     "box": [
+      21,
+      169,
+      13,
+      196
+     ]
+    },
+    {
+     "id": "us",
+     "title": "Ureteral stone with obstruction",
+     "short": "Ureteral stone",
+     "win": [
+      40,
+      400
+     ],
+     "start": 58,
+     "tone": 0,
+     "prompt": "CT without contrast. Compare the two kidneys, then follow each ureter down to the bladder.",
+     "dx": "A stone of about 10 mm in the right ureter with a dilated renal pelvis and upper ureter. There are more stones in both kidneys.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Stone, right ureter",
+       "short": "Ureteral stone",
+       "at": 98,
+       "nk": [
+        "ur_right",
+        "ps_right"
+       ],
+       "win": [
+        300,
+        1500
+       ],
+       "z": 2.2,
+       "text": "A very dense stone lies in front of the psoas muscle at the level of L4. It is about 10 mm wide. The bone window shows its true size better than the soft tissue window."
+      },
+      {
+       "pt": [
+        58,
+        106,
+        98
+       ],
+       "name": "Dilated right renal pelvis",
+       "short": "Wide renal pelvis",
+       "nk": [
+        "sinus_right",
+        "kid_right"
+       ],
+       "win": [
+        30,
+        250
+       ],
+       "text": "Fluid of about 10 HU widens the renal pelvis. The left renal pelvis is not wide."
+      },
+      {
+       "pt": [
+        80,
+        93,
+        104
+       ],
+       "name": "Dilated upper ureter",
+       "short": "Wide ureter",
+       "nk": [
+        "ur_right"
+       ],
+       "win": [
+        30,
+        250
+       ],
+       "z": 2.2,
+       "text": "Above the stone the ureter is about 12 mm wide and lies beside the inferior vena cava. A normal ureter is only a few millimeters wide."
+      },
+      {
+       "pt": [
+        64,
+        120,
+        178
+       ],
+       "name": "Stones in the left kidney",
+       "short": "Kidney stones",
+       "nk": [
+        "sinus_left",
+        "kid_left"
+       ],
+       "win": [
+        300,
+        1500
+       ],
+       "text": "Several stones lie in the left kidney, and small ones also in the right kidney. None of them blocks the urine flow here."
+      }
+     ],
+     "points": [
+      "Report the size and level of the stone, the degree of dilatation and other stones.",
+      "Width predicts passage. In one series 81% of stones of about 4 mm passed within 20 weeks, but none of 17 stones of 6.5 mm or more in the upper ureter.",
+      "Fever together with an obstructed kidney is an emergency, whatever the size of the stone."
+     ],
+     "pit": [
+      "A phlebolith can imitate a stone. A rim of soft tissue around it suggests a stone. A tail of soft tissue suggests a phlebolith.",
+      "An extrarenal pelvis can look wide without obstruction. A wide ureter down to a stone settles the question.",
+      "Contrast in the urine can hide a stone. Unenhanced low-dose CT is the usual test."
+     ],
+     "q": {
+      "q": "Which window is best for measuring this stone?",
+      "a": [
+       "Soft tissue window",
+       "Bone window",
+       "Lung window"
+      ],
+      "ok": 1,
+      "why": "Dense stones look too large in a soft tissue window. The bone window shows their edge more accurately."
+     },
+     "refs": [
+      [
+       "Width and location of a ureteral stone predict spontaneous passage, European Radiology 2017",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC5635101/"
+      ],
+      [
+       "Ureteric stones, Radiopaedia",
+       "https://radiopaedia.org/articles/ureteric-stones"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "50-year-old man",
+     "file": "s0306",
+     "note": "",
+     "match": [
+      [
+       1,
+       4
+      ],
+      [
+       30,
+       92
+      ],
+      [
+       53,
+       117
+      ],
+      [
+       76,
+       143
+      ],
+      [
+       100,
+       171
+      ],
+      [
+       122,
+       197
+      ],
+      [
+       147,
+       233
+      ],
+      [
+       222,
+       345
+      ]
+     ],
+     "box": [
+      9,
+      186,
+      8,
+      244
+     ]
+    },
+    {
+     "id": "aa",
+     "title": "Abdominal aortic aneurysm",
+     "short": "Aortic aneurysm",
+     "win": [
+      150,
+      700
+     ],
+     "start": 159,
+     "tone": 0,
+     "prompt": "CT angiogram of the aorta. Find where the aorta becomes wide, measure it, and look at its wall and the fat around it.",
+     "dx": "Aneurysm of the lower abdominal aorta, about 7 cm wide, with thick mural thrombus. No sign of rupture is visible.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Flowing blood in the aneurysm",
+       "short": "Lumen",
+       "at": 152,
+       "nk": [
+        "aorta"
+       ],
+       "text": "The open channel is only about 2.5 cm wide. Measuring it alone would miss most of the aneurysm."
+      },
+      {
+       "id": 2,
+       "name": "Mural thrombus",
+       "short": "Thrombus",
+       "at": 163,
+       "nk": [
+        "aorta"
+       ],
+       "text": "A thick layer of clot surrounds the lumen and does not enhance. The largest diameter from outer wall to outer wall is about 7 cm."
+      },
+      {
+       "pt": [
+        167,
+        98,
+        151
+       ],
+       "name": "Calcified wall",
+       "short": "Calcified wall",
+       "nk": [
+        "aorta"
+       ],
+       "win": [
+        300,
+        1500
+       ],
+       "text": "Calcium marks the true wall of the aorta. Calcium at the outer edge supports an aneurysm with thrombus. In a dissection, calcium can be displaced inward with the flap."
+      },
+      {
+       "pt": [
+        167,
+        118,
+        178
+       ],
+       "name": "Clean fat around the aneurysm",
+       "short": "Clean fat",
+       "nk": [
+        "aorta",
+        "ps_left"
+       ],
+       "win": [
+        40,
+        400
+       ],
+       "text": "The fat beside the aneurysm is dark and has no strands or blood. Rupture usually shows as blood in the retroperitoneum next to the aorta."
+      }
+     ],
+     "points": [
+      "An abdominal aorta of 3 cm or more is an aneurysm. Measure from outer wall to outer wall, at a right angle to the vessel.",
+      "The Society for Vascular Surgery recommends elective repair of a fusiform aneurysm at 5.5 cm or more if the risk of surgery is acceptable, and suggests it at 5.0 to 5.4 cm in women.",
+      "Report the distance to the renal arteries and the extent into the iliac arteries, because they decide which repair is possible."
+     ],
+     "pit": [
+      "A bright crescent inside the thrombus on unenhanced CT can be fresh blood and a sign of impending rupture.",
+      "Faint bright lines cross the thrombus in this scan. Without unenhanced images, calcium and contrast in a fissure cannot be told apart.",
+      "In a curved aorta, an axial slice cuts the vessel at an angle and gives a diameter that is too large."
+     ],
+     "q": {
+      "q": "The open lumen is 2.5 cm and the outer diameter is 7 cm. Which number decides about repair?",
+      "a": [
+       "2.5 cm",
+       "7 cm",
+       "The mean of both"
+      ],
+      "ok": 1,
+      "why": "Risk is judged by the outer diameter, which includes the thrombus and the wall."
+     },
+     "refs": [
+      [
+       "Guideline on abdominal aortic aneurysm, summary slides, Society for Vascular Surgery",
+       "https://vascular.org/sites/files/2022-02/SVS_Guideline_AAA_Slides_0.pdf"
+      ],
+      [
+       "Rupture signs on CT, Vu and colleagues, Insights into Imaging 2014",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035490"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "68-year-old man",
+     "file": "s1387",
+     "note": "",
+     "match": [
+      [
+       5,
+       4
+      ],
+      [
+       62,
+       68
+      ],
+      [
+       85,
+       92
+      ],
+      [
+       109,
+       117
+      ],
+      [
+       134,
+       143
+      ],
+      [
+       158,
+       171
+      ],
+      [
+       180,
+       197
+      ],
+      [
+       215,
+       233
+      ],
+      [
+       309,
+       345
+      ]
+     ],
+     "box": [
+      11,
+      229,
+      8,
+      272
+     ]
+    },
+    {
+     "id": "lm",
+     "title": "Multiple liver lesions, suspected metastases",
+     "short": "Liver metastases",
+     "win": [
+      80,
+      220
+     ],
+     "start": 80,
+     "tone": 0,
+     "prompt": "Contrast CT in an early phase. Look at the whole liver in a narrow window and compare the right and left lobes.",
+     "dx": "Many poorly defined low-density lesions in both lobes of an enlarged liver. Metastases are most likely. No primary tumor or tissue diagnosis is given.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Lesions in the right lobe",
+       "short": "Lesion",
+       "at": 82,
+       "nk": [
+        "seg5",
+        "seg6",
+        "seg8"
+       ],
+       "text": "Four of the clearer lesions are outlined. They measure 45 to 60 HU at the center, while the liver measures about 90 HU. Simple cysts would be near water density with a sharp edge."
+      },
+      {
+       "pt": [
+        43,
+        58,
+        97
+       ],
+       "name": "Merging lesions near the dome",
+       "short": "Merging lesions",
+       "nk": [
+        "seg8",
+        "seg4"
+       ],
+       "text": "Higher in the liver the lesions run together and have no clear border, so they are marked with an arrow only."
+      },
+      {
+       "pt": [
+        64,
+        60,
+        179
+       ],
+       "name": "Lesions in the left lobe",
+       "short": "Left lobe lesion",
+       "nk": [
+        "seg2",
+        "seg3"
+       ],
+       "text": "The left lobe also holds lesions, some with a darker center. Disease in both lobes changes the options for surgery."
+      }
+     ],
+     "points": [
+      "Most liver metastases enhance less than the liver and are best seen in the portal venous phase. This scan is early, so the contrast is weaker than it could be.",
+      "Metastases of neuroendocrine tumors, kidney cancer, melanoma and thyroid cancer can be bright in the arterial phase.",
+      "Report number, size, both lobes or one, vessels, bile ducts and a possible primary tumor."
+     ],
+     "pit": [
+      "Abscesses can also be multiple with a dark center. Fever, a layered rim and gas favor abscess.",
+      "Focal fat near the falciform ligament or gallbladder does not push vessels aside.",
+      "Many very small dark lesions in a patient with cancer are benign. Compare with older scans or use MRI."
+     ],
+     "q": {
+      "q": "In which phase are most liver metastases, for example from the colon, seen best?",
+      "a": [
+       "Unenhanced",
+       "Late arterial",
+       "Portal venous"
+      ],
+      "ok": 2,
+      "why": "The normal liver is brightest in the portal venous phase, so metastases with little enhancement stand out most."
+     },
+     "refs": [
+      [
+       "CT of liver metastases, Cancer Imaging 2012",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485646"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "59-year-old woman",
+     "file": "s0589",
+     "note": "",
+     "match": [
+      [
+       9,
+       4
+      ],
+      [
+       51,
+       68
+      ],
+      [
+       73,
+       92
+      ],
+      [
+       95,
+       117
+      ],
+      [
+       117,
+       143
+      ],
+      [
+       138,
+       171
+      ],
+      [
+       160,
+       197
+      ],
+      [
+       193,
+       233
+      ],
+      [
+       283,
+       345
+      ]
+     ],
+     "box": [
+      16,
+      152,
+      35,
+      237
+     ]
+    },
+    {
+     "id": "co",
+     "title": "Right-sided colitis",
+     "short": "Colitis",
+     "win": [
+      60,
+      350
+     ],
+     "start": 142,
+     "tone": 0,
+     "prompt": "Contrast CT of the abdomen and pelvis. Follow the colon from the cecum to the rectum and compare its wall on both sides.",
+     "dx": "Thick, layered wall of the cecum and ascending colon. This fits right-sided colitis. The cause is not given in the dataset.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Thick wall, cecum to hepatic flexure",
+       "short": "Thick colon wall",
+       "at": 139,
+       "nk": [
+        "cec",
+        "asc"
+       ],
+       "text": "The outline follows the outer edge of the colon. Swollen folds fill most of the lumen over a long segment."
+      },
+      {
+       "pt": [
+        142,
+        58,
+        61
+       ],
+       "name": "Layered wall",
+       "short": "Bright mucosa",
+       "nk": [
+        "asc"
+       ],
+       "z": 2.4,
+       "text": "The mucosa is bright and the swollen layer beneath it is dark. This water target sign points to edema and usually to an acute, non-tumor process."
+      },
+      {
+       "pt": [
+        152,
+        54,
+        72
+       ],
+       "name": "Terminal ileum",
+       "short": "Terminal ileum",
+       "nk": [
+        "ile",
+        "cec"
+       ],
+       "z": 2,
+       "text": "The last part of the ileum meets the colon here. It has no layered swelling like the colon. Always check it, because disease of the ileum supports Crohn disease or infections such as Yersinia."
+      },
+      {
+       "pt": [
+        130,
+        76,
+        178
+       ],
+       "name": "Descending colon for comparison",
+       "short": "Normal wall",
+       "nk": [
+        "desc"
+       ],
+       "text": "The wall on the left side is thin. The disease is limited to the right colon."
+      }
+     ],
+     "points": [
+      "Describe the segment, its length, the layers of the wall, the fat around it, the ileum and the lymph nodes.",
+      "Salmonella and Yersinia often affect the right colon and ileum. Crohn disease can do the same.",
+      "In a patient with low white cells, thickening of the cecum suggests neutropenic colitis."
+     ],
+     "pit": [
+      "A collapsed colon looks thick. Look for layers, stranding and the same finding in a second plane.",
+      "CT often cannot name the cause. Stool tests and colonoscopy do.",
+      "A short, irregular thick segment with abrupt edges suggests tumor."
+     ],
+     "q": {
+      "q": "Which finding favors edema over tumor in a thick colon wall?",
+      "a": [
+       "Loss of all layers",
+       "A bright mucosa over a dark submucosa",
+       "A short segment with abrupt edges"
+      ],
+      "ok": 1,
+      "why": "Layering means that the mucosa and submucosa are still separate. Tumor usually destroys the layers."
+     },
+     "refs": [
+      [
+       "CT of colitis, Thoeni and Cello, Radiology 2006",
+       "https://pubs.rsna.org/doi/full/10.1148/radiol.2403050818"
+      ],
+      [
+       "Infectious colitis, Radiopaedia",
+       "https://images.radiopaedia.org/articles/infectious-colitis?lang=us"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "17-year-old male patient",
+     "file": "s0238",
+     "note": "",
+     "match": [
+      [
+       7,
+       4
+      ],
+      [
+       54,
+       68
+      ],
+      [
+       74,
+       92
+      ],
+      [
+       96,
+       117
+      ],
+      [
+       119,
+       143
+      ],
+      [
+       141,
+       171
+      ],
+      [
+       162,
+       197
+      ],
+      [
+       191,
+       233
+      ],
+      [
+       273,
+       345
+      ]
+     ],
+     "box": [
+      5,
+      133,
+      21,
+      204
+     ]
+    },
+    {
+     "id": "dv",
+     "title": "Sigmoid diverticulitis",
+     "short": "Diverticulitis",
+     "win": [
+      40,
+      400
+     ],
+     "start": 195,
+     "tone": 0,
+     "prompt": "CT with contrast in the vessels and in the rectum. Follow the sigmoid colon and look at the fat around it.",
+     "dx": "Diverticula of the sigmoid colon with hazy fat at its lower edge. This fits mild acute diverticulitis. No abscess and no free gas are visible.",
+     "find": [
+      {
+       "pt": [
+        206,
+        74,
+        185
+       ],
+       "name": "Hazy fat beside the sigmoid colon",
+       "short": "Hazy fat",
+       "nk": [
+        "sig"
+       ],
+       "win": [
+        0,
+        400
+       ],
+       "z": 2,
+       "text": "The fat to the left of the bladder is gray and has fine strands. Compare it with the dark fat on the right side. It has no sharp border, so it is marked with an arrow."
+      },
+      {
+       "pt": [
+        207,
+        83,
+        167
+       ],
+       "name": "Lower edge of the inflamed segment",
+       "short": "Inflamed segment",
+       "nk": [
+        "sig"
+       ],
+       "z": 2,
+       "text": "The hazy fat is centered on this part of the colon wall. Inflammation that is centered on a segment with diverticula is the key to the diagnosis."
+      },
+      {
+       "pt": [
+        190,
+        88,
+        158
+       ],
+       "name": "Diverticula",
+       "short": "Diverticula",
+       "nk": [
+        "sig"
+       ],
+       "win": [
+        0,
+        900
+       ],
+       "z": 2,
+       "text": "Small round pockets of gas project beyond the wall of the sigmoid colon. Diverticula alone are common and do not mean inflammation."
+      },
+      {
+       "pt": [
+        198,
+        91,
+        144
+       ],
+       "name": "Folded, thick muscle layer",
+       "short": "Thick folds",
+       "nk": [
+        "sig"
+       ],
+       "win": [
+        100,
+        900
+       ],
+       "text": "Contrast from the rectum outlines narrow, closely spaced folds. This is typical of long-standing diverticular disease."
+      }
+     ],
+     "points": [
+      "Diagnosis needs two things: diverticula and inflamed fat or a thick wall at the same place.",
+      "Report abscess and its size, gas outside the bowel, fistula to the bladder, obstruction and gas in the mesenteric veins.",
+      "The American Gastroenterological Association advises colonoscopy 6 to 8 weeks after complicated diverticulitis or a first uncomplicated episode, unless a recent good one exists."
+     ],
+     "pit": [
+      "A perforated colon cancer can look the same. A mass, a short segment and enlarged nodes raise suspicion.",
+      "Epiploic appendagitis is a small oval of fat with a bright rim beside a normal colon wall.",
+      "Gas in the bladder without a catheter can mean a fistula."
+     ],
+     "q": {
+      "q": "CT shows many sigmoid diverticula, and the fat around them is clean. What do you report?",
+      "a": [
+       "Acute diverticulitis",
+       "Diverticulosis without inflammation",
+       "Suspected cancer"
+      ],
+      "ok": 1,
+      "why": "Without inflamed fat or a thick wall there is no sign of acute diverticulitis."
+     },
+     "refs": [
+      [
+       "CT findings in acute diverticulitis, review",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7664754"
+      ],
+      [
+       "Management of colonic diverticulitis, AGA Clinical Practice Update 2020",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "59-year-old man",
+     "file": "s0328",
+     "note": "",
+     "match": [
+      [
+       2,
+       4
+      ],
+      [
+       42,
+       68
+      ],
+      [
+       64,
+       92
+      ],
+      [
+       88,
+       117
+      ],
+      [
+       113,
+       143
+      ],
+      [
+       137,
+       171
+      ],
+      [
+       158,
+       197
+      ],
+      [
+       189,
+       233
+      ],
+      [
+       262,
+       345
+      ]
+     ],
+     "box": [
+      23,
+      195,
+      10,
+      252
+     ]
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Neuro",
+   "title": "Head CT cases",
+   "noun": "normal head",
+   "reviewed": true,
+   "fit": [
+    1.06,
+    1.12,
+    1.06,
+    0,
+    0
+   ],
+   "wins": [
+    [
+     "Brain",
+     40,
+     80
+    ],
+    [
+     "Stroke",
+     35,
+     35
+    ],
+    [
+     "Subdural",
+     75,
+     215
+    ],
+    [
+     "Bone",
+     600,
+     2800
+    ]
+   ],
+   "normal": {
+    "dir": "data/head",
+    "box": [
+     0,
+     365,
+     0,
+     383
+    ],
+    "who": "from the pituitary tumor group, so do not use the sella as a normal example",
+    "src": {
+     "name": "A Paired Head CT-MRI Dataset",
+     "by": "Yao and colleagues",
+     "url": "https://doi.org/10.5281/zenodo.17486320",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "file": "sub-53"
+   },
+   "cases": [
+    {
+     "id": "ih",
+     "title": "Deep intracerebral hemorrhage",
+     "short": "Brain hemorrhage",
+     "win": [
+      40,
+      80
+     ],
+     "wins": [
+      [
+       "Brain",
+       40,
+       80
+      ],
+      [
+       "Stroke",
+       35,
+       35
+      ]
+     ],
+     "start": 88,
+     "tone": 0,
+     "prompt": "Head CT without contrast. Look for tissue that is brighter than gray matter, then decide where it lies and whether blood has reached the ventricles.",
+     "dx": "Small acute hemorrhage deep in the left hemisphere, at the putamen, thalamus and the internal capsule between them. No blood is seen in the ventricles, and the midline is not shifted.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Hematoma, left deep gray matter",
+       "short": "Hematoma",
+       "at": 98,
+       "nk": [
+        "put_left",
+        "icpost_left",
+        "thal_left"
+       ],
+       "z": 1.8,
+       "text": "An oval, bright area with a sharp edge. Fresh clot is brighter than gray matter and darker than calcium. The brain around it is hardly pressed. Deep sites like this one are typical of small vessel disease from high blood pressure."
+      },
+      {
+       "pt": [
+        100,
+        185,
+        182
+       ],
+       "name": "Calcified choroid plexus",
+       "short": "Normal calcification",
+       "nk": [
+        "plex_left"
+       ],
+       "text": "This bright spot in the atrium of the ventricle is normal calcium, not blood. It is much brighter than the hematoma, and the other side shows the same."
+      },
+      {
+       "pt": [
+        88,
+        172,
+        169
+       ],
+       "name": "Ventricle without blood",
+       "short": "No blood in ventricle",
+       "nk": [
+        "lva_left"
+       ],
+       "text": "The ventricle stays dark. Always check the occipital horns, where blood settles in a patient lying on the back. Blood in the ventricles worsens the outlook."
+      }
+     ],
+     "points": [
+      "Report the site, the volume, blood in the ventricles, midline shift, hydrocephalus and signs of herniation.",
+      "Estimate the volume with ABC/2: the largest diameter, the diameter at right angles to it, and the height, multiplied and divided by two.",
+      "Hematomas can grow in the first hours. Uneven density and an irregular edge on plain CT, or contrast inside the clot on CT angiography (the spot sign), raise that risk.",
+      "The 2022 AHA/ASA guideline recommends urgent CT angiography for deep hemorrhage below age 45, and from 45 to 70 if there is no history of high blood pressure."
+     ],
+     "pit": [
+      "Calcium in the globus pallidus is usually on both sides, brighter than blood, and does not change on later scans.",
+      "Hemorrhage near the surface of the brain is less typical of high blood pressure. Think of amyloid angiopathy, a vascular malformation, a tumor or venous thrombosis.",
+      "Edema that is large for the age of the bleed suggests a tumor or a venous infarct below it."
+     ],
+     "q": {
+      "q": "Which finding on CT angiography suggests that a hematoma may grow?",
+      "a": [
+       "Contrast inside the clot",
+       "A dark rim around the clot",
+       "Calcium in the choroid plexus"
+      ],
+      "ok": 0,
+      "why": "The spot sign is a focus of contrast within the hematoma. It is linked to active bleeding and to later growth."
+     },
+     "refs": [
+      [
+       "2022 AHA/ASA guideline on spontaneous intracerebral hemorrhage",
+       "https://pubmed.ncbi.nlm.nih.gov/35579034/"
+      ],
+      [
+       "Imaging markers of hematoma expansion, Huang and colleagues, Frontiers in Neurology 2023",
+       "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2023.1176390/full"
+      ]
+     ],
+     "src": {
+      "name": "Non-contrast head CT dataset for stroke triage",
+      "by": "Teruelo Diaz and colleagues, Complejo Asistencial Universitario de Le\u00f3n",
+      "url": "https://doi.org/10.5281/zenodo.21162781",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "",
+     "file": "patient 000090",
+     "note": "The dataset gives only the label hemorrhagic stroke, no age or sex. The images were exported in a brain window without a scale. Their size was matched to the normal head, so do not measure on them.",
+     "match": [
+      [
+       12,
+       0
+      ],
+      [
+       62,
+       100
+      ],
+      [
+       112,
+       200
+      ],
+      [
+       162,
+       300
+      ]
+     ],
+     "box": [
+      17,
+      278,
+      11,
+      285
+     ]
+    },
+    {
+     "id": "is",
+     "title": "Early middle cerebral artery infarct",
+     "short": "Early infarct",
+     "win": [
+      35,
+      35
+     ],
+     "start": 64,
+     "tone": 0,
+     "prompt": "Head CT without contrast in a narrow window. Compare the two sides gyrus by gyrus. Look at the sulci, the border between gray and white matter, and the insula.",
+     "dx": "Early infarct in the territory of the right middle cerebral artery, mainly in the parietal and temporal lobes and the insula. No hemorrhage is seen.",
+     "find": [
+      {
+       "pt": [
+        64,
+        130,
+        75
+       ],
+       "name": "Gray and white matter look the same",
+       "short": "Gray-white border lost",
+       "nk": [
+        "wmp_right"
+       ],
+       "win": [
+        35,
+        35
+       ],
+       "text": "On the left the cortex is a brighter band over darker white matter. On the right the band is gone and the area is slightly dark. Swelling of the cells causes this early sign."
+      },
+      {
+       "pt": [
+        52,
+        150,
+        75
+       ],
+       "name": "Narrow sulci",
+       "short": "Narrow sulci",
+       "nk": [
+        "smg_right"
+       ],
+       "win": [
+        40,
+        80
+       ],
+       "text": "The sulci on this side are narrow or not visible, while those on the left are wide, as expected at the age of 80. Early swelling is the reason."
+      },
+      {
+       "pt": [
+        76,
+        112,
+        87
+       ],
+       "name": "Insula hard to see",
+       "short": "Insular ribbon lost",
+       "nk": [
+        "insula_right"
+       ],
+       "win": [
+        35,
+        35
+       ],
+       "z": 2,
+       "text": "The bright strip of the insular cortex has faded on the right and is still visible on the left. This is the insular ribbon sign."
+      },
+      {
+       "pt": [
+        78,
+        97,
+        108
+       ],
+       "name": "Lentiform nucleus still visible",
+       "short": "Lentiform nucleus kept",
+       "nk": [
+        "put_right",
+        "pall_right"
+       ],
+       "win": [
+        35,
+        35
+       ],
+       "z": 2,
+       "text": "The deep gray matter keeps most of its brightness. Its supply comes from small branches near the start of the artery, so the blockage may lie beyond them. This is a reading of the plain CT, not proof."
+      },
+      {
+       "pt": [
+        50,
+        150,
+        215
+       ],
+       "name": "Normal sulci on the other side",
+       "short": "Normal side",
+       "nk": [
+        "smg_left"
+       ],
+       "win": [
+        40,
+        80
+       ],
+       "text": "Use the healthy side as the reference. Tilt of the head can imitate a difference, so compare several neighboring slices."
+      }
+     ],
+     "points": [
+      "Use a narrow window of about 40 HU width and 40 HU level. It makes small differences in density easier to see.",
+      "ASPECTS divides the territory of the middle cerebral artery into 10 regions and subtracts one point for each region with early change.",
+      "Look for a bright artery, which can be the clot itself, and always exclude hemorrhage first.",
+      "CT angiography shows the blocked vessel. CT perfusion estimates the core and the tissue at risk."
+     ],
+     "pit": [
+      "A normal plain CT does not exclude an early infarct. One review gives a sensitivity of about 52% for early changes in the brain tissue.",
+      "Old infarcts are darker, close to fluid, with sharp edges and wide sulci. Early infarcts swell.",
+      "Dark white matter from chronic small vessel disease is usually on both sides and spares the cortex."
+     ],
+     "q": {
+      "q": "Which change favors a recent infarct over an old one?",
+      "a": [
+       "Wide sulci",
+       "Narrow sulci with slightly dark cortex",
+       "A cavity as dark as fluid"
+      ],
+      "ok": 1,
+      "why": "Early infarcts swell, so the sulci become narrow. Old infarcts lose tissue, so the sulci widen and cavities form."
+     },
+     "refs": [
+      [
+       "Imaging assessment of acute ischaemic stroke, Smith and Rowland Hill, British Journal of Radiology 2018",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965467"
+      ],
+      [
+       "How this dataset was marked, Umerenkov and colleagues, Scientific Data 2025",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12041447"
+      ]
+     ],
+     "src": {
+      "name": "CPAISD",
+      "by": "Umerenkov, Kudin, Peksheva and Pavlov",
+      "url": "https://doi.org/10.5281/zenodo.10892316",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "80-year-old woman",
+     "file": "2.25.77281696411585374868686191488268247719",
+     "note": "A radiologist of the dataset marked an infarct core of about 110 ml here with the help of CT perfusion. It has no sharp border on plain CT, so arrows are used instead of an outline.",
+     "match": [
+      [
+       9,
+       0
+      ],
+      [
+       47,
+       100
+      ],
+      [
+       85,
+       200
+      ],
+      [
+       123,
+       300
+      ]
+     ],
+     "box": [
+      16,
+      263,
+      11,
+      270
+     ]
+    },
+    {
+     "id": "sa",
+     "title": "Subarachnoid hemorrhage",
+     "short": "Subarachnoid bleed",
+     "win": [
+      40,
+      80
+     ],
+     "start": 72,
+     "tone": 0,
+     "prompt": "Head CT without contrast. Look at the cisterns, the sylvian fissures and the sulci, which should be dark. Then look at the ventricles.",
+     "dx": "Diffuse subarachnoid hemorrhage with a clot low in the left frontal lobe, blood in the ventricles and early hydrocephalus. The pattern suggests a ruptured aneurysm of the anterior communicating artery.",
+     "find": [
+      {
+       "pt": [
+        77,
+        55,
+        65
+       ],
+       "name": "Blood in the suprasellar cistern",
+       "short": "Blood in the cistern",
+       "nk": [
+        "csupra"
+       ],
+       "text": "Normally this star-shaped space above the sella is as dark as fluid. Here it is filled with bright blood, which continues into both sylvian fissures."
+      },
+      {
+       "id": 2,
+       "name": "Clot low in the left frontal lobe",
+       "short": "Frontal clot",
+       "at": 75,
+       "nk": [
+        "rectus_left",
+        "a1_left"
+       ],
+       "z": 2.2,
+       "text": "A dense clot beside the midline, just above the anterior communicating artery. A clot within the brain is a strong hint at the site of the ruptured aneurysm."
+      },
+      {
+       "id": 1,
+       "name": "Blood in the ventricles",
+       "short": "Ventricular blood",
+       "at": 64,
+       "nk": [
+        "lvf_left",
+        "v3"
+       ],
+       "text": "Clot fills most of the left lateral ventricle and the third ventricle. Rupture from the anterior communicating artery often breaks into the ventricles."
+      },
+      {
+       "pt": [
+        62,
+        55,
+        38
+       ],
+       "name": "Blood in the right sylvian fissure",
+       "short": "Blood in the fissure",
+       "nk": [
+        "sylv_right"
+       ],
+       "text": "Bright lines follow the fissure and its branches. Thin blood in sulci can be the only sign of a small bleed."
+      },
+      {
+       "pt": [
+        66,
+        22,
+        62
+       ],
+       "name": "Blood between the frontal lobes",
+       "short": "Interhemispheric blood",
+       "nk": [
+        "ihf"
+       ],
+       "text": "Blood spreads along the front of the interhemispheric fissure. Unlike a normal falx, it is thick and follows the neighboring sulci."
+      },
+      {
+       "pt": [
+        77,
+        63,
+        44
+       ],
+       "name": "Wide temporal horns",
+       "short": "Wide temporal horn",
+       "nk": [
+        "lvt_right"
+       ],
+       "text": "The temporal horns are usually thin slits. When they widen early, think of acute hydrocephalus, which may need a drain."
+      }
+     ],
+     "points": [
+      "Plain CT within six hours of the onset is close to 100% sensitive. Later, sensitivity falls, to 86 to 97% between 6 and 72 hours.",
+      "If CT is negative but the suspicion stays high, lumbar puncture or further imaging follows.",
+      "CT angiography comes next to find the aneurysm. Blood pattern and clots point to the vessel, most reliably for the middle cerebral and anterior communicating arteries.",
+      "Report the thickness of the blood and blood in the ventricles. The modified Fisher scale uses both to estimate the risk of vasospasm."
+     ],
+     "pit": [
+      "Severe brain swelling can make the cisterns look bright without any bleeding, because the brain around them is dark.",
+      "Contrast given earlier can also brighten the subarachnoid space.",
+      "Blood limited to the cisterns in front of the midbrain often has no aneurysm behind it, but angiography is still needed."
+     ],
+     "q": {
+      "q": "A clot lies low in the frontal lobe beside the midline, with blood between the frontal lobes. Which aneurysm fits best?",
+      "a": [
+       "Middle cerebral artery",
+       "Anterior communicating artery",
+       "Basilar tip"
+      ],
+      "ok": 1,
+      "why": "The anterior communicating artery lies below the interhemispheric fissure, next to the gyrus rectus. Middle cerebral aneurysms bleed mostly into the sylvian fissure."
+     },
+     "refs": [
+      [
+       "Blood on CT and the site of the ruptured aneurysm, Karttunen and colleagues, Acta Neurochirurgica 2003",
+       "https://link.springer.com/article/10.1007/s00701-003-0080-8"
+      ],
+      [
+       "Nontraumatic subarachnoid hemorrhage, American Family Physician 2023",
+       "https://www.aafp.org/pubs/afp/issues/2023/1000/nontraumatic-sah-ruptured-intracranial-aneurysm.pdf"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "69-year-old woman",
+     "file": "s1681",
+     "note": "The dataset gives no history and no angiogram, so the site of the aneurysm is an estimate.",
+     "match": [
+      [
+       8,
+       0
+      ],
+      [
+       40,
+       100
+      ],
+      [
+       72,
+       200
+      ],
+      [
+       104,
+       300
+      ]
+     ],
+     "box": [
+      8,
+      124,
+      5,
+      128
+     ]
+    },
+    {
+     "id": "sd",
+     "title": "Subdural hematoma of mixed density",
+     "short": "Subdural hematoma",
+     "win": [
+      40,
+      80
+     ],
+     "start": 54,
+     "tone": 0,
+     "prompt": "Head CT without contrast. Compare the sulci on both sides, then follow the inner surface of the skull all the way round.",
+     "dx": "Large subdural hematoma on the left with darker and brighter parts, probably older blood with newer bleeding. The brain below it is pressed, and the midline is shifted to the right.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Dark front part of the collection",
+       "short": "Darker, older part",
+       "at": 54,
+       "nk": [
+        "par_left"
+       ],
+       "text": "A crescent between skull and brain, up to about 2 cm thick. At about 30 HU it is a little darker than brain, which suggests blood that is weeks old. The back edge of the outline is an estimate, because the collection fades into brighter blood there."
+      },
+      {
+       "pt": [
+        54,
+        104,
+        98
+       ],
+       "name": "Bright back part",
+       "short": "Brighter, newer part",
+       "nk": [
+        "par_left"
+       ],
+       "text": "Behind, the collection is brighter than brain. Newer blood sinks to the lowest point in a patient lying on the back. Together with the dark part this suggests repeated bleeding."
+      },
+      {
+       "pt": [
+        36,
+        60,
+        88
+       ],
+       "name": "Sulci no longer visible",
+       "short": "Sulci pressed",
+       "nk": [
+        "sulci_left"
+       ],
+       "text": "The right side shows wide sulci. On the left they have disappeared, because the collection presses on the brain. This difference helps most when the blood is as bright as brain."
+      },
+      {
+       "pt": [
+        62,
+        45,
+        60
+       ],
+       "name": "Midline shifted to the right",
+       "short": "Midline shift",
+       "nk": [
+        "septum"
+       ],
+       "text": "The septum between the frontal horns lies several millimeters to the right of the line of the falx. Measure the shift at this level."
+      },
+      {
+       "pt": [
+        58,
+        75,
+        92
+       ],
+       "name": "Old cavity in the left hemisphere",
+       "short": "Old cavity",
+       "nk": [
+        "lva_left"
+       ],
+       "text": "A fluid-filled cleft joins the left ventricle. It fits old loss of brain tissue and is a separate, older finding."
+      }
+     ],
+     "points": [
+      "Subdural blood forms a crescent. It can cross skull sutures, but not the falx or the tentorium.",
+      "Roughly: bright in the first days, similar to brain at about two weeks, darker than brain after three weeks. Mixed density can also be a fresh, still active bleed.",
+      "For acute subdural hematoma, the 2006 guideline advises surgery if it is thicker than 10 mm or shifts the midline by more than 5 mm, whatever the coma score.",
+      "Report the thickness, the midline shift, the state of the cisterns and any second collection."
+     ],
+     "pit": [
+      "Blood as bright as brain is easy to miss. Look for sulci that do not reach the skull and for a shift without a visible cause.",
+      "With severe anemia or a clotting disorder, fresh blood can look dark or form a fluid level.",
+      "A wide subarachnoid space in atrophy has vessels crossing it and does not press on the sulci."
+     ],
+     "q": {
+      "q": "Which border can a subdural hematoma not cross?",
+      "a": [
+       "The coronal suture",
+       "The falx",
+       "The edge of the frontal lobe"
+      ],
+      "ok": 1,
+      "why": "The falx is a fold of the dura and limits subdural blood. Sutures limit epidural blood, not subdural blood."
+     },
+     "refs": [
+      [
+       "Surgical management of acute subdural hematomas, Bullock and colleagues, Neurosurgery 2006",
+       "https://pubmed.ncbi.nlm.nih.gov/16710968/"
+      ],
+      [
+       "Subdural hematoma, Radiopaedia",
+       "https://radiopaedia.org/articles/subdural-haematoma"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "72-year-old man",
+     "file": "s1940",
+     "note": "The dataset gives no history or earlier scans, so the age of the blood is an estimate.",
+     "match": [
+      [
+       8,
+       0
+      ],
+      [
+       41,
+       100
+      ],
+      [
+       74,
+       200
+      ],
+      [
+       107,
+       300
+      ]
+     ],
+     "box": [
+      8,
+      128,
+      5,
+      131
+     ]
+    },
+    {
+     "id": "mg",
+     "title": "Mass at the front of the skull base, probably meningioma",
+     "short": "Skull base mass",
+     "win": [
+      45,
+      100
+     ],
+     "start": 66,
+     "tone": 0,
+     "prompt": "Head CT with contrast. Decide whether the mass lies inside or outside the brain, where it touches the skull, and what it does to the brain around it.",
+     "dx": "Large, evenly enhancing mass on the floor of the anterior cranial fossa with edema in the left frontal lobe. An olfactory groove meningioma is most likely. No tissue diagnosis is given.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Enhancing mass",
+       "short": "Mass",
+       "at": 76,
+       "nk": [
+        "ihf"
+       ],
+       "text": "A lobed mass of about 7 cm with a sharp edge and fairly even enhancement. It crosses the midline and pushes both frontal lobes aside."
+      },
+      {
+       "pt": [
+        89,
+        40,
+        70
+       ],
+       "name": "Broad base on the skull",
+       "short": "Base on the skull",
+       "nk": [
+        "ethb",
+        "plan"
+       ],
+       "win": [
+        100,
+        500
+       ],
+       "text": "The mass sits widely on the olfactory groove and the planum sphenoidale. A broad base on dura or bone favors a mass outside the brain. The sagittal plane shows this best."
+      },
+      {
+       "pt": [
+        70,
+        40,
+        94
+       ],
+       "name": "Edema, left frontal lobe",
+       "short": "Edema",
+       "nk": [
+        "wmf_left"
+       ],
+       "win": [
+        40,
+        80
+       ],
+       "text": "Dark white matter with fingers between the gyri, while the cortex is kept. Edema is common around meningiomas, but large edema is also seen with metastases and gliomas."
+      },
+      {
+       "pt": [
+        58,
+        58,
+        78
+       ],
+       "name": "Narrow left frontal horn",
+       "short": "Ventricle pressed",
+       "nk": [
+        "lvf_left",
+        "lvb_left"
+       ],
+       "win": [
+        40,
+        80
+       ],
+       "text": "The front of the left lateral ventricle is pressed and pushed back. The right ventricle stays wider."
+      },
+      {
+       "pt": [
+        78,
+        50,
+        85
+       ],
+       "name": "Vessels at the edge",
+       "short": "Vessels at the edge",
+       "nk": [],
+       "text": "Bright vessels run along the back and side of the mass. The anterior cerebral arteries are usually pushed back and up by a mass here. Surgeons need to know their course."
+      }
+     ],
+     "points": [
+      "Signs of a mass outside the brain: broad base on dura, a cleft of fluid or vessels around it, and gray matter pushed inward.",
+      "On plain CT, most meningiomas are slightly brighter than brain. About a quarter contain calcium. The bone next to them can be thick.",
+      "At this site, check the ethmoid bone, the optic canals and the sella. Loss of smell and slow changes of personality are typical symptoms.",
+      "MRI shows the dural tail, the optic nerves and the growth into the nose better than CT."
+     ],
+     "pit": [
+      "Dural metastasis and solitary fibrous tumor can look the same. A known cancer or bone destruction raises suspicion.",
+      "Olfactory neuroblastoma grows from the nose upward. Look for a mass in the upper nasal cavity and destruction of the cribriform plate.",
+      "A giant aneurysm can imitate a mass near the sella. Check the vessels before any biopsy."
+     ],
+     "q": {
+      "q": "Which finding best supports a mass outside the brain?",
+      "a": [
+       "Edema in the white matter",
+       "A broad base on the dura",
+       "Strong enhancement"
+      ],
+      "ok": 1,
+      "why": "Edema and enhancement occur with masses inside and outside the brain. A broad base on the dura and a cleft around the mass point to an origin outside it."
+     },
+     "refs": [
+      [
+       "Meningioma, Radiopaedia",
+       "https://radiopaedia.org/articles/1659"
+      ],
+      [
+       "Olfactory groove meningioma, case and discussion, Okhovat 2013",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC3829286"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "62-year-old man",
+     "file": "s0567",
+     "note": "The dataset lists tumor as the finding. It gives no histology.",
+     "match": [
+      [
+       8,
+       0
+      ],
+      [
+       44,
+       100
+      ],
+      [
+       79,
+       200
+      ],
+      [
+       114,
+       300
+      ]
+     ],
+     "box": [
+      8,
+      137,
+      6,
+      140
+     ]
+    },
+    {
+     "id": "hc",
+     "title": "Hydrocephalus with a ventricular catheter",
+     "short": "Hydrocephalus",
+     "win": [
+      40,
+      80
+     ],
+     "start": 68,
+     "tone": 0,
+     "prompt": "Head CT without contrast. Compare the size of the ventricles with the size of the sulci. Then decide which ventricles are wide and which are not.",
+     "dx": "Marked widening of the lateral and third ventricles with a small fourth ventricle and a catheter from the right frontal side. This suggests obstruction near the aqueduct, probably by a small calcified mass on the left side of the midbrain.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Wide lateral ventricles",
+       "short": "Wide ventricles",
+       "at": 64,
+       "nk": [
+        "lvf_left",
+        "v3"
+       ],
+       "z": 1.2,
+       "text": "The frontal horns are round and wide, and the sulci are narrow. The Evans index, frontal horn width divided by the inner width of the skull, is about 0.37 here. Above 0.3 is considered wide."
+      },
+      {
+       "pt": [
+        84,
+        63,
+        92
+       ],
+       "name": "Wide temporal horns",
+       "short": "Wide temporal horn",
+       "nk": [
+        "lvt_left"
+       ],
+       "text": "Large temporal horns are one of the earliest signs of hydrocephalus. In atrophy they stay smaller in relation to the sulci."
+      },
+      {
+       "pt": [
+        80,
+        53,
+        68
+       ],
+       "name": "Round third ventricle",
+       "short": "Wide third ventricle",
+       "nk": [
+        "v3"
+       ],
+       "text": "The third ventricle is normally a slit. A round shape means raised pressure within it, so the blockage lies further down."
+      },
+      {
+       "pt": [
+        78,
+        68,
+        73
+       ],
+       "name": "Probable mass beside the aqueduct",
+       "short": "Probable mass",
+       "nk": [
+        "ped_left",
+        "aqueduct"
+       ],
+       "win": [
+        40,
+        60
+       ],
+       "z": 2.2,
+       "text": "The left side of the midbrain is full, slightly bright and dotted with calcium. It pushes the back of the third ventricle to the right. CT does not show its border well, so an MRI is needed."
+      },
+      {
+       "pt": [
+        90,
+        86,
+        61
+       ],
+       "name": "Small fourth ventricle",
+       "short": "Small 4th ventricle",
+       "nk": [
+        "v4"
+       ],
+       "text": "The fourth ventricle is not wide. Wide lateral and third ventricles with a normal fourth ventricle place the blockage at the aqueduct."
+      },
+      {
+       "pt": [
+        54,
+        39,
+        61
+       ],
+       "name": "Ventricular catheter",
+       "short": "Catheter",
+       "nk": [
+        "lvf_right"
+       ],
+       "win": [
+        600,
+        2800
+       ],
+       "text": "The catheter enters through the right frontal bone and ends near the midline at the front of the ventricles. Report the position of the tip and compare the ventricles with earlier scans."
+      }
+     ],
+     "points": [
+      "Decide first which ventricles are wide. All four suggest a blockage at the outlets or poor absorption. A small fourth ventricle suggests a blockage above it.",
+      "Dark, blurred edges around the frontal horns suggest that fluid is pressed into the brain, a sign of acute hydrocephalus.",
+      "With a shunt or drain, the change since the last scan matters more than the size on one scan."
+     ],
+     "pit": [
+      "In atrophy the ventricles and the sulci are both wide. In hydrocephalus the sulci are often narrow.",
+      "The Evans index is not specific. Atrophy also raises it, and head tilt changes the measurement.",
+      "Calcium in the pineal gland and the choroid plexus is normal. Calcium in the midbrain is not."
+     ],
+     "q": {
+      "q": "The lateral and third ventricles are wide, the fourth is normal. Where is the blockage?",
+      "a": [
+       "At the foramen of Monro",
+       "At the aqueduct",
+       "At the outlets of the fourth ventricle"
+      ],
+      "ok": 1,
+      "why": "The aqueduct joins the third and fourth ventricles. A blockage there widens everything above it and spares the fourth ventricle."
+     },
+     "refs": [
+      [
+       "Imaging of hydrocephalus, Gibbs and Tanenbaum, Applied Radiology 2018",
+       "https://appliedradiology.com/articles/imaging-of-hydrocephalus"
+      ],
+      [
+       "Big vents: causes of hydrocephalus, Wayer and Parsons, RadioGraphics 2025",
+       "https://pubs.rsna.org/doi/pdf/10.1148/rg.240162"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "31-year-old man",
+     "file": "s1693",
+     "note": "The dataset gives no history. The cause of the hydrocephalus is a reading of this scan.",
+     "match": [
+      [
+       8,
+       0
+      ],
+      [
+       43,
+       100
+      ],
+      [
+       77,
+       200
+      ],
+      [
+       111,
+       300
+      ]
+     ],
+     "box": [
+      8,
+      134,
+      6,
+      137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neck",
+   "name": "Head and neck",
+   "title": "Neck CT cases",
+   "noun": "normal neck",
+   "reviewed": true,
+   "fit": [
+    1.3,
+    1.05,
+    1.05,
+    0,
+    0
+   ],
+   "wins": [
+    [
+     "Soft tissue",
+     60,
+     350
+    ],
+    [
+     "Narrow",
+     75,
+     200
+    ],
+    [
+     "Vessels",
+     150,
+     450
+    ],
+    [
+     "Bone",
+     500,
+     2000
+    ]
+   ],
+   "normal": {
+    "dir": "data/neck",
+    "box": [
+     60,
+     270,
+     45,
+     311
+    ],
+    "who": "70-year-old woman",
+    "src": {
+     "name": "CPTAC-CM",
+     "by": "National Cancer Institute Clinical Proteomic Tumor Analysis Consortium, The Cancer Imaging Archive",
+     "url": "https://doi.org/10.7937/k9/tcia.2018.odu24gze",
+     "lic": "CC BY 4.0",
+     "licurl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "file": "C3L-06113"
+   },
+   "cases": [
+    {
+     "id": "pt",
+     "title": "Peritonsillar infection",
+     "short": "Peritonsillar infection",
+     "win": [
+      75,
+      200
+     ],
+     "start": 22,
+     "tone": 0,
+     "prompt": "Contrast CT of the neck in a young adult. Compare both sides of the oropharynx: the tonsils, the fat beside them and the position of the airway.",
+     "dx": "Infection around the right tonsil that pushes the airway to the left. The low-density center has no complete rim, so this may be swelling and early pus rather than a mature abscess.",
+     "find": [
+      {
+       "pt": [
+        22,
+        43,
+        53
+       ],
+       "name": "Low-density area beside the right tonsil",
+       "short": "Low-density area",
+       "nk": [
+        "tonsil_right",
+        "opw_right"
+       ],
+       "text": "A blurred, darker area about 2 to 3 cm long between the tonsil and the side wall of the pharynx. It measures about 45 HU, against 70 to 75 HU for the same tissue on the left. No complete bright rim surrounds it."
+      },
+      {
+       "pt": [
+        20,
+        46,
+        65
+       ],
+       "name": "Airway pushed to the left",
+       "short": "Airway shifted",
+       "nk": [
+        "oro"
+       ],
+       "text": "The swelling bulges into the oropharynx. The airway is narrower and lies left of the midline. Tell the clinical team about any narrowing."
+      },
+      {
+       "pt": [
+        15,
+        48,
+        40
+       ],
+       "name": "Fat beside the pharynx, right",
+       "short": "Fat pressed outward",
+       "nk": [
+        "pps_right"
+       ],
+       "text": "The dark triangle of parapharyngeal fat is still present but is pressed outward and looks hazy next to the swelling. Loss of this fat would suggest spread into the parapharyngeal space."
+      },
+      {
+       "pt": [
+        24,
+        43,
+        73
+       ],
+       "name": "Left tonsil for comparison",
+       "short": "Normal side",
+       "nk": [
+        "tonsil_left"
+       ],
+       "text": "The other side shows the normal density and thickness. Infection of both tonsils removes this reference."
+      }
+     ],
+     "points": [
+      "The peritonsillar space lies between the capsule of the tonsil and the superior constrictor muscle.",
+      "On CT, an abscess is a low-density collection with an enhancing rim. In one prospective study, a collection of at least 1 cm with a rim had a sensitivity of 96% and a specificity of 75%.",
+      "Report the size, the airway, spread to the parapharyngeal and retropharyngeal spaces, and whether the jugular vein is open."
+     ],
+     "pit": [
+      "A low-density area is not always pus. In another study, the density divided by that of the tissue around it was lower in abscess (0.39 on average) than in cellulitis (0.55), with overlap.",
+      "If the swelling does not settle with treatment, or in an older patient, exclude a tumor of the tonsil."
+     ],
+     "q": {
+      "q": "Which finding speaks most for a mature abscess rather than cellulitis?",
+      "a": [
+       "A shifted airway",
+       "A low-density center with a complete enhancing rim",
+       "Swelling of the tonsil"
+      ],
+      "ok": 1,
+      "why": "Swelling and a shifted airway occur in both. A fluid-like center with an enhancing rim points to pus, although drainage is the proof."
+     },
+     "refs": [
+      [
+       "CT and clinical findings in 133 patients, Voruz and colleagues, Diagnostics 2025",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11765337"
+      ],
+      [
+       "Relative CT number in peritonsillar abscess, Kikuta and Oshima, Journal of Clinical Medicine 2025",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12194445/"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "25-year-old woman",
+     "file": "s1185",
+     "note": "The dataset gives only the label inflammation, throat. Whether pus was drained is not known.",
+     "match": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       20
+      ],
+      [
+       20,
+       78
+      ],
+      [
+       36,
+       112
+      ],
+      [
+       55,
+       155
+      ],
+      [
+       84,
+       205
+      ],
+      [
+       95,
+       240
+      ],
+      [
+       125,
+       335
+      ],
+      [
+       127,
+       342
+      ]
+     ],
+     "box": [
+      17.4,
+      112.5,
+      1.7,
+      122.3
+     ]
+    },
+    {
+     "id": "na",
+     "title": "Deep neck abscess",
+     "short": "Deep neck abscess",
+     "win": [
+      60,
+      350
+     ],
+     "start": 52,
+     "tone": 0,
+     "prompt": "Contrast CT of the neck. Compare the two sides below the jaw: the sternocleidomastoid muscle, the fat planes and the large vessels.",
+     "dx": "Probable abscess deep to the right sternocleidomastoid muscle, about 3.5 cm high, with swelling of the muscle and the fat around it and a narrow internal jugular vein.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Low-density collection",
+       "short": "Collection",
+       "at": 50,
+       "nk": [
+        "n2b_right",
+        "n2a_right"
+       ],
+       "z": 1.8,
+       "side": 0,
+       "text": "An area of about 40 HU between the swollen muscle and the carotid artery. Its upper part is round with a thin rim, like a lymph node that has melted. Below, it is larger and irregular."
+      },
+      {
+       "pt": [
+        52,
+        70,
+        35
+       ],
+       "name": "Swollen sternocleidomastoid muscle",
+       "short": "Swollen muscle",
+       "nk": [
+        "scm_right"
+       ],
+       "side": 0,
+       "text": "The muscle is thicker and brighter than the left one, and the fat plane below it is gone."
+      },
+      {
+       "pt": [
+        54,
+        62,
+        48
+       ],
+       "name": "Narrow right internal jugular vein",
+       "short": "Narrow jugular vein",
+       "nk": [
+        "ijv_right"
+       ],
+       "win": [
+        150,
+        450
+       ],
+       "side": 0,
+       "text": "The vein is a small gray spot in front of the collection, while the left one is wide and bright. The usual cause is pressure from outside. Follow the vein slice by slice, because a clot can look similar."
+      },
+      {
+       "pt": [
+        54,
+        64,
+        73
+       ],
+       "name": "Dark band behind the pharynx",
+       "short": "Edema",
+       "nk": [
+        "rps"
+       ],
+       "side": 1,
+       "text": "A thin dark band without a rim lies in front of the spine. This fits edema or a little fluid. A bulging collection with a rim would mean a retropharyngeal abscess."
+      },
+      {
+       "pt": [
+        60,
+        82,
+        42
+       ],
+       "name": "Hazy fat",
+       "short": "Hazy fat",
+       "nk": [
+        "n5a_right"
+       ],
+       "text": "Gray streaks replace the clean dark fat behind the muscle. The left side shows the normal look."
+      }
+     ],
+     "points": [
+      "Contrast CT is the test used most often. It shows the space involved, the likely source and the vessels.",
+      "Signs of an abscess are a low-density center, an enhancing rim, and a bulging or scalloped edge.",
+      "Look for the source: teeth, tonsils, salivary glands, skin and lymph nodes.",
+      "Report the airway, the jugular vein, the carotid artery, and spread down to the mediastinum."
+     ],
+     "pit": [
+      "A metastatic node with necrosis can look the same, mainly in adults without fever. Compare with the clinical picture, and follow until it has healed.",
+      "CT can miss or overcall pus. A review found that about 80% of abscesses called on CT were confirmed.",
+      "Septic clot in the jugular vein with emboli to the lungs is Lemierre syndrome. Look at the lung tips on the same scan."
+     ],
+     "q": {
+      "q": "An adult has a neck mass with a low-density center but no fever. What must be excluded?",
+      "a": [
+       "Metastasis in a lymph node",
+       "A lipoma",
+       "A normal variant of the muscle"
+      ],
+      "ok": 0,
+      "why": "Necrotic and cystic nodes of squamous cell carcinoma can imitate an abscess or a cyst. Needle aspiration and a search for the primary tumor follow."
+     },
+     "refs": [
+      [
+       "Deep neck space infections, Caprioli and colleagues, La Radiologia Medica 2023",
+       "https://link.springer.com/article/10.1007/s11547-022-01572-8"
+      ],
+      [
+       "Acute neck infections: evidence summary and pictorial review, Insights into Imaging 2023",
+       "https://link.springer.com/article/10.1186/s13244-022-01347-9"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "81-year-old woman",
+     "file": "s0925",
+     "note": "The dataset gives only the label inflammation, throat. A necrotic node cannot be excluded from the images alone.",
+     "match": [
+      [
+       0,
+       10
+      ],
+      [
+       28,
+       93
+      ],
+      [
+       52,
+       155
+      ],
+      [
+       66,
+       205
+      ],
+      [
+       74,
+       240
+      ],
+      [
+       111,
+       338
+      ],
+      [
+       124,
+       374
+      ]
+     ],
+     "box": [
+      32.9,
+      128.1,
+      12.7,
+      133.3
+     ]
+    },
+    {
+     "id": "lx",
+     "title": "Laryngeal tumor",
+     "short": "Laryngeal tumor",
+     "win": [
+      60,
+      350
+     ],
+     "start": 74,
+     "tone": 0,
+     "prompt": "Contrast CT of the neck. Follow the airway from the epiglottis to the trachea. Compare both vocal cords, the fat beside them and the cartilages.",
+     "dx": "Right-sided tumor of the larynx that crosses from the supraglottis to the glottis (transglottic) and narrows the airway. Squamous cell carcinoma is the most likely type.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Tumor of the right hemilarynx",
+       "short": "Tumor",
+       "at": 73,
+       "nk": [
+        "cord_right",
+        "paragl_right",
+        "supra"
+       ],
+       "z": 2.2,
+       "text": "Solid tissue fills the right side of the larynx from the false cord to the true cord, over about 3 cm in height. It crosses the midline in front."
+      },
+      {
+       "pt": [
+        80,
+        61,
+        89
+       ],
+       "name": "Narrow airway",
+       "short": "Narrow airway",
+       "nk": [
+        "cord_right",
+        "cord_left"
+       ],
+       "z": 2.2,
+       "text": "At the level of the cords the airway is only a few millimeters wide and lies on the left. Report this at once, because the airway may need protection before a biopsy."
+      },
+      {
+       "pt": [
+        72,
+        53,
+        92
+       ],
+       "name": "Normal fat on the left",
+       "short": "Paraglottic fat kept",
+       "nk": [
+        "paragl_left"
+       ],
+       "z": 2.2,
+       "text": "The dark stripe between the lumen and the thyroid cartilage is the paraglottic fat. On the right, tumor has replaced it. This space lets a tumor spread up and down below the mucosa."
+      },
+      {
+       "pt": [
+        75,
+        54,
+        77
+       ],
+       "name": "Right thyroid cartilage",
+       "short": "Thyroid cartilage",
+       "nk": [
+        "thyc_right"
+       ],
+       "z": 2.2,
+       "text": "The cartilage is bone-like in some places and soft in others, on both sides. No tumor is seen outside it. Uneven ossification is normal and makes early invasion hard to judge."
+      },
+      {
+       "pt": [
+        88,
+        63,
+        87
+       ],
+       "name": "Subglottic airway",
+       "short": "Subglottis",
+       "nk": [
+        "subg"
+       ],
+       "z": 2.2,
+       "text": "Below the cords the airway opens again. Within the cricoid ring there should be only a thin lining, so any thickening here suggests subglottic spread."
+      }
+     ],
+     "points": [
+      "Endoscopy shows the mucosa. CT adds what it cannot see: the deep spaces, the cartilages, spread outside the larynx and the lymph nodes.",
+      "Transglottic means that the tumor involves both the supraglottis and the glottis. The paraglottic space is the usual path.",
+      "A fixed vocal cord makes the tumor at least T3. This is judged by endoscopy, not by CT.",
+      "Coronal images show best how far a tumor crosses the ventricle and reaches below the cords."
+     ],
+     "pit": [
+      "Sclerosis of a cartilage is sensitive but not specific for invasion. Erosion, lysis and tumor outside the larynx are more reliable.",
+      "Cords that are closed during breath-hold look thick. A scan during quiet breathing helps.",
+      "CT can overstage. In one series of advanced tumors, CT agreed with pathology in 64% for T3 and 89% for T4a."
+     ],
+     "q": {
+      "q": "Which CT sign is most specific for invasion of the laryngeal cartilage?",
+      "a": [
+       "Sclerosis of the arytenoid",
+       "Tumor on the outer side of the cartilage",
+       "Uneven ossification"
+      ],
+      "ok": 1,
+      "why": "Tumor outside the cartilage, erosion and lysis are specific. Sclerosis can be a reaction, and uneven ossification is normal."
+     },
+     "refs": [
+      [
+       "Imaging in laryngeal cancers, Joshi and colleagues, Indian Journal of Radiology and Imaging 2012",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC3624744"
+      ],
+      [
+       "Imaging accuracy in T3 and T4 laryngeal cancer, Benazzo and colleagues, Cancers 2020",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7281313"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "57-year-old man",
+     "file": "s0254",
+     "note": "The dataset gives only the label tumor, throat. Pathology and the movement of the cords are not known. The right arm is raised. The normal scan was taken with closed vocal cords, so its airway looks narrow at this level.",
+     "match": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       35,
+       93
+      ],
+      [
+       66,
+       155
+      ],
+      [
+       82,
+       205
+      ],
+      [
+       90,
+       240
+      ],
+      [
+       128,
+       342
+      ],
+      [
+       129,
+       345
+      ]
+     ],
+     "box": [
+      41.1,
+      136.3,
+      25.7,
+      146.3
+     ]
+    },
+    {
+     "id": "nm",
+     "title": "Large lymph node mass",
+     "short": "Lymph node mass",
+     "win": [
+      60,
+      350
+     ],
+     "start": 48,
+     "tone": 0,
+     "prompt": "Contrast CT of the neck. Name the level of the mass, look for the jugular vein on both sides and check for further nodes.",
+     "dx": "Large solid mass of the left upper neck at levels II and III, most likely lymph nodes that have grown together. The left internal jugular vein is not visible at this level. Metastasis and lymphoma are the main possibilities.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Mass at left levels II and III",
+       "short": "Node mass",
+       "at": 48,
+       "nk": [
+        "n2a_left",
+        "n2b_left",
+        "n3_left"
+       ],
+       "text": "A solid mass of about 7 x 4 cm on the axial slice and 4.5 cm in height. The stretched sternocleidomastoid muscle cannot be told apart from it, so the outline can include part of the muscle."
+      },
+      {
+       "pt": [
+        42,
+        85,
+        112
+       ],
+       "name": "Darker center",
+       "short": "Darker center",
+       "nk": [
+        "n2b_left"
+       ],
+       "win": [
+        75,
+        200
+       ],
+       "text": "A small, slightly darker area inside the mass may be early necrosis. Most of the mass is even in density."
+      },
+      {
+       "pt": [
+        54,
+        74,
+        98
+       ],
+       "name": "Carotid arteries at the inner edge",
+       "short": "Carotid arteries",
+       "nk": [
+        "ica_left",
+        "eca_left"
+       ],
+       "win": [
+        150,
+        450
+       ],
+       "text": "The arteries are small and lie against the inner edge of the mass. Report how much of the circumference is in contact."
+      },
+      {
+       "pt": [
+        48,
+        80,
+        58
+       ],
+       "name": "Right jugular vein for comparison",
+       "short": "Open vein, right",
+       "nk": [
+        "ijv_right"
+       ],
+       "win": [
+        150,
+        450
+       ],
+       "text": "The right vein is bright and open. On the left no vein is seen between the skull base and the level of the thyroid cartilage, so it is compressed, invaded or blocked by clot."
+      },
+      {
+       "pt": [
+        65,
+        84,
+        109
+       ],
+       "name": "Smaller nodes below",
+       "short": "More nodes",
+       "nk": [
+        "n3_left"
+       ],
+       "text": "Several smaller nodes lie below the mass, deep to the muscle. The number and the lowest level matter for staging."
+      }
+     ],
+     "points": [
+      "Common size limits are a short axis of 10 mm, and 11 mm at level II. Size alone misses small metastases.",
+      "Necrosis is a strong sign. In a study of 2,719 nodes, necrosis of 3 mm or more was found only in nodes with tumor.",
+      "Look for the primary tumor on the same scan, above all in the tonsil, the tongue base, the nasopharynx, the larynx and the skin.",
+      "Blurred edges, growth into muscle or around vessels suggest spread beyond the node, which worsens the outlook."
+     ],
+     "pit": [
+      "Large nodes of even density without necrosis also fit lymphoma. A biopsy decides.",
+      "A cystic node at level II in an adult can be mistaken for a branchial cleft cyst.",
+      "Reactive nodes are often larger than 10 mm at level II, so use shape, necrosis and the clinical picture too."
+     ],
+     "q": {
+      "q": "Which feature of a neck node is the strongest sign of metastasis?",
+      "a": [
+       "Necrosis inside the node",
+       "A long, flat shape",
+       "A fatty hilum"
+      ],
+      "ok": 0,
+      "why": "Necrosis is highly specific in a patient with a head and neck tumor. A flat shape and a fatty hilum favor a benign node."
+     },
+     "refs": [
+      [
+       "Radiologic criteria for neck metastasis, van den Brekel and colleagues, Radiology 1990",
+       "https://pubmed.ncbi.nlm.nih.gov/2217772/"
+      ],
+      [
+       "Imaging of extranodal extension, King and colleagues, ESMO Open 2025",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296503"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "55-year-old man",
+     "file": "s1114",
+     "note": "The dataset gives only the label tumor, throat. No primary tumor is pointed out here, and the tissue type is not known.",
+     "match": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       34,
+       93
+      ],
+      [
+       62,
+       155
+      ],
+      [
+       83,
+       205
+      ],
+      [
+       91,
+       240
+      ],
+      [
+       128,
+       338
+      ],
+      [
+       134,
+       358
+      ]
+     ],
+     "box": [
+      46.2,
+      141.3,
+      19.7,
+      140.3
+     ]
+    },
+    {
+     "id": "cb",
+     "title": "Vascular mass at the carotid bifurcation",
+     "short": "Carotid body tumor",
+     "win": [
+      150,
+      450
+     ],
+     "start": 50,
+     "tone": 0,
+     "prompt": "Contrast CT of the neck. Compare the brightness of the mass with the vessels, then find the carotid bifurcation.",
+     "dx": "Strongly enhancing mass at the right carotid bifurcation, about 5 x 3 cm on the axial slice. A carotid body paraganglioma is the most likely diagnosis.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Strongly enhancing mass",
+       "short": "Vascular mass",
+       "at": 48,
+       "nk": [
+        "bulb_right",
+        "ica_right",
+        "eca_right"
+       ],
+       "z": 1.8,
+       "text": "The mass is about 150 HU, almost as bright as the veins and far brighter than muscle. It lies in the carotid space at the level of the bifurcation."
+      },
+      {
+       "pt": [
+        65,
+        74,
+        63
+       ],
+       "name": "Vessels entering from below",
+       "short": "Vessels at the lower end",
+       "nk": [
+        "cca_right",
+        "bulb_right"
+       ],
+       "z": 2,
+       "text": "The carotid artery and several small vessels run into the lower end. Inside the mass, the internal and external carotid arteries cannot be followed on this scan."
+      },
+      {
+       "pt": [
+        36,
+        81,
+        53
+       ],
+       "name": "Internal jugular vein at the outer edge",
+       "short": "Jugular vein",
+       "nk": [
+        "ijv_right"
+       ],
+       "z": 2,
+       "text": "The bright vein is pushed outward and backward. Do not include it when you measure the mass."
+      },
+      {
+       "pt": [
+        54,
+        79,
+        105
+       ],
+       "name": "Normal left side",
+       "short": "Normal side",
+       "nk": [
+        "ica_left",
+        "eca_left",
+        "ijv_left"
+       ],
+       "z": 2,
+       "text": "On the left, the carotid branches and the jugular vein lie close together with a little fat between them."
+      }
+     ],
+     "points": [
+      "A carotid body tumor typically spreads the internal and external carotid arteries apart (lyre sign). A vagal paraganglioma pushes both forward together.",
+      "The Shamblin type depends on how far the tumor surrounds the internal carotid artery. It predicts injury to vessels and nerves at surgery.",
+      "Look at the other side and at the skull base. About 40% are thought to be hereditary, and these are more often multiple.",
+      "CT angiography or MRI in the arterial phase shows the relation to the arteries better than this venous scan."
+     ],
+     "pit": [
+      "Discuss a vascular mass before any needle or open biopsy, because it can bleed.",
+      "Metastases of kidney or thyroid cancer can also enhance strongly.",
+      "A schwannoma usually enhances less and has no large vessels inside."
+     ],
+     "q": {
+      "q": "A bright mass spreads the internal and external carotid arteries apart. What is most likely?",
+      "a": [
+       "Vagal schwannoma",
+       "Carotid body paraganglioma",
+       "Branchial cleft cyst"
+      ],
+      "ok": 1,
+      "why": "The carotid body sits in the crotch of the bifurcation, so a tumor there pushes the two arteries apart."
+     },
+     "refs": [
+      [
+       "Paragangliomas of the head and neck, Thelen and Bhatt, Insights into Imaging 2019",
+       "https://link.springer.com/article/10.1186/s13244-019-0701-2"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "74-year-old man",
+     "file": "s0063",
+     "note": "The dataset gives only the label tumor, throat. The diagnosis is a reading of the images, without pathology.",
+     "match": [
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       32,
+       88
+      ],
+      [
+       63,
+       155
+      ],
+      [
+       81,
+       205
+      ],
+      [
+       90,
+       240
+      ],
+      [
+       122,
+       338
+      ],
+      [
+       129,
+       360
+      ]
+     ],
+     "box": [
+      41.7,
+      136.9,
+      26.7,
+      147.3
+     ]
+    },
+    {
+     "id": "gt",
+     "title": "Goiter behind the sternum",
+     "short": "Retrosternal goiter",
+     "win": [
+      150,
+      450
+     ],
+     "start": 22,
+     "tone": 0,
+     "prompt": "Contrast CT of the lower neck and upper chest. Follow the thyroid downward. Where does it end, and what happens to the trachea?",
+     "dx": "Enlarged thyroid with nodules. The left lobe reaches behind the sternum and pushes the trachea to the right.",
+     "find": [
+      {
+       "id": 1,
+       "name": "Enlarged thyroid",
+       "short": "Goiter",
+       "at": 14,
+       "nk": [
+        "thy_left",
+        "thy_right",
+        "isth"
+       ],
+       "text": "The gland is much larger than normal, about 65 ml on this scan, and mostly on the left. The tissue is as bright as a normal thyroid, because it takes up iodine."
+      },
+      {
+       "pt": [
+        36,
+        112,
+        80
+       ],
+       "name": "Part behind the sternum",
+       "short": "Behind the sternum",
+       "nk": [
+        "cca_left",
+        "bcv_left"
+       ],
+       "text": "The left lobe continues without a gap into the upper mediastinum, in front of the trachea and between the large vessels. This connection with the neck shows that the mass comes from the thyroid."
+      },
+      {
+       "pt": [
+        23,
+        116,
+        68
+       ],
+       "name": "Trachea pushed to the right",
+       "short": "Trachea shifted",
+       "nk": [
+        "trach"
+       ],
+       "text": "The trachea lies about 1 cm right of the midline and is slightly narrow from side to side, about 15 mm. Give the smallest width in the report."
+      },
+      {
+       "pt": [
+        30,
+        113,
+        79
+       ],
+       "name": "Coarse calcification",
+       "short": "Calcification",
+       "nk": [
+        "thy_left"
+       ],
+       "text": "A coarse calcium deposit inside a nodule. This is common in old nodular goiter. CT cannot tell a benign from a malignant nodule by such a deposit."
+      },
+      {
+       "pt": [
+        36,
+        108,
+        82
+       ],
+       "name": "Darker nodule",
+       "short": "Nodule",
+       "nk": [
+        "thy_left"
+       ],
+       "z": 2,
+       "text": "A small darker nodule with a soft edge. Ultrasound is the right test for nodules in the part it can reach."
+      }
+     ],
+     "points": [
+      "Report the lowest point in relation to the sternum and the aortic arch, the side, the position in front of or behind the vessels, and the width of the trachea.",
+      "Most retrosternal goiters grow down from the neck. In a study of chest CT, the left lobe was involved more often than the right.",
+      "The American College of Radiology advises ultrasound for an enlarged, uneven thyroid found by chance, unless other illness limits life expectancy.",
+      "Ask about thyroid function before giving iodine contrast, because a nodular goiter can become overactive."
+     ],
+     "pit": [
+      "Without the slices of the neck, the mass can be mistaken for a thymic tumor or lymphoma. Look for the connection with the thyroid and the high density.",
+      "Enlarged or calcified nodes, or growth into the trachea, suggest cancer."
+     ],
+     "q": {
+      "q": "Which finding shows best that a mass in the upper mediastinum is a goiter?",
+      "a": [
+       "It lies in front of the trachea",
+       "It continues into the thyroid in the neck",
+       "It contains calcium"
+      ],
+      "ok": 1,
+      "why": "Direct continuity with the gland is the key sign. Position and calcium occur in other masses as well."
+     },
+     "refs": [
+      [
+       "CT classification of retrosternal goiter, Perincek and colleagues, 2018",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC6290211/"
+      ],
+      [
+       "American College of Radiology: thyroid nodules found by chance",
+       "https://acr.org/-/media/ACR/NOINDEX/RSCAN/Incidental-Thyroid-Nodule-Follow-up.pdf"
+      ]
+     ],
+     "src": {
+      "name": "TotalSegmentator dataset v3",
+      "by": "Wasserthal and colleagues, University Hospital Basel",
+      "url": "https://doi.org/10.5281/zenodo.22688904",
+      "lic": "CC BY 4.0",
+      "licurl": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "who": "82-year-old man",
+     "file": "s0994",
+     "note": "The scan was done for an injury and starts at the vocal cords. The outline is the thyroid mask of the dataset, smoothed.",
+     "match": [
+      [
+       0,
+       210
+      ],
+      [
+       7,
+       240
+      ],
+      [
+       30,
+       338
+      ],
+      [
+       59,
+       374
+      ]
+     ],
+     "box": [
+      74.5,
+      169.7,
+      15.7,
+      136.3
+     ]
+    }
+   ]
+  }
+ ]
+}

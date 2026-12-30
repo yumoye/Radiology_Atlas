@@ -1,0 +1,2927 @@
+{
+ "cols": 384,
+ "rows": 366,
+ "n": 309,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 20,
+ "label": {
+  "scale": 1,
+  "cols": 384,
+  "rows": 366,
+  "n": 309,
+  "files": 20,
+  "smooth": 1
+ },
+ "pixel": [
+  0.5,
+  0.5
+ ],
+ "thick": 0.5,
+ "offset": -1024,
+ "start": 185,
+ "regions": [
+  [
+   "Vertex",
+   0
+  ],
+  [
+   "Centrum semiovale",
+   97
+  ],
+  [
+   "Ventricles & basal ganglia",
+   127
+  ],
+  [
+   "Basal cisterns & midbrain",
+   190
+  ],
+  [
+   "Posterior fossa & skull base",
+   221
+  ]
+ ],
+ "systems": {
+  "Ventricles & cisterns": "#4fd8d0",
+  "Cerebral cortex (gray matter)": "#9ad48f",
+  "Deep gray matter": "#ff9d7a",
+  "White matter": "#f3e3bd",
+  "Brainstem & cerebellum": "#c49bff",
+  "Vessels": "#ff6b78",
+  "Orbits & sella": "#c49bff",
+  "Ear": "#ffc46b",
+  "Skull base canals": "#ffc46b",
+  "Muscles & glands": "#d9a38f",
+  "Skull": "#c5ccd6",
+  "Air spaces": "#c5ccd6"
+ },
+ "structures": [
+  {
+   "k": "lvf_right",
+   "en": "Right lateral ventricle, frontal horn",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "In front of the foramen of Monro. The head of the caudate nucleus indents its lateral wall, the septum pellucidum forms its medial wall and the genu of the corpus callosum lies in front.",
+   "path": "An Evans index (greatest width of both frontal horns divided by the greatest inner width of the skull) above 0.3 suggests enlarged ventricles. Loss of the caudate bulge suggests caudate atrophy."
+  },
+  {
+   "k": "lvf_left",
+   "en": "Left lateral ventricle, frontal horn",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "In front of the foramen of Monro. The head of the caudate nucleus indents its lateral wall, the septum pellucidum forms its medial wall and the genu of the corpus callosum lies in front.",
+   "path": "An Evans index (greatest width of both frontal horns divided by the greatest inner width of the skull) above 0.3 suggests enlarged ventricles. Loss of the caudate bulge suggests caudate atrophy."
+  },
+  {
+   "k": "lvb_right",
+   "en": "Right lateral ventricle, body",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Runs from the foramen of Monro back to the atrium, under the body of the corpus callosum. The caudate body and thalamus lie below and lateral to it.",
+   "path": "Compare the two sides: slight asymmetry is common, but a shift of the septum pellucidum from the midline suggests mass effect."
+  },
+  {
+   "k": "lvb_left",
+   "en": "Left lateral ventricle, body",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Runs from the foramen of Monro back to the atrium, under the body of the corpus callosum. The caudate body and thalamus lie below and lateral to it.",
+   "path": "Compare the two sides: slight asymmetry is common, but a shift of the septum pellucidum from the midline suggests mass effect."
+  },
+  {
+   "k": "lva_right",
+   "en": "Right lateral ventricle, atrium",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "The triangular meeting point of the body, occipital horn and temporal horn. It holds the largest part of the choroid plexus (glomus).",
+   "path": "Calcification of the choroid plexus here is usually physiological. When the patient lies supine, small amounts of ventricular blood settle in the atria and occipital horns."
+  },
+  {
+   "k": "lva_left",
+   "en": "Left lateral ventricle, atrium",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "The triangular meeting point of the body, occipital horn and temporal horn. It holds the largest part of the choroid plexus (glomus).",
+   "path": "Calcification of the choroid plexus here is usually physiological. When the patient lies supine, small amounts of ventricular blood settle in the atria and occipital horns."
+  },
+  {
+   "k": "lvo_right",
+   "en": "Right lateral ventricle, occipital horn",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Extends back from the atrium into the occipital lobe. Its size varies greatly and it is often asymmetric.",
+   "path": "Look for a blood–CSF level: this is the lowest part of the ventricles when the patient lies supine, and may be the only sign of intraventricular hemorrhage."
+  },
+  {
+   "k": "lvo_left",
+   "en": "Left lateral ventricle, occipital horn",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Extends back from the atrium into the occipital lobe. Its size varies greatly and it is often asymmetric.",
+   "path": "Look for a blood–CSF level: this is the lowest part of the ventricles when the patient lies supine, and may be the only sign of intraventricular hemorrhage."
+  },
+  {
+   "k": "lvt_right",
+   "en": "Right lateral ventricle, temporal horn",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Curves forward into the temporal lobe, with the hippocampus in its floor. In young adults it is normally a thin slit.",
+   "path": "Early widening of the temporal horns, while the sulci stay small, is a sensitive sign of acute hydrocephalus."
+  },
+  {
+   "k": "lvt_left",
+   "en": "Left lateral ventricle, temporal horn",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Curves forward into the temporal lobe, with the hippocampus in its floor. In young adults it is normally a thin slit.",
+   "path": "Early widening of the temporal horns, while the sulci stay small, is a sensitive sign of acute hydrocephalus."
+  },
+  {
+   "k": "v3",
+   "en": "Third ventricle",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "A narrow midline slit between the two thalami. It connects with the lateral ventricles through the foramina of Monro and with the fourth ventricle through the aqueduct.",
+   "path": "Check that it lies in the midline. A colloid cyst sits at its roof near the foramen of Monro, is often hyperdense and can cause sudden hydrocephalus."
+  },
+  {
+   "k": "v4",
+   "en": "Fourth ventricle",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Lies behind the pons and upper medulla and in front of the cerebellum. On axial slices it is shaped like a horseshoe or a small tent.",
+   "path": "It should be in the midline and symmetric. Displacement or effacement may be the only clear sign of a posterior fossa mass, infarct or hemorrhage."
+  },
+  {
+   "k": "sylv_right",
+   "en": "Right sylvian fissure",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Separates the frontal and parietal lobes from the temporal lobe. The insula lies in its depth, and it contains the branches of the middle cerebral artery.",
+   "path": "Compare both sides. Unilateral effacement suggests swelling or mass effect; hyperdense CSF suggests subarachnoid hemorrhage, typically from a middle cerebral artery aneurysm."
+  },
+  {
+   "k": "sylv_left",
+   "en": "Left sylvian fissure",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Separates the frontal and parietal lobes from the temporal lobe. The insula lies in its depth, and it contains the branches of the middle cerebral artery.",
+   "path": "Compare both sides. Unilateral effacement suggests swelling or mass effect; hyperdense CSF suggests subarachnoid hemorrhage, typically from a middle cerebral artery aneurysm."
+  },
+  {
+   "k": "csupra",
+   "en": "Suprasellar cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "The star-shaped space above the sella. It contains the optic chiasm, the pituitary stalk and parts of the circle of Willis.",
+   "path": "Hyperdense blood here is the classic sign of aneurysmal subarachnoid hemorrhage. Effacement suggests raised pressure; the uncus moves into it in uncal herniation."
+  },
+  {
+   "k": "cinter",
+   "en": "Interpeduncular cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "The small space between the cerebral peduncles. It contains the tip of the basilar artery and the oculomotor nerves.",
+   "path": "A small amount of subarachnoid blood may be visible only here, so check it on every scan for headache or trauma."
+  },
+  {
+   "k": "camb_right",
+   "en": "Right ambient cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF beside the midbrain, between it and the medial temporal lobe. It contains the posterior cerebral and superior cerebellar arteries, the basal vein and the trochlear nerve.",
+   "path": "Compare both sides. Compression on one side is a sign of uncal herniation; loss on both sides indicates raised intracranial pressure."
+  },
+  {
+   "k": "camb_left",
+   "en": "Left ambient cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF beside the midbrain, between it and the medial temporal lobe. It contains the posterior cerebral and superior cerebellar arteries, the basal vein and the trochlear nerve.",
+   "path": "Compare both sides. Compression on one side is a sign of uncal herniation; loss on both sides indicates raised intracranial pressure."
+  },
+  {
+   "k": "cquad",
+   "en": "Quadrigeminal cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF behind the quadrigeminal plate, shaped like a smile on axial slices. The vein of Galen lies in its upper part and the pineal gland at its upper front edge.",
+   "path": "The smile should be symmetric. Its loss is an important sign of transtentorial herniation, and it may hold a thin layer of subarachnoid blood."
+  },
+  {
+   "k": "csupcb",
+   "en": "Superior cerebellar cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF between the upper surface of the cerebellum and the tentorium. It continues forward into the quadrigeminal cistern.",
+   "path": "It is wide when the upper vermis is atrophic. In upward transtentorial herniation it is effaced together with the quadrigeminal cistern."
+  },
+  {
+   "k": "cprep",
+   "en": "Prepontine cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF between the clivus and the pons. It contains the basilar artery and the abducens nerves.",
+   "path": "Blood limited to this cistern and the cisterns around the midbrain suggests perimesencephalic hemorrhage, but an aneurysm still has to be excluded with angiography."
+  },
+  {
+   "k": "cpa_right",
+   "en": "Right cerebellopontine angle cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF between the pons, the cerebellum and the petrous bone. The facial and vestibulocochlear nerves cross it to reach the internal auditory canal.",
+   "path": "Vestibular schwannoma, meningioma and epidermoid cyst are the typical masses here. Bone artifact hides small ones on CT, so MRI is needed."
+  },
+  {
+   "k": "cpa_left",
+   "en": "Left cerebellopontine angle cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF between the pons, the cerebellum and the petrous bone. The facial and vestibulocochlear nerves cross it to reach the internal auditory canal.",
+   "path": "Vestibular schwannoma, meningioma and epidermoid cyst are the typical masses here. Bone artifact hides small ones on CT, so MRI is needed."
+  },
+  {
+   "k": "cpmed",
+   "en": "Premedullary cistern",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF in front of and beside the medulla. It contains the vertebral arteries and the lower cranial nerves.",
+   "path": "Look for blood here at the foramen magnum. An aneurysm of the posterior inferior cerebellar artery can bleed mainly into this space."
+  },
+  {
+   "k": "ihf",
+   "en": "Interhemispheric fissure",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "The midline cleft between the hemispheres. It contains the falx and the anterior cerebral arteries.",
+   "path": "Blood in its front part suggests rupture of an anterior communicating artery aneurysm. A dense layer along one side of the falx suggests a subdural hematoma."
+  },
+  {
+   "k": "csulc_right",
+   "en": "Right central sulcus",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Separates the precentral gyrus (motor) from the postcentral gyrus (sensory). On high axial slices it curves around the hand knob and usually does not reach the midline surface as a long cleft.",
+   "path": "Use it to state exactly where a cortical lesion lies. Blood in a single sulcus near the vertex may come from trauma, cortical vein thrombosis or amyloid angiopathy."
+  },
+  {
+   "k": "csulc_left",
+   "en": "Left central sulcus",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Separates the precentral gyrus (motor) from the postcentral gyrus (sensory). On high axial slices it curves around the hand knob and usually does not reach the midline surface as a long cleft.",
+   "path": "Use it to state exactly where a cortical lesion lies. Blood in a single sulcus near the vertex may come from trauma, cortical vein thrombosis or amyloid angiopathy."
+  },
+  {
+   "k": "sulci_right",
+   "en": "Right cortical sulci",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF over the surface of the hemisphere and between the gyri. Its width depends on age. The label shows only the spaces that are wide enough to be seen at 0.5 mm.",
+   "path": "Compare both sides: effaced sulci on one side suggest swelling or an isodense subdural hematoma. In this person the left posterior parietal sulcus is wide, which is a normal variant."
+  },
+  {
+   "k": "sulci_left",
+   "en": "Left cortical sulci",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "CSF over the surface of the hemisphere and between the gyri. Its width depends on age. The label shows only the spaces that are wide enough to be seen at 0.5 mm.",
+   "path": "Compare both sides: effaced sulci on one side suggest swelling or an isodense subdural hematoma. In this person the left posterior parietal sulcus is wide, which is a normal variant."
+  },
+  {
+   "k": "cmagna",
+   "en": "Cisterna magna",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 0–15 HU",
+   "tip": "Lies behind the medulla and below the cerebellum, just above the foramen magnum. Its size varies widely.",
+   "path": "A large cisterna magna is a common normal variant. It differs from an arachnoid cyst in that it does not compress the cerebellum. If it is effaced, look for tonsillar herniation."
+  },
+  {
+   "k": "caud_right",
+   "en": "Right caudate nucleus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "C-shaped nucleus along the lateral ventricle. Its head bulges into the lateral wall of the frontal horn, medial to the anterior limb of the internal capsule.",
+   "path": "Loss of its outline can be an early sign of infarction. Atrophy of the caudate head widens the frontal horns, as in Huntington disease."
+  },
+  {
+   "k": "caud_left",
+   "en": "Left caudate nucleus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "C-shaped nucleus along the lateral ventricle. Its head bulges into the lateral wall of the frontal horn, medial to the anterior limb of the internal capsule.",
+   "path": "Loss of its outline can be an early sign of infarction. Atrophy of the caudate head widens the frontal horns, as in Huntington disease."
+  },
+  {
+   "k": "put_right",
+   "en": "Right putamen",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The lateral part of the lentiform nucleus, between the external capsule and the globus pallidus. It is supplied mainly by the lenticulostriate branches of the middle cerebral artery.",
+   "path": "The putamen and the thalamus are the most common sites of hypertensive hemorrhage. A blurred lentiform nucleus is an early sign of middle cerebral artery infarction; use a narrow window."
+  },
+  {
+   "k": "put_left",
+   "en": "Left putamen",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The lateral part of the lentiform nucleus, between the external capsule and the globus pallidus. It is supplied mainly by the lenticulostriate branches of the middle cerebral artery.",
+   "path": "The putamen and the thalamus are the most common sites of hypertensive hemorrhage. A blurred lentiform nucleus is an early sign of middle cerebral artery infarction; use a narrow window."
+  },
+  {
+   "k": "pall_right",
+   "en": "Right globus pallidus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial part of the lentiform nucleus, between the putamen and the posterior limb of the internal capsule.",
+   "path": "Fine symmetric calcification is common with age. Symmetric low density suggests a hypoxic or toxic injury such as carbon monoxide poisoning."
+  },
+  {
+   "k": "pall_left",
+   "en": "Left globus pallidus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial part of the lentiform nucleus, between the putamen and the posterior limb of the internal capsule.",
+   "path": "Fine symmetric calcification is common with age. Symmetric low density suggests a hypoxic or toxic injury such as carbon monoxide poisoning."
+  },
+  {
+   "k": "thal_right",
+   "en": "Right thalamus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Oval gray matter beside the third ventricle, medial to the posterior limb of the internal capsule.",
+   "path": "A common site of hypertensive hemorrhage, which often breaks into the third ventricle. Low density in both thalami suggests top-of-basilar occlusion or deep venous thrombosis."
+  },
+  {
+   "k": "thal_left",
+   "en": "Left thalamus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Oval gray matter beside the third ventricle, medial to the posterior limb of the internal capsule.",
+   "path": "A common site of hypertensive hemorrhage, which often breaks into the third ventricle. Low density in both thalami suggests top-of-basilar occlusion or deep venous thrombosis."
+  },
+  {
+   "k": "accu_right",
+   "en": "Right nucleus accumbens",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Gray matter below the frontal horn, where the caudate head and the putamen join. Its border is not visible on CT; the label comes from the MRI of the same person.",
+   "path": "It lies in the territory of the recurrent artery of Heubner. A small low-density area here with an involved caudate head suggests an infarct of that artery."
+  },
+  {
+   "k": "accu_left",
+   "en": "Left nucleus accumbens",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Gray matter below the frontal horn, where the caudate head and the putamen join. Its border is not visible on CT; the label comes from the MRI of the same person.",
+   "path": "It lies in the territory of the recurrent artery of Heubner. A small low-density area here with an involved caudate head suggests an infarct of that artery."
+  },
+  {
+   "k": "vdc_right",
+   "en": "Right subthalamic region",
+   "sys": "Deep gray matter",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The tissue below the thalamus and above the midbrain. It includes the subthalamic nucleus, the hypothalamus and nearby tracts (called ventral diencephalon in MRI segmentation).",
+   "path": "A small hemorrhage or lacunar infarct in the subthalamic nucleus can cause hemiballism on the opposite side. CT does not separate the nuclei."
+  },
+  {
+   "k": "vdc_left",
+   "en": "Left subthalamic region",
+   "sys": "Deep gray matter",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The tissue below the thalamus and above the midbrain. It includes the subthalamic nucleus, the hypothalamus and nearby tracts (called ventral diencephalon in MRI segmentation).",
+   "path": "A small hemorrhage or lacunar infarct in the subthalamic nucleus can cause hemiballism on the opposite side. CT does not separate the nuclei."
+  },
+  {
+   "k": "icant_right",
+   "en": "Right internal capsule, anterior limb",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "White matter between the head of the caudate nucleus and the lentiform nucleus.",
+   "path": "A dark line here should be compared with the other side. Lacunar infarcts and perivascular spaces are both common in this region."
+  },
+  {
+   "k": "icant_left",
+   "en": "Left internal capsule, anterior limb",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "White matter between the head of the caudate nucleus and the lentiform nucleus.",
+   "path": "A dark line here should be compared with the other side. Lacunar infarcts and perivascular spaces are both common in this region."
+  },
+  {
+   "k": "icg_right",
+   "en": "Right internal capsule, genu",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The bend of the internal capsule, level with the foramen of Monro. It points medially. Corticobulbar fibers pass near it.",
+   "path": "A small infarct here can cause facial and tongue weakness or sudden change in behavior, with little weakness of the limbs."
+  },
+  {
+   "k": "icg_left",
+   "en": "Left internal capsule, genu",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The bend of the internal capsule, level with the foramen of Monro. It points medially. Corticobulbar fibers pass near it.",
+   "path": "A small infarct here can cause facial and tongue weakness or sudden change in behavior, with little weakness of the limbs."
+  },
+  {
+   "k": "icpost_right",
+   "en": "Right internal capsule, posterior limb",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "White matter between the thalamus and the lentiform nucleus. It carries the corticospinal tract.",
+   "path": "A lacunar infarct of a few millimeters here can cause pure motor hemiparesis. It is often invisible on early CT."
+  },
+  {
+   "k": "icpost_left",
+   "en": "Left internal capsule, posterior limb",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "White matter between the thalamus and the lentiform nucleus. It carries the corticospinal tract.",
+   "path": "A lacunar infarct of a few millimeters here can cause pure motor hemiparesis. It is often invisible on early CT."
+  },
+  {
+   "k": "excap_right",
+   "en": "Right external and extreme capsules",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "Two thin layers of white matter between the putamen and the insula. The external capsule lies medial to the claustrum and the extreme capsule lateral to it.",
+   "path": "Hypertensive putaminal hemorrhage often spreads along this layer. After such a hemorrhage is absorbed, a slit-like cavity may remain here."
+  },
+  {
+   "k": "excap_left",
+   "en": "Left external and extreme capsules",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "Two thin layers of white matter between the putamen and the insula. The external capsule lies medial to the claustrum and the extreme capsule lateral to it.",
+   "path": "Hypertensive putaminal hemorrhage often spreads along this layer. After such a hemorrhage is absorbed, a slit-like cavity may remain here."
+  },
+  {
+   "k": "cso_right",
+   "en": "Right centrum semiovale",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The large area of white matter above the level of the lateral ventricles.",
+   "path": "Patchy low density here in older people usually reflects small vessel disease. In young adults, think of demyelination and other causes."
+  },
+  {
+   "k": "cso_left",
+   "en": "Left centrum semiovale",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The large area of white matter above the level of the lateral ventricles.",
+   "path": "Patchy low density here in older people usually reflects small vessel disease. In young adults, think of demyelination and other causes."
+  },
+  {
+   "k": "cr_right",
+   "en": "Right corona radiata",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "White matter beside the body of the lateral ventricle, where fibers fan out from the internal capsule to the cortex. The front and back limits of the label are approximate.",
+   "path": "A typical site of lacunar infarcts. Low density around the ventricles may be small vessel disease or, with enlarged ventricles, movement of CSF into the tissue."
+  },
+  {
+   "k": "cr_left",
+   "en": "Left corona radiata",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "White matter beside the body of the lateral ventricle, where fibers fan out from the internal capsule to the cortex. The front and back limits of the label are approximate.",
+   "path": "A typical site of lacunar infarcts. Low density around the ventricles may be small vessel disease or, with enlarged ventricles, movement of CSF into the tissue."
+  },
+  {
+   "k": "wmf_right",
+   "en": "Right frontal lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The white matter of the frontal lobe, with the thin branches that run into each gyrus.",
+   "path": "Vasogenic edema spreads through white matter and spares the cortex, forming finger-like dark areas. It should prompt a search for a tumor or abscess."
+  },
+  {
+   "k": "wmf_left",
+   "en": "Left frontal lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The white matter of the frontal lobe, with the thin branches that run into each gyrus.",
+   "path": "Vasogenic edema spreads through white matter and spares the cortex, forming finger-like dark areas. It should prompt a search for a tumor or abscess."
+  },
+  {
+   "k": "wmp_right",
+   "en": "Right parietal lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The white matter of the parietal lobe below and beside the centrum semiovale, with the thin branches that run into each gyrus.",
+   "path": "Metastases and abscesses are often found at the border of gray and white matter. Edema out of proportion to a small lesion suggests a metastasis."
+  },
+  {
+   "k": "wmp_left",
+   "en": "Left parietal lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The white matter of the parietal lobe below and beside the centrum semiovale, with the thin branches that run into each gyrus.",
+   "path": "Metastases and abscesses are often found at the border of gray and white matter. Edema out of proportion to a small lesion suggests a metastasis."
+  },
+  {
+   "k": "wmt_right",
+   "en": "Right temporal lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The deep white matter around the temporal horn. It contains part of the optic radiation.",
+   "path": "Low density in the temporal lobe on one side, with fever or confusion, suggests herpes encephalitis. A temporal lobe abscess may come from middle ear infection."
+  },
+  {
+   "k": "wmt_left",
+   "en": "Left temporal lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The deep white matter around the temporal horn. It contains part of the optic radiation.",
+   "path": "Low density in the temporal lobe on one side, with fever or confusion, suggests herpes encephalitis. A temporal lobe abscess may come from middle ear infection."
+  },
+  {
+   "k": "wmo_right",
+   "en": "Right occipital lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The deep white matter around the occipital horn. It contains the end of the optic radiation.",
+   "path": "Symmetric low density here suggests posterior reversible encephalopathy syndrome, especially with high blood pressure, eclampsia or immunosuppressive drugs."
+  },
+  {
+   "k": "wmo_left",
+   "en": "Left occipital lobe white matter",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The deep white matter around the occipital horn. It contains the end of the optic radiation.",
+   "path": "Symmetric low density here suggests posterior reversible encephalopathy syndrome, especially with high blood pressure, eclampsia or immunosuppressive drugs."
+  },
+  {
+   "k": "septum",
+   "en": "Septum pellucidum and fornix",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The thin midline wall between the frontal horns, with the fornix along its lower edge.",
+   "path": "Midline shift is measured at the septum pellucidum at the level of the foramen of Monro. A CSF space between its two leaves (cavum septi pellucidi) is a normal variant."
+  },
+  {
+   "k": "cc",
+   "en": "Corpus callosum",
+   "sys": "White matter",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The large band of white matter that joins the hemispheres, above the lateral ventricles. The genu lies in front of the frontal horns and the splenium behind the third ventricle. The sagittal plane shows its whole length.",
+   "path": "A mass that crosses the corpus callosum suggests glioblastoma or lymphoma. Diffuse axonal injury often affects the splenium, but CT is insensitive to it."
+  },
+  {
+   "k": "hip_right",
+   "en": "Right hippocampus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies in the floor of the temporal horn, in the medial temporal lobe. The coronal plane shows it best.",
+   "path": "Atrophy widens the temporal horn and is seen in Alzheimer disease. Bone artifact limits CT here; MRI is needed for hippocampal sclerosis and early encephalitis."
+  },
+  {
+   "k": "hip_left",
+   "en": "Left hippocampus",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies in the floor of the temporal horn, in the medial temporal lobe. The coronal plane shows it best.",
+   "path": "Atrophy widens the temporal horn and is seen in Alzheimer disease. Bone artifact limits CT here; MRI is needed for hippocampal sclerosis and early encephalitis."
+  },
+  {
+   "k": "amy_right",
+   "en": "Right amygdala",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies in front of the hippocampus and the tip of the temporal horn, under the uncus. Its borders are not visible on CT; the label comes from the MRI of the same person.",
+   "path": "The uncus next to it is the first part to herniate over the edge of the tentorium. Low density in the medial temporal lobe suggests herpes encephalitis."
+  },
+  {
+   "k": "amy_left",
+   "en": "Left amygdala",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies in front of the hippocampus and the tip of the temporal horn, under the uncus. Its borders are not visible on CT; the label comes from the MRI of the same person.",
+   "path": "The uncus next to it is the first part to herniate over the edge of the tentorium. Low density in the medial temporal lobe suggests herpes encephalitis."
+  },
+  {
+   "k": "plex_right",
+   "en": "Right choroid plexus",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 30–50 HU; calcified parts above 100 HU",
+   "tip": "Produces CSF. On CT the largest part, the glomus, is seen in the atrium of the lateral ventricle.",
+   "path": "Calcification is common and usually physiological; it is less common in children. Do not mistake it for hemorrhage: blood settles in the lowest part of the ventricle."
+  },
+  {
+   "k": "plex_left",
+   "en": "Left choroid plexus",
+   "sys": "Ventricles & cisterns",
+   "hu": "About 30–50 HU; calcified parts above 100 HU",
+   "tip": "Produces CSF. On CT the largest part, the glomus, is seen in the atrium of the lateral ventricle.",
+   "path": "Calcification is common and usually physiological; it is less common in children. Do not mistake it for hemorrhage: blood settles in the lowest part of the ventricle."
+  },
+  {
+   "k": "pineal",
+   "en": "Pineal gland",
+   "sys": "Deep gray matter",
+   "hu": "Often calcified, above 100 HU",
+   "tip": "A small midline gland behind the third ventricle and above the quadrigeminal plate.",
+   "path": "Calcification is physiological and very common in adults. Its displacement from the midline indicates mass effect. Suspect a pineal tumor if the calcified area is larger than about 1 cm."
+  },
+  {
+   "k": "sfg_right",
+   "en": "Right superior frontal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Runs along the upper and medial edge of the frontal lobe, beside the interhemispheric fissure. Its back part on the medial surface contains the supplementary motor area.",
+   "path": "Supplied mainly by the anterior cerebral artery on its medial side. Check it for parasagittal meningioma and for small hemorrhage near the vertex."
+  },
+  {
+   "k": "sfg_left",
+   "en": "Left superior frontal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Runs along the upper and medial edge of the frontal lobe, beside the interhemispheric fissure. Its back part on the medial surface contains the supplementary motor area.",
+   "path": "Supplied mainly by the anterior cerebral artery on its medial side. Check it for parasagittal meningioma and for small hemorrhage near the vertex."
+  },
+  {
+   "k": "mfg_right",
+   "en": "Right middle frontal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies between the superior and inferior frontal sulci, on the lateral surface of the frontal lobe.",
+   "path": "The cortex between the anterior and middle cerebral artery territories lies near the superior frontal sulcus, so watershed infarcts often involve this gyrus."
+  },
+  {
+   "k": "mfg_left",
+   "en": "Left middle frontal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies between the superior and inferior frontal sulci, on the lateral surface of the frontal lobe.",
+   "path": "The cortex between the anterior and middle cerebral artery territories lies near the superior frontal sulcus, so watershed infarcts often involve this gyrus."
+  },
+  {
+   "k": "ifgo_right",
+   "en": "Right inferior frontal gyrus, opercular part",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The part just in front of the precentral gyrus, above the sylvian fissure. In the dominant hemisphere it is part of the Broca area.",
+   "path": "A cortical infarct here in the dominant hemisphere causes non-fluent aphasia. It is supplied by the superior division of the middle cerebral artery."
+  },
+  {
+   "k": "ifgo_left",
+   "en": "Left inferior frontal gyrus, opercular part",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The part just in front of the precentral gyrus, above the sylvian fissure. In the dominant hemisphere it is part of the Broca area.",
+   "path": "A cortical infarct here in the dominant hemisphere causes non-fluent aphasia. It is supplied by the superior division of the middle cerebral artery."
+  },
+  {
+   "k": "ifgt_right",
+   "en": "Right inferior frontal gyrus, triangular part",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The middle, wedge-shaped part of the inferior frontal gyrus. In the dominant hemisphere it forms the Broca area together with the opercular part.",
+   "path": "Compare the gray–white border and the nearby sylvian fissure on both sides when the patient has aphasia."
+  },
+  {
+   "k": "ifgt_left",
+   "en": "Left inferior frontal gyrus, triangular part",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The middle, wedge-shaped part of the inferior frontal gyrus. In the dominant hemisphere it forms the Broca area together with the opercular part.",
+   "path": "Compare the gray–white border and the nearby sylvian fissure on both sides when the patient has aphasia."
+  },
+  {
+   "k": "ifgr_right",
+   "en": "Right inferior frontal gyrus, orbital part",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The lowest and most anterior part of the inferior frontal gyrus, above the lateral orbital roof.",
+   "path": "Contusions of the inferior frontal lobe often involve this area. Coronal images separate it from the orbital roof."
+  },
+  {
+   "k": "ifgr_left",
+   "en": "Left inferior frontal gyrus, orbital part",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The lowest and most anterior part of the inferior frontal gyrus, above the lateral orbital roof.",
+   "path": "Contusions of the inferior frontal lobe often involve this area. Coronal images separate it from the orbital roof."
+  },
+  {
+   "k": "orbg_right",
+   "en": "Right orbital gyri",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The gyri that rest on the orbital roof, lateral to the gyrus rectus.",
+   "path": "The most common site of frontal contusion. Partial volume with the bone hides small ones on axial slices, so use the coronal plane."
+  },
+  {
+   "k": "orbg_left",
+   "en": "Left orbital gyri",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The gyri that rest on the orbital roof, lateral to the gyrus rectus.",
+   "path": "The most common site of frontal contusion. Partial volume with the bone hides small ones on axial slices, so use the coronal plane."
+  },
+  {
+   "k": "rectus_right",
+   "en": "Right gyrus rectus and medial orbital gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The most medial gyri on the lower surface of the frontal lobe. The olfactory bulb and tract lie below them.",
+   "path": "A hematoma in the gyrus rectus together with subarachnoid blood suggests a ruptured anterior communicating artery aneurysm."
+  },
+  {
+   "k": "rectus_left",
+   "en": "Left gyrus rectus and medial orbital gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The most medial gyri on the lower surface of the frontal lobe. The olfactory bulb and tract lie below them.",
+   "path": "A hematoma in the gyrus rectus together with subarachnoid blood suggests a ruptured anterior communicating artery aneurysm."
+  },
+  {
+   "k": "acg_right",
+   "en": "Right anterior cingulate gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Curves around the genu and the front half of the corpus callosum on the medial surface.",
+   "path": "In subfalcine herniation this gyrus moves under the free edge of the falx. The pericallosal artery can be compressed, causing an infarct."
+  },
+  {
+   "k": "acg_left",
+   "en": "Left anterior cingulate gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Curves around the genu and the front half of the corpus callosum on the medial surface.",
+   "path": "In subfalcine herniation this gyrus moves under the free edge of the falx. The pericallosal artery can be compressed, causing an infarct."
+  },
+  {
+   "k": "paracentral_right",
+   "en": "Right paracentral lobule",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial end of the precentral and postcentral gyri. It controls movement and sensation of the opposite leg.",
+   "path": "An infarct of the anterior cerebral artery here causes weakness mainly of the leg. A parasagittal meningioma can cause the same signs slowly."
+  },
+  {
+   "k": "paracentral_left",
+   "en": "Left paracentral lobule",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial end of the precentral and postcentral gyri. It controls movement and sensation of the opposite leg.",
+   "path": "An infarct of the anterior cerebral artery here causes weakness mainly of the leg. A parasagittal meningioma can cause the same signs slowly."
+  },
+  {
+   "k": "spl_right",
+   "en": "Right superior parietal lobule",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The upper part of the parietal lobe behind the postcentral gyrus, above the intraparietal sulcus.",
+   "path": "It lies at the border of the anterior, middle and posterior cerebral artery territories. Look for watershed infarcts here after severe low blood pressure."
+  },
+  {
+   "k": "spl_left",
+   "en": "Left superior parietal lobule",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The upper part of the parietal lobe behind the postcentral gyrus, above the intraparietal sulcus.",
+   "path": "It lies at the border of the anterior, middle and posterior cerebral artery territories. Look for watershed infarcts here after severe low blood pressure."
+  },
+  {
+   "k": "smg_right",
+   "en": "Right supramarginal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Curves around the back end of the sylvian fissure. It is the front part of the inferior parietal lobule.",
+   "path": "An infarct here in the dominant hemisphere can cause aphasia with poor repetition."
+  },
+  {
+   "k": "smg_left",
+   "en": "Left supramarginal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Curves around the back end of the sylvian fissure. It is the front part of the inferior parietal lobule.",
+   "path": "An infarct here in the dominant hemisphere can cause aphasia with poor repetition."
+  },
+  {
+   "k": "ang_right",
+   "en": "Right angular gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The back part of the inferior parietal lobule. It curves around the end of the superior temporal sulcus. The label (inferior parietal parcel of the DKT atlas) also includes nearby cortex.",
+   "path": "A lesion here in the dominant hemisphere can cause difficulty with reading, writing and calculation (Gerstmann syndrome)."
+  },
+  {
+   "k": "ang_left",
+   "en": "Left angular gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The back part of the inferior parietal lobule. It curves around the end of the superior temporal sulcus. The label (inferior parietal parcel of the DKT atlas) also includes nearby cortex.",
+   "path": "A lesion here in the dominant hemisphere can cause difficulty with reading, writing and calculation (Gerstmann syndrome)."
+  },
+  {
+   "k": "precuneus_right",
+   "en": "Right precuneus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial surface of the parietal lobe, between the paracentral lobule and the parieto-occipital sulcus.",
+   "path": "Early loss of volume here is typical of posterior cortical atrophy and some forms of Alzheimer disease."
+  },
+  {
+   "k": "precuneus_left",
+   "en": "Left precuneus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial surface of the parietal lobe, between the paracentral lobule and the parieto-occipital sulcus.",
+   "path": "Early loss of volume here is typical of posterior cortical atrophy and some forms of Alzheimer disease."
+  },
+  {
+   "k": "pcg_right",
+   "en": "Right posterior cingulate gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The back half of the cingulate gyrus, above and behind the splenium. The label includes the isthmus.",
+   "path": "Volume loss here widens the sulci around it and is a feature of Alzheimer disease. The sagittal plane shows it best."
+  },
+  {
+   "k": "pcg_left",
+   "en": "Left posterior cingulate gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The back half of the cingulate gyrus, above and behind the splenium. The label includes the isthmus.",
+   "path": "Volume loss here widens the sulci around it and is a feature of Alzheimer disease. The sagittal plane shows it best."
+  },
+  {
+   "k": "stg_right",
+   "en": "Right superior temporal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The highest gyrus on the lateral surface of the temporal lobe, just below the sylvian fissure. Its back part in the dominant hemisphere belongs to the Wernicke area.",
+   "path": "An infarct of the inferior division of the middle cerebral artery here in the dominant hemisphere causes fluent aphasia without weakness, so it is easily mistaken for confusion."
+  },
+  {
+   "k": "stg_left",
+   "en": "Left superior temporal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The highest gyrus on the lateral surface of the temporal lobe, just below the sylvian fissure. Its back part in the dominant hemisphere belongs to the Wernicke area.",
+   "path": "An infarct of the inferior division of the middle cerebral artery here in the dominant hemisphere causes fluent aphasia without weakness, so it is easily mistaken for confusion."
+  },
+  {
+   "k": "heschl_right",
+   "en": "Right transverse temporal gyrus (Heschl)",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "A short gyrus on the upper surface of the temporal lobe, hidden in the sylvian fissure. It holds the primary auditory cortex.",
+   "path": "The coronal and sagittal planes show it best. It is also a landmark for the back part of the insula."
+  },
+  {
+   "k": "heschl_left",
+   "en": "Left transverse temporal gyrus (Heschl)",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "A short gyrus on the upper surface of the temporal lobe, hidden in the sylvian fissure. It holds the primary auditory cortex.",
+   "path": "The coronal and sagittal planes show it best. It is also a landmark for the back part of the insula."
+  },
+  {
+   "k": "mtg_right",
+   "en": "Right middle temporal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies between the superior and inferior temporal sulci on the lateral surface.",
+   "path": "Contusions of the lateral temporal lobe are often opposite the side of the blow. Check for a thin subdural hematoma next to it."
+  },
+  {
+   "k": "mtg_left",
+   "en": "Left middle temporal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Lies between the superior and inferior temporal sulci on the lateral surface.",
+   "path": "Contusions of the lateral temporal lobe are often opposite the side of the blow. Check for a thin subdural hematoma next to it."
+  },
+  {
+   "k": "itg_right",
+   "en": "Right inferior temporal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Forms the lower lateral edge of the temporal lobe, on the floor of the middle cranial fossa.",
+   "path": "Partial volume with the petrous bone can look like hemorrhage. Confirm on coronal images."
+  },
+  {
+   "k": "itg_left",
+   "en": "Left inferior temporal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Forms the lower lateral edge of the temporal lobe, on the floor of the middle cranial fossa.",
+   "path": "Partial volume with the petrous bone can look like hemorrhage. Confirm on coronal images."
+  },
+  {
+   "k": "fusi_right",
+   "en": "Right fusiform gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "On the lower surface of the temporal and occipital lobes, between the inferior temporal gyrus and the parahippocampal or lingual gyrus.",
+   "path": "Supplied by the posterior cerebral artery. Damage on both sides, or on the right alone, can cause inability to recognize faces."
+  },
+  {
+   "k": "fusi_left",
+   "en": "Left fusiform gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "On the lower surface of the temporal and occipital lobes, between the inferior temporal gyrus and the parahippocampal or lingual gyrus.",
+   "path": "Supplied by the posterior cerebral artery. Damage on both sides, or on the right alone, can cause inability to recognize faces."
+  },
+  {
+   "k": "phg_right",
+   "en": "Right parahippocampal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The most medial gyrus of the temporal lobe, below the hippocampus. The label includes the entorhinal cortex; the uncus is at its front end.",
+   "path": "This is the part that herniates over the tentorial edge. Atrophy here is an early finding in Alzheimer disease."
+  },
+  {
+   "k": "phg_left",
+   "en": "Left parahippocampal gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The most medial gyrus of the temporal lobe, below the hippocampus. The label includes the entorhinal cortex; the uncus is at its front end.",
+   "path": "This is the part that herniates over the tentorial edge. Atrophy here is an early finding in Alzheimer disease."
+  },
+  {
+   "k": "locc_right",
+   "en": "Right lateral occipital gyri",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The gyri on the lateral surface of the occipital lobe.",
+   "path": "Next to the transverse sinus and torcular: an infarct or hemorrhage here that crosses arterial territories suggests venous sinus thrombosis."
+  },
+  {
+   "k": "locc_left",
+   "en": "Left lateral occipital gyri",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The gyri on the lateral surface of the occipital lobe.",
+   "path": "Next to the transverse sinus and torcular: an infarct or hemorrhage here that crosses arterial territories suggests venous sinus thrombosis."
+  },
+  {
+   "k": "cuneus_right",
+   "en": "Right cuneus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The wedge of medial occipital cortex between the parieto-occipital and calcarine sulci. It receives the lower visual field.",
+   "path": "A lesion here causes loss of the lower quadrant of the opposite visual field."
+  },
+  {
+   "k": "cuneus_left",
+   "en": "Left cuneus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The wedge of medial occipital cortex between the parieto-occipital and calcarine sulci. It receives the lower visual field.",
+   "path": "A lesion here causes loss of the lower quadrant of the opposite visual field."
+  },
+  {
+   "k": "lingual_right",
+   "en": "Right lingual gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial occipital gyrus below the calcarine sulcus, above the tentorium. It receives the upper visual field.",
+   "path": "A lesion here causes loss of the upper quadrant of the opposite visual field. The sagittal and coronal planes separate it from the cuneus."
+  },
+  {
+   "k": "lingual_left",
+   "en": "Left lingual gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The medial occipital gyrus below the calcarine sulcus, above the tentorium. It receives the upper visual field.",
+   "path": "A lesion here causes loss of the upper quadrant of the opposite visual field. The sagittal and coronal planes separate it from the cuneus."
+  },
+  {
+   "k": "calc_right",
+   "en": "Right pericalcarine cortex",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The cortex along the calcarine sulcus. It is the primary visual cortex.",
+   "path": "An infarct of the posterior cerebral artery here causes loss of the opposite half of the visual field, often with sparing of the center."
+  },
+  {
+   "k": "calc_left",
+   "en": "Left pericalcarine cortex",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The cortex along the calcarine sulcus. It is the primary visual cortex.",
+   "path": "An infarct of the posterior cerebral artery here causes loss of the opposite half of the visual field, often with sparing of the center."
+  },
+  {
+   "k": "precentral_right",
+   "en": "Right precentral gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The primary motor cortex, just in front of the central sulcus. On high axial slices, look for the hand knob, a rounded bulge shaped like an inverted omega.",
+   "path": "A small cortical infarct of the hand knob can cause isolated hand weakness that looks like a peripheral nerve palsy."
+  },
+  {
+   "k": "precentral_left",
+   "en": "Left precentral gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The primary motor cortex, just in front of the central sulcus. On high axial slices, look for the hand knob, a rounded bulge shaped like an inverted omega.",
+   "path": "A small cortical infarct of the hand knob can cause isolated hand weakness that looks like a peripheral nerve palsy."
+  },
+  {
+   "k": "postcentral_right",
+   "en": "Right postcentral gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The primary sensory cortex, just behind the central sulcus. It is thinner from front to back than the precentral gyrus.",
+   "path": "To find the central sulcus, follow the superior frontal sulcus back to the precentral sulcus; the next sulcus behind is the central sulcus."
+  },
+  {
+   "k": "postcentral_left",
+   "en": "Left postcentral gyrus",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "The primary sensory cortex, just behind the central sulcus. It is thinner from front to back than the precentral gyrus.",
+   "path": "To find the central sulcus, follow the superior frontal sulcus back to the precentral sulcus; the next sulcus behind is the central sulcus."
+  },
+  {
+   "k": "insula_right",
+   "en": "Right insula",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Cortex in the depth of the sylvian fissure, lateral to the external capsule and putamen. The thin gray stripe is called the insular ribbon.",
+   "path": "Loss of the insular ribbon is one of the earliest signs of middle cerebral artery infarction. Compare both sides with a narrow window (width about 40 HU)."
+  },
+  {
+   "k": "insula_left",
+   "en": "Left insula",
+   "sys": "Cerebral cortex (gray matter)",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "Cortex in the depth of the sylvian fissure, lateral to the external capsule and putamen. The thin gray stripe is called the insular ribbon.",
+   "path": "Loss of the insular ribbon is one of the earliest signs of middle cerebral artery infarction. Compare both sides with a narrow window (width about 40 HU)."
+  },
+  {
+   "k": "mid",
+   "en": "Midbrain tegmentum",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The middle layer of the midbrain, between the cerebral peduncles in front and the aqueduct and colliculi behind. It contains the nuclei of the third and fourth cranial nerves.",
+   "path": "In uncal herniation it is compressed and rotated. Small hemorrhages in the midbrain and pons after herniation are called Duret hemorrhages."
+  },
+  {
+   "k": "ped_right",
+   "en": "Right cerebral peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The front part of the midbrain. It carries the corticospinal tract from the internal capsule to the pons.",
+   "path": "In uncal herniation the opposite peduncle can be pressed against the tentorium, causing weakness on the same side as the mass. A small peduncle on one side suggests an old hemispheric infarct."
+  },
+  {
+   "k": "ped_left",
+   "en": "Left cerebral peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The front part of the midbrain. It carries the corticospinal tract from the internal capsule to the pons.",
+   "path": "In uncal herniation the opposite peduncle can be pressed against the tentorium, causing weakness on the same side as the mass. A small peduncle on one side suggests an old hemispheric infarct."
+  },
+  {
+   "k": "sn_right",
+   "en": "Right substantia nigra",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not visible on CT or on this MRI; the label shows the expected position only",
+   "tip": "A dark band on special MRI sequences, between the cerebral peduncle in front and the midbrain tegmentum behind. The label is an estimate from the shape of the midbrain.",
+   "path": "Loss of its dopamine cells causes Parkinson disease. CT does not show this; it is done only to exclude other causes."
+  },
+  {
+   "k": "sn_left",
+   "en": "Left substantia nigra",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not visible on CT or on this MRI; the label shows the expected position only",
+   "tip": "A dark band on special MRI sequences, between the cerebral peduncle in front and the midbrain tegmentum behind. The label is an estimate from the shape of the midbrain.",
+   "path": "Loss of its dopamine cells causes Parkinson disease. CT does not show this; it is done only to exclude other causes."
+  },
+  {
+   "k": "rn_right",
+   "en": "Right red nucleus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not visible on CT or on this MRI; the label shows the expected position only",
+   "tip": "A round nucleus in the upper midbrain tegmentum, behind the substantia nigra and beside the midline. The label is an estimate from the shape of the midbrain.",
+   "path": "A small infarct here can cause a third nerve palsy on the same side with tremor or ataxia on the other side."
+  },
+  {
+   "k": "rn_left",
+   "en": "Left red nucleus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not visible on CT or on this MRI; the label shows the expected position only",
+   "tip": "A round nucleus in the upper midbrain tegmentum, behind the substantia nigra and beside the midline. The label is an estimate from the shape of the midbrain.",
+   "path": "A small infarct here can cause a third nerve palsy on the same side with tremor or ataxia on the other side."
+  },
+  {
+   "k": "tectum",
+   "en": "Quadrigeminal plate",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The back of the midbrain, behind the aqueduct, with the superior and inferior colliculi. It borders the quadrigeminal cistern.",
+   "path": "A tectal glioma is small, often isodense, and may show only as hydrocephalus with a normal fourth ventricle. A pineal mass can compress the plate and limit upward gaze."
+  },
+  {
+   "k": "colls_right",
+   "en": "Right superior colliculus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The upper of the two rounded bumps on each side of the quadrigeminal plate. It helps to direct the eyes. The dark cistern behind it outlines it.",
+   "path": "Pressure on this area, for example from a pineal mass or hydrocephalus, causes loss of upward gaze (Parinaud syndrome)."
+  },
+  {
+   "k": "colls_left",
+   "en": "Left superior colliculus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The upper of the two rounded bumps on each side of the quadrigeminal plate. It helps to direct the eyes. The dark cistern behind it outlines it.",
+   "path": "Pressure on this area, for example from a pineal mass or hydrocephalus, causes loss of upward gaze (Parinaud syndrome)."
+  },
+  {
+   "k": "colli_right",
+   "en": "Right inferior colliculus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The lower bump on each side of the quadrigeminal plate, a relay of the hearing pathway. The trochlear nerve leaves the brainstem just below it.",
+   "path": "A lesion on one side rarely causes deafness, because the hearing pathway crosses at several levels."
+  },
+  {
+   "k": "colli_left",
+   "en": "Left inferior colliculus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The lower bump on each side of the quadrigeminal plate, a relay of the hearing pathway. The trochlear nerve leaves the brainstem just below it.",
+   "path": "A lesion on one side rarely causes deafness, because the hearing pathway crosses at several levels."
+  },
+  {
+   "k": "aqueduct",
+   "en": "Cerebral aqueduct",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 0–15 HU",
+   "tip": "The narrow channel through the midbrain that joins the third and fourth ventricles. On CT it is a dark dot of 1–2 mm in front of the quadrigeminal plate.",
+   "path": "If the lateral and third ventricles are large and the fourth is normal, suspect obstruction here."
+  },
+  {
+   "k": "pons",
+   "en": "Pons, basilar part",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The large front part of the pons, behind the prepontine cistern. It carries the corticospinal tracts and the crossing fibers to the middle cerebellar peduncles.",
+   "path": "Horizontal dark streaks between the petrous bones are beam hardening, not infarction. The pons is a typical site of hypertensive hemorrhage. A dense basilar artery in front of it suggests thrombosis."
+  },
+  {
+   "k": "ponst",
+   "en": "Pontine tegmentum",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The thin back part of the pons, in front of the fourth ventricle. It contains the nuclei of the fifth to eighth cranial nerves. CT does not show its front border, so the label border is an estimate.",
+   "path": "Infarcts and hemorrhages here cause cranial nerve palsies on one side with weakness on the other. Bone artifact hides many small lesions on CT."
+  },
+  {
+   "k": "cn5_right",
+   "en": "Right trigeminal nerve, cisternal part",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Leaves the side of the mid pons and runs forward over the tip of the petrous bone into Meckel cave.",
+   "path": "MRI is needed to look for a vessel that presses on the nerve root in trigeminal neuralgia."
+  },
+  {
+   "k": "cn5_left",
+   "en": "Left trigeminal nerve, cisternal part",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Leaves the side of the mid pons and runs forward over the tip of the petrous bone into Meckel cave.",
+   "path": "MRI is needed to look for a vessel that presses on the nerve root in trigeminal neuralgia."
+  },
+  {
+   "k": "cn78_right",
+   "en": "Right facial and vestibulocochlear nerves",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Run together from the lower edge of the pons through the cerebellopontine angle cistern to the internal auditory canal.",
+   "path": "Vestibular schwannoma grows from the eighth nerve. On CT it may show only as a wide internal auditory canal."
+  },
+  {
+   "k": "cn78_left",
+   "en": "Left facial and vestibulocochlear nerves",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Run together from the lower edge of the pons through the cerebellopontine angle cistern to the internal auditory canal.",
+   "path": "Vestibular schwannoma grows from the eighth nerve. On CT it may show only as a wide internal auditory canal."
+  },
+  {
+   "k": "med",
+   "en": "Medulla oblongata, central part",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "The lowest part of the brainstem. It continues as the spinal cord at the foramen magnum.",
+   "path": "CT shows it poorly. If the CSF around it is effaced at the foramen magnum, consider tonsillar herniation. Lateral medullary infarction needs MRI."
+  },
+  {
+   "k": "pyr_right",
+   "en": "Right pyramid of the medulla",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "A ridge on the front of the medulla beside the midline. It carries the corticospinal tract, which crosses at its lower end. Only its front surface is visible; the back border is an estimate.",
+   "path": "An infarct here weakens the arm and leg of the opposite side and spares the face."
+  },
+  {
+   "k": "pyr_left",
+   "en": "Left pyramid of the medulla",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "A ridge on the front of the medulla beside the midline. It carries the corticospinal tract, which crosses at its lower end. Only its front surface is visible; the back border is an estimate.",
+   "path": "An infarct here weakens the arm and leg of the opposite side and spares the face."
+  },
+  {
+   "k": "olive_right",
+   "en": "Right olive",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "An oval bulge on the side of the upper medulla, lateral to the pyramid. It contains the inferior olivary nucleus. The label border is an estimate.",
+   "path": "The hypoglossal nerve leaves the medulla in the groove between pyramid and olive. The ninth and tenth nerves leave behind the olive."
+  },
+  {
+   "k": "olive_left",
+   "en": "Left olive",
+   "sys": "Brainstem & cerebellum",
+   "hu": "About 30–40 HU",
+   "tip": "An oval bulge on the side of the upper medulla, lateral to the pyramid. It contains the inferior olivary nucleus. The label border is an estimate.",
+   "path": "The hypoglossal nerve leaves the medulla in the groove between pyramid and olive. The ninth and tenth nerves leave behind the olive."
+  },
+  {
+   "k": "mcp_right",
+   "en": "Right middle cerebellar peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The thick bundle of white matter between the pons and the cerebellar hemisphere, beside the fourth ventricle.",
+   "path": "A typical site of demyelination and of infarcts of the anterior inferior cerebellar artery. Artifact from the petrous bone is strongest here."
+  },
+  {
+   "k": "mcp_left",
+   "en": "Left middle cerebellar peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The thick bundle of white matter between the pons and the cerebellar hemisphere, beside the fourth ventricle.",
+   "path": "A typical site of demyelination and of infarcts of the anterior inferior cerebellar artery. Artifact from the petrous bone is strongest here."
+  },
+  {
+   "k": "scp_right",
+   "en": "Right superior cerebellar peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "A narrow bundle beside the upper fourth ventricle that carries most output of the cerebellum to the midbrain, where it crosses. The ventricle marks its inner side; the outer border is an estimate.",
+   "path": "Its thinning on MRI supports progressive supranuclear palsy. CT rarely shows this."
+  },
+  {
+   "k": "scp_left",
+   "en": "Left superior cerebellar peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "A narrow bundle beside the upper fourth ventricle that carries most output of the cerebellum to the midbrain, where it crosses. The ventricle marks its inner side; the outer border is an estimate.",
+   "path": "Its thinning on MRI supports progressive supranuclear palsy. CT rarely shows this."
+  },
+  {
+   "k": "icp_right",
+   "en": "Right inferior cerebellar peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The bundle at the back and side of the upper medulla that leads to the cerebellum. The label border is an estimate.",
+   "path": "It is often involved in an infarct of the lateral medulla (Wallenberg syndrome), which CT usually misses."
+  },
+  {
+   "k": "icp_left",
+   "en": "Left inferior cerebellar peduncle",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The bundle at the back and side of the upper medulla that leads to the cerebellum. The label border is an estimate.",
+   "path": "It is often involved in an infarct of the lateral medulla (Wallenberg syndrome), which CT usually misses."
+  },
+  {
+   "k": "cbl_right",
+   "en": "Right cerebellar hemisphere",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "Lies below the tentorium, behind the brainstem. Fine folia make its cortex look denser than the cerebral white matter.",
+   "path": "Early infarcts are easily missed because of bone artifact. A swollen cerebellar infarct or hemorrhage can block the fourth ventricle and cause hydrocephalus."
+  },
+  {
+   "k": "cbl_left",
+   "en": "Left cerebellar hemisphere",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "Lies below the tentorium, behind the brainstem. Fine folia make its cortex look denser than the cerebral white matter.",
+   "path": "Early infarcts are easily missed because of bone artifact. A swollen cerebellar infarct or hemorrhage can block the fourth ventricle and cause hydrocephalus."
+  },
+  {
+   "k": "cbant_right",
+   "en": "Right cerebellar anterior lobe",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The upper part of the cerebellum in front of the primary fissure (lobules I–V), just below the tentorium.",
+   "path": "Supplied by the superior cerebellar artery. Atrophy here and in the upper vermis is typical of chronic alcohol use."
+  },
+  {
+   "k": "cbant_left",
+   "en": "Left cerebellar anterior lobe",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The upper part of the cerebellum in front of the primary fissure (lobules I–V), just below the tentorium.",
+   "path": "Supplied by the superior cerebellar artery. Atrophy here and in the upper vermis is typical of chronic alcohol use."
+  },
+  {
+   "k": "tonsil_right",
+   "en": "Right cerebellar tonsil",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The rounded lower medial part of the cerebellum (lobule IX), behind the medulla and just above the foramen magnum.",
+   "path": "Check its lower edge on sagittal images. In raised posterior fossa pressure it moves through the foramen magnum; in Chiari I malformation it lies more than about 5 mm below it."
+  },
+  {
+   "k": "tonsil_left",
+   "en": "Left cerebellar tonsil",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The rounded lower medial part of the cerebellum (lobule IX), behind the medulla and just above the foramen magnum.",
+   "path": "Check its lower edge on sagittal images. In raised posterior fossa pressure it moves through the foramen magnum; in Chiari I malformation it lies more than about 5 mm below it."
+  },
+  {
+   "k": "floc_right",
+   "en": "Right flocculus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "A small lobule beside the pons and medulla, below the middle cerebellar peduncle, facing the cerebellopontine angle.",
+   "path": "It can look like a mass in the cerebellopontine angle. It is symmetric and has the same density as the cerebellum."
+  },
+  {
+   "k": "floc_left",
+   "en": "Left flocculus",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "A small lobule beside the pons and medulla, below the middle cerebellar peduncle, facing the cerebellopontine angle.",
+   "path": "It can look like a mass in the cerebellopontine angle. It is symmetric and has the same density as the cerebellum."
+  },
+  {
+   "k": "cbwm_right",
+   "en": "Right cerebellar white matter",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The deep white matter of the cerebellar hemisphere. The dentate nucleus lies in it but is not visible on normal CT unless it is calcified.",
+   "path": "Hypertensive cerebellar hemorrhage usually starts near the dentate nucleus. Symmetric calcification of the dentate nuclei may be age related or due to abnormal calcium metabolism."
+  },
+  {
+   "k": "cbwm_left",
+   "en": "Left cerebellar white matter",
+   "sys": "Brainstem & cerebellum",
+   "hu": "White matter, about 25–35 HU, slightly lower than gray matter",
+   "tip": "The deep white matter of the cerebellar hemisphere. The dentate nucleus lies in it but is not visible on normal CT unless it is calcified.",
+   "path": "Hypertensive cerebellar hemorrhage usually starts near the dentate nucleus. Symmetric calcification of the dentate nuclei may be age related or due to abnormal calcium metabolism."
+  },
+  {
+   "k": "verm",
+   "en": "Cerebellar vermis",
+   "sys": "Brainstem & cerebellum",
+   "hu": "Cortex about 30–40 HU, white matter about 25–35 HU",
+   "tip": "The midline part of the cerebellum between the hemispheres, behind the fourth ventricle.",
+   "path": "In children, a midline mass here is typical of medulloblastoma. Its upper part atrophies with chronic alcohol use."
+  },
+  {
+   "k": "icap_right",
+   "en": "Right internal carotid artery, petrous part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs up, then forward and medially through the carotid canal of the petrous bone. In the bone window the canal is easy to follow.",
+   "path": "A fracture through the carotid canal needs CT angiography to look for dissection. Do not mistake the canal for a fracture or a mass."
+  },
+  {
+   "k": "icap_left",
+   "en": "Left internal carotid artery, petrous part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs up, then forward and medially through the carotid canal of the petrous bone. In the bone window the canal is easy to follow.",
+   "path": "A fracture through the carotid canal needs CT angiography to look for dissection. Do not mistake the canal for a fracture or a mass."
+  },
+  {
+   "k": "icac_right",
+   "en": "Right internal carotid artery, cavernous part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The part beside the sella, inside the cavernous sinus. It runs up and then forward along the side of the sphenoid sinus.",
+   "path": "Calcified walls are common with age and can hide or imitate an aneurysm. Aneurysms here press on the nerves to the eye muscles."
+  },
+  {
+   "k": "icac_left",
+   "en": "Left internal carotid artery, cavernous part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The part beside the sella, inside the cavernous sinus. It runs up and then forward along the side of the sphenoid sinus.",
+   "path": "Calcified walls are common with age and can hide or imitate an aneurysm. Aneurysms here press on the nerves to the eye muscles."
+  },
+  {
+   "k": "icag_right",
+   "en": "Right internal carotid artery, anterior bend",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The front knee of the carotid siphon. The artery turns up and back here, medial to the anterior clinoid process, and leaves the cavernous sinus.",
+   "path": "Calcified plaque is very common at this bend. An aneurysm here can wear away the anterior clinoid process."
+  },
+  {
+   "k": "icag_left",
+   "en": "Left internal carotid artery, anterior bend",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The front knee of the carotid siphon. The artery turns up and back here, medial to the anterior clinoid process, and leaves the cavernous sinus.",
+   "path": "Calcified plaque is very common at this bend. An aneurysm here can wear away the anterior clinoid process."
+  },
+  {
+   "k": "icas_right",
+   "en": "Right internal carotid artery, supraclinoid part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The last part, above the anterior clinoid process, up to the division into the anterior and middle cerebral arteries. The ophthalmic and posterior communicating arteries start here or just below.",
+   "path": "A dense end of the carotid artery suggests thrombus at the division (carotid T occlusion). The origin of the posterior communicating artery is a common site of aneurysm."
+  },
+  {
+   "k": "icas_left",
+   "en": "Left internal carotid artery, supraclinoid part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The last part, above the anterior clinoid process, up to the division into the anterior and middle cerebral arteries. The ophthalmic and posterior communicating arteries start here or just below.",
+   "path": "A dense end of the carotid artery suggests thrombus at the division (carotid T occlusion). The origin of the posterior communicating artery is a common site of aneurysm."
+  },
+  {
+   "k": "pcom_right",
+   "en": "Right posterior communicating artery",
+   "sys": "Vessels",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Joins the internal carotid artery to the posterior cerebral artery beside the suprasellar cistern. Its size differs greatly between people; in this case it is clearly seen on the left and thin on the right.",
+   "path": "An aneurysm at its origin is a classic cause of a painful third nerve palsy with a wide pupil, and of subarachnoid hemorrhage."
+  },
+  {
+   "k": "pcom_left",
+   "en": "Left posterior communicating artery",
+   "sys": "Vessels",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Joins the internal carotid artery to the posterior cerebral artery beside the suprasellar cistern. Its size differs greatly between people; in this case it is clearly seen on the left and thin on the right.",
+   "path": "An aneurysm at its origin is a classic cause of a painful third nerve palsy with a wide pupil, and of subarachnoid hemorrhage."
+  },
+  {
+   "k": "mca_right",
+   "en": "Right middle cerebral artery, M1",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs laterally from the end of the internal carotid artery into the sylvian fissure. The label follows the vessel on the contrast-enhanced MRI of the same person.",
+   "path": "A dense M1 on one side suggests acute thrombus. Attenuation above 43 HU and a ratio above 1.2 to the other side have been proposed as criteria. A high hematocrit makes both sides dense."
+  },
+  {
+   "k": "mca_left",
+   "en": "Left middle cerebral artery, M1",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs laterally from the end of the internal carotid artery into the sylvian fissure. The label follows the vessel on the contrast-enhanced MRI of the same person.",
+   "path": "A dense M1 on one side suggests acute thrombus. Attenuation above 43 HU and a ratio above 1.2 to the other side have been proposed as criteria. A high hematocrit makes both sides dense."
+  },
+  {
+   "k": "m2_right",
+   "en": "Right middle cerebral artery branches (M2–M3)",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Branches that run over the insula in the sylvian fissure. On unenhanced CT they are small dots of slightly higher density than the CSF. Small veins may be included.",
+   "path": "A single bright dot in the sylvian fissure (the MCA dot sign) suggests thrombus in a branch. Compare with the other side."
+  },
+  {
+   "k": "m2_left",
+   "en": "Left middle cerebral artery branches (M2–M3)",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Branches that run over the insula in the sylvian fissure. On unenhanced CT they are small dots of slightly higher density than the CSF. Small veins may be included.",
+   "path": "A single bright dot in the sylvian fissure (the MCA dot sign) suggests thrombus in a branch. Compare with the other side."
+  },
+  {
+   "k": "a1_right",
+   "en": "Right anterior cerebral artery, A1",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs medially from the end of the internal carotid artery, above the optic nerve, to the anterior communicating artery. In this person the right side is thinner than the left, a common variant.",
+   "path": "Usually not visible as a separate dense vessel on CT. A difference in size matters because the larger side may supply both hemispheres."
+  },
+  {
+   "k": "a1_left",
+   "en": "Left anterior cerebral artery, A1",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs medially from the end of the internal carotid artery, above the optic nerve, to the anterior communicating artery. In this person the right side is thinner than the left, a common variant.",
+   "path": "Usually not visible as a separate dense vessel on CT. A difference in size matters because the larger side may supply both hemispheres."
+  },
+  {
+   "k": "aca",
+   "en": "Anterior cerebral arteries, A2 and pericallosal",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Both arteries run upward in the interhemispheric fissure and curve around the genu of the corpus callosum. The two sides share one label because they lie side by side.",
+   "path": "A dense dot in front of the genu suggests thrombus. Subarachnoid blood centered here suggests an aneurysm of the anterior communicating or pericallosal artery."
+  },
+  {
+   "k": "bas",
+   "en": "Basilar artery",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Lies in the midline in front of the pons and divides into the posterior cerebral arteries in the interpeduncular cistern.",
+   "path": "A dense basilar artery in a patient with reduced consciousness suggests basilar thrombosis. This is a well-known blind spot, so check the vessel on every scan."
+  },
+  {
+   "k": "pca_right",
+   "en": "Right posterior cerebral artery",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Starts at the tip of the basilar artery and curves around the midbrain through the ambient cistern to the occipital lobe. The label covers the first part (P1–P2).",
+   "path": "A dense vessel beside the midbrain suggests thrombus. The infarct involves the medial occipital lobe and sometimes the thalamus and hippocampus."
+  },
+  {
+   "k": "pca_left",
+   "en": "Left posterior cerebral artery",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Starts at the tip of the basilar artery and curves around the midbrain through the ambient cistern to the occipital lobe. The label covers the first part (P1–P2).",
+   "path": "A dense vessel beside the midbrain suggests thrombus. The infarct involves the medial occipital lobe and sometimes the thalamus and hippocampus."
+  },
+  {
+   "k": "va_right",
+   "en": "Right vertebral artery, intracranial part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Enters through the foramen magnum and runs up in front of the medulla to join the other side at the lower edge of the pons. In this person the left artery curves across to the right before the junction, a normal variant.",
+   "path": "Tortuous vessels are easily mistaken for a mass or a bulge of blood on CT. A dense vertebral artery with neck pain suggests dissection."
+  },
+  {
+   "k": "va_left",
+   "en": "Left vertebral artery, intracranial part",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Enters through the foramen magnum and runs up in front of the medulla to join the other side at the lower edge of the pons. In this person the left artery curves across to the right before the junction, a normal variant.",
+   "path": "Tortuous vessels are easily mistaken for a mass or a bulge of blood on CT. A dense vertebral artery with neck pain suggests dissection."
+  },
+  {
+   "k": "sss",
+   "en": "Superior sagittal sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs in the upper edge of the falx from front to back and drains into the confluence of the sinuses. It is triangular on coronal slices.",
+   "path": "Attenuation above 70 HU suggests thrombosis and needs CT or MR venography; a normal value does not exclude it. Compare with the arteries, since a high hematocrit makes all vessels dense."
+  },
+  {
+   "k": "strs",
+   "en": "Straight sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs in the midline where the falx meets the tentorium, from the vein of Galen to the confluence of the sinuses.",
+   "path": "A dense straight sinus with low density in both thalami suggests deep venous thrombosis."
+  },
+  {
+   "k": "galen",
+   "en": "Vein of Galen",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "A short midline vein below and behind the splenium of the corpus callosum. It receives the internal cerebral and basal veins and drains into the straight sinus.",
+   "path": "High density in this vein, the straight sinus and the internal cerebral veins suggests deep venous thrombosis. Look for swelling of both thalami."
+  },
+  {
+   "k": "icv",
+   "en": "Internal cerebral veins",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "A pair of veins close to the midline in the roof of the third ventricle. They run back from the foramina of Monro to the vein of Galen.",
+   "path": "They are normally slightly denser than the brain. If they are clearly dense on both sides, compare them with the other vessels and consider thrombosis."
+  },
+  {
+   "k": "bvr_right",
+   "en": "Right basal vein (Rosenthal)",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs from the base of the brain around the midbrain, through the ambient cistern, to the vein of Galen.",
+   "path": "It lies beside the posterior cerebral artery. On CT angiography the two are easily confused."
+  },
+  {
+   "k": "bvr_left",
+   "en": "Left basal vein (Rosenthal)",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs from the base of the brain around the midbrain, through the ambient cistern, to the vein of Galen.",
+   "path": "It lies beside the posterior cerebral artery. On CT angiography the two are easily confused."
+  },
+  {
+   "k": "conf",
+   "en": "Confluence of sinuses (torcular)",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The meeting point of the superior sagittal, straight and transverse sinuses, at the internal occipital protuberance.",
+   "path": "It is often asymmetric. A thin epidural hematoma under an occipital fracture can lift the sinus away from the bone."
+  },
+  {
+   "k": "trs_right",
+   "en": "Right transverse sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs laterally from the confluence along the attachment of the tentorium to the occipital bone.",
+   "path": "The two sides are often unequal, and the left is more often small. Do not mistake the dense normal sinus for a subdural hematoma on the tentorium."
+  },
+  {
+   "k": "trs_left",
+   "en": "Left transverse sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Runs laterally from the confluence along the attachment of the tentorium to the occipital bone.",
+   "path": "The two sides are often unequal, and the left is more often small. Do not mistake the dense normal sinus for a subdural hematoma on the tentorium."
+  },
+  {
+   "k": "sig_right",
+   "en": "Right sigmoid sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Curves down behind the mastoid from the end of the transverse sinus to the jugular bulb.",
+   "path": "Mastoiditis and fractures of the temporal bone can cause thrombosis here. Look for high density and for gas next to it."
+  },
+  {
+   "k": "sig_left",
+   "en": "Left sigmoid sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Curves down behind the mastoid from the end of the transverse sinus to the jugular bulb.",
+   "path": "Mastoiditis and fractures of the temporal bone can cause thrombosis here. Look for high density and for gas next to it."
+  },
+  {
+   "k": "jug_right",
+   "en": "Right jugular bulb",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The wide start of the internal jugular vein in the jugular foramen, below the floor of the middle ear. In this person the right bulb is larger and higher than the left, a common variant.",
+   "path": "A high bulb with smooth bony walls is normal. Irregular, moth-eaten bone around the jugular foramen suggests a paraganglioma."
+  },
+  {
+   "k": "jug_left",
+   "en": "Left jugular bulb",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "The wide start of the internal jugular vein in the jugular foramen, below the floor of the middle ear. In this person the right bulb is larger and higher than the left, a common variant.",
+   "path": "A high bulb with smooth bony walls is normal. Irregular, moth-eaten bone around the jugular foramen suggests a paraganglioma."
+  },
+  {
+   "k": "cavs_right",
+   "en": "Right cavernous sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Venous space beside the sella. The internal carotid artery and the nerves to the eye muscles pass through it.",
+   "path": "Compare the outer borders: they should be straight or concave. Bulging, or a wide superior ophthalmic vein, suggests thrombosis, a fistula or a mass."
+  },
+  {
+   "k": "cavs_left",
+   "en": "Left cavernous sinus",
+   "sys": "Vessels",
+   "hu": "Flowing blood about 30–70 HU, higher with a high hematocrit",
+   "tip": "Venous space beside the sella. The internal carotid artery and the nerves to the eye muscles pass through it.",
+   "path": "Compare the outer borders: they should be straight or concave. Bulging, or a wide superior ophthalmic vein, suggests thrombosis, a fistula or a mass."
+  },
+  {
+   "k": "falx",
+   "en": "Falx cerebri",
+   "sys": "Vessels",
+   "hu": "About 40–60 HU; higher if calcified",
+   "tip": "The fold of dura between the two hemispheres. Its upper edge holds the superior sagittal sinus. It is listed with the vessels because the sinuses run in its edges.",
+   "path": "A normal falx is thin and even. Uneven thickening on one side suggests a subdural hematoma. Calcified spots are common and harmless."
+  },
+  {
+   "k": "tent",
+   "en": "Tentorium cerebelli",
+   "sys": "Vessels",
+   "hu": "About 40–60 HU",
+   "tip": "The fold of dura between the cerebrum and the cerebellum. On axial slices it forms two lines that diverge toward the petrous bones.",
+   "path": "A dense sheet along one side only suggests a subdural hematoma. The coronal plane shows it clearly. Always compare both sides."
+  },
+  {
+   "k": "globe_right",
+   "en": "Right globe",
+   "sys": "Orbits & sella",
+   "hu": "Vitreous about 0–15 HU",
+   "tip": "The eyeball, including the vitreous. The wall is a thin dense line.",
+   "path": "After trauma, check its shape, the position of the lens and any gas or foreign body. The orbit is a common blind spot on head CT."
+  },
+  {
+   "k": "globe_left",
+   "en": "Left globe",
+   "sys": "Orbits & sella",
+   "hu": "Vitreous about 0–15 HU",
+   "tip": "The eyeball, including the vitreous. The wall is a thin dense line.",
+   "path": "After trauma, check its shape, the position of the lens and any gas or foreign body. The orbit is a common blind spot on head CT."
+  },
+  {
+   "k": "lens_right",
+   "en": "Right lens",
+   "sys": "Orbits & sella",
+   "hu": "About 60–120 HU",
+   "tip": "A dense biconvex disc at the front of the globe. The lower part of the left lens was removed from this public scan together with the front of the face.",
+   "path": "Compare both sides: a lens out of position suggests dislocation. After cataract surgery the lens is thin or replaced by an implant."
+  },
+  {
+   "k": "lens_left",
+   "en": "Left lens",
+   "sys": "Orbits & sella",
+   "hu": "About 60–120 HU",
+   "tip": "A dense biconvex disc at the front of the globe. The lower part of the left lens was removed from this public scan together with the front of the face.",
+   "path": "Compare both sides: a lens out of position suggests dislocation. After cataract surgery the lens is thin or replaced by an implant."
+  },
+  {
+   "k": "on_right",
+   "en": "Right optic nerve",
+   "sys": "Orbits & sella",
+   "hu": "About 30–40 HU",
+   "tip": "Runs from the back of the globe through the orbital fat to the optic canal.",
+   "path": "A widened nerve sheath suggests raised intracranial pressure. Its course is slightly curved, so one slice may show only part of it."
+  },
+  {
+   "k": "on_left",
+   "en": "Left optic nerve",
+   "sys": "Orbits & sella",
+   "hu": "About 30–40 HU",
+   "tip": "Runs from the back of the globe through the orbital fat to the optic canal.",
+   "path": "A widened nerve sheath suggests raised intracranial pressure. Its course is slightly curved, so one slice may show only part of it."
+  },
+  {
+   "k": "mr_right",
+   "en": "Right medial rectus muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Lies along the medial wall of the orbit, next to the lamina papyracea.",
+   "path": "In a fracture of the medial wall, fat or this muscle can move into the ethmoid cells. It is often enlarged in thyroid eye disease, together with the inferior rectus."
+  },
+  {
+   "k": "mr_left",
+   "en": "Left medial rectus muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Lies along the medial wall of the orbit, next to the lamina papyracea.",
+   "path": "In a fracture of the medial wall, fat or this muscle can move into the ethmoid cells. It is often enlarged in thyroid eye disease, together with the inferior rectus."
+  },
+  {
+   "k": "lr_right",
+   "en": "Right lateral rectus muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Lies along the lateral wall of the orbit. It is supplied by the abducens nerve.",
+   "path": "Isolated enlargement of the lateral rectus is unusual in thyroid eye disease; consider inflammation, lymphoma or metastasis."
+  },
+  {
+   "k": "lr_left",
+   "en": "Left lateral rectus muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Lies along the lateral wall of the orbit. It is supplied by the abducens nerve.",
+   "path": "Isolated enlargement of the lateral rectus is unusual in thyroid eye disease; consider inflammation, lymphoma or metastasis."
+  },
+  {
+   "k": "sr_right",
+   "en": "Right superior rectus and levator muscles",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Two muscles that lie together under the orbital roof. The levator, which lifts the eyelid, is on top.",
+   "path": "The coronal plane shows them best. The superior ophthalmic vein crosses just below; if it is wide, look at the cavernous sinus."
+  },
+  {
+   "k": "sr_left",
+   "en": "Left superior rectus and levator muscles",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Two muscles that lie together under the orbital roof. The levator, which lifts the eyelid, is on top.",
+   "path": "The coronal plane shows them best. The superior ophthalmic vein crosses just below; if it is wide, look at the cavernous sinus."
+  },
+  {
+   "k": "ir_right",
+   "en": "Right inferior rectus muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Lies on the orbital floor.",
+   "path": "In an orbital floor fracture, check whether it is displaced or trapped. It is one of the muscles most often enlarged in thyroid eye disease."
+  },
+  {
+   "k": "ir_left",
+   "en": "Left inferior rectus muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Lies on the orbital floor.",
+   "path": "In an orbital floor fracture, check whether it is displaced or trapped. It is one of the muscles most often enlarged in thyroid eye disease."
+  },
+  {
+   "k": "so_right",
+   "en": "Right superior oblique muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Runs along the upper medial wall of the orbit to the trochlea, a small pulley near the front. It is supplied by the trochlear nerve.",
+   "path": "Calcification of the trochlea is a normal finding and should not be reported as a foreign body."
+  },
+  {
+   "k": "so_left",
+   "en": "Left superior oblique muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Runs along the upper medial wall of the orbit to the trochlea, a small pulley near the front. It is supplied by the trochlear nerve.",
+   "path": "Calcification of the trochlea is a normal finding and should not be reported as a foreign body."
+  },
+  {
+   "k": "io_right",
+   "en": "Right inferior oblique muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Crosses below the globe from the front medial floor of the orbit to the lateral side. It is the only eye muscle that does not start at the orbital apex. The scan shows only part of it.",
+   "path": "Best seen on coronal and sagittal images. On axial slices it can look like a mass below the globe."
+  },
+  {
+   "k": "io_left",
+   "en": "Left inferior oblique muscle",
+   "sys": "Orbits & sella",
+   "hu": "About 40–65 HU",
+   "tip": "Crosses below the globe from the front medial floor of the orbit to the lateral side. It is the only eye muscle that does not start at the orbital apex. The scan shows only part of it.",
+   "path": "Best seen on coronal and sagittal images. On axial slices it can look like a mass below the globe."
+  },
+  {
+   "k": "ofat_right",
+   "en": "Right orbital fat",
+   "sys": "Orbits & sella",
+   "hu": "About −100 HU",
+   "tip": "Fills the space around the optic nerve and the muscles. Its low density outlines the other structures.",
+   "path": "Streaks or higher density in the fat suggest infection, inflammation or hemorrhage. After trauma, a dense area behind the globe with a displaced eye is an emergency."
+  },
+  {
+   "k": "ofat_left",
+   "en": "Left orbital fat",
+   "sys": "Orbits & sella",
+   "hu": "About −100 HU",
+   "tip": "Fills the space around the optic nerve and the muscles. Its low density outlines the other structures.",
+   "path": "Streaks or higher density in the fat suggest infection, inflammation or hemorrhage. After trauma, a dense area behind the globe with a displaced eye is an emergency."
+  },
+  {
+   "k": "chiasm",
+   "en": "Optic chiasm",
+   "sys": "Orbits & sella",
+   "hu": "About 30–40 HU",
+   "tip": "The crossing of the optic nerves in the suprasellar cistern, in front of the pituitary stalk. It is outlined by the dark CSF.",
+   "path": "A mass that grows upward from the sella presses on it and causes loss of both lateral visual fields."
+  },
+  {
+   "k": "onc_right",
+   "en": "Right optic nerve, intracranial part",
+   "sys": "Orbits & sella",
+   "hu": "About 30–40 HU",
+   "tip": "The short part of the nerve between the optic canal and the chiasm, medial to the anterior clinoid process and above the carotid artery. The label was placed on the MRI.",
+   "path": "A lesion here affects only the eye of the same side. Meningioma and carotid aneurysm can press on it from below or from the side."
+  },
+  {
+   "k": "onc_left",
+   "en": "Left optic nerve, intracranial part",
+   "sys": "Orbits & sella",
+   "hu": "About 30–40 HU",
+   "tip": "The short part of the nerve between the optic canal and the chiasm, medial to the anterior clinoid process and above the carotid artery. The label was placed on the MRI.",
+   "path": "A lesion here affects only the eye of the same side. Meningioma and carotid aneurysm can press on it from below or from the side."
+  },
+  {
+   "k": "otr_right",
+   "en": "Right optic tract",
+   "sys": "Orbits & sella",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Runs from the chiasm back and to the side, around the cerebral peduncle, to the lateral geniculate body of the thalamus.",
+   "path": "A lesion causes loss of the opposite half of the visual field in both eyes."
+  },
+  {
+   "k": "otr_left",
+   "en": "Left optic tract",
+   "sys": "Orbits & sella",
+   "hu": "Not separable from its surroundings on CT; the label was placed on the contrast-enhanced MRI of the same person",
+   "tip": "Runs from the chiasm back and to the side, around the cerebral peduncle, to the lateral geniculate body of the thalamus.",
+   "path": "A lesion causes loss of the opposite half of the visual field in both eyes."
+  },
+  {
+   "k": "meckel_right",
+   "en": "Right Meckel cave (trigeminal cave)",
+   "sys": "Orbits & sella",
+   "hu": "About 0–15 HU",
+   "tip": "A small pocket of CSF behind and below the cavernous sinus, at the tip of the petrous bone. It holds the trigeminal ganglion. The label was placed on the MRI; on CT it is only slightly darker than its surroundings.",
+   "path": "Look here in a patient with numbness of the face. Tumor that spreads along the mandibular nerve through the foramen ovale reaches this space."
+  },
+  {
+   "k": "meckel_left",
+   "en": "Left Meckel cave (trigeminal cave)",
+   "sys": "Orbits & sella",
+   "hu": "About 0–15 HU",
+   "tip": "A small pocket of CSF behind and below the cavernous sinus, at the tip of the petrous bone. It holds the trigeminal ganglion. The label was placed on the MRI; on CT it is only slightly darker than its surroundings.",
+   "path": "Look here in a patient with numbness of the face. Tumor that spreads along the mandibular nerve through the foramen ovale reaches this space."
+  },
+  {
+   "k": "stalk",
+   "en": "Pituitary stalk",
+   "sys": "Orbits & sella",
+   "hu": "About 30–40 HU",
+   "tip": "The thin connection between the hypothalamus and the pituitary gland, behind the optic chiasm.",
+   "path": "It may be displaced by a pituitary mass. Unenhanced CT shows it only when the suprasellar cistern is wide enough."
+  },
+  {
+   "k": "pit",
+   "en": "Pituitary gland",
+   "sys": "Orbits & sella",
+   "hu": "About 40–60 HU",
+   "tip": "Lies in the sella turcica, above the sphenoid sinus and between the cavernous sinuses. The sagittal plane shows it best.",
+   "path": "The dataset lists this person as a patient with a pituitary tumor. The gland is not enlarged, but on the MRI an area of about 6 mm in its center takes up less contrast; it may be the tumor, and no radiologist has confirmed this. Unenhanced CT misses most small adenomas; MRI is the method of choice."
+  },
+  {
+   "k": "eac_right",
+   "en": "Right external auditory canal",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The air-filled canal from the outer ear to the eardrum. The inner two thirds have bony walls.",
+   "path": "After trauma, look for a fracture of the front wall, which can come from the mandibular condyle. Soft tissue with bone erosion suggests cholesteatoma or cancer; earwax contains gas and leaves the bone intact."
+  },
+  {
+   "k": "eac_left",
+   "en": "Left external auditory canal",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The air-filled canal from the outer ear to the eardrum. The inner two thirds have bony walls.",
+   "path": "After trauma, look for a fracture of the front wall, which can come from the mandibular condyle. Soft tissue with bone erosion suggests cholesteatoma or cancer; earwax contains gas and leaves the bone intact."
+  },
+  {
+   "k": "mea_right",
+   "en": "Right middle ear, mesotympanum",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The middle part of the middle ear, at the level of the eardrum. The promontory over the basal turn of the cochlea forms its inner wall.",
+   "path": "Fluid after head trauma suggests a temporal bone fracture. Soft tissue beside the ossicles with erosion of the scutum suggests cholesteatoma."
+  },
+  {
+   "k": "mea_left",
+   "en": "Left middle ear, mesotympanum",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The middle part of the middle ear, at the level of the eardrum. The promontory over the basal turn of the cochlea forms its inner wall.",
+   "path": "Fluid after head trauma suggests a temporal bone fracture. Soft tissue beside the ossicles with erosion of the scutum suggests cholesteatoma."
+  },
+  {
+   "k": "epi_right",
+   "en": "Right middle ear, epitympanum (attic)",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The upper part of the middle ear, above the level of the eardrum. It holds the head of the malleus and the body of the incus and opens backward into the mastoid antrum.",
+   "path": "Cholesteatoma of the upper eardrum starts in the space lateral to the ossicles. Look for a blunted scutum and a thin or missing roof (tegmen)."
+  },
+  {
+   "k": "epi_left",
+   "en": "Left middle ear, epitympanum (attic)",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The upper part of the middle ear, above the level of the eardrum. It holds the head of the malleus and the body of the incus and opens backward into the mastoid antrum.",
+   "path": "Cholesteatoma of the upper eardrum starts in the space lateral to the ossicles. Look for a blunted scutum and a thin or missing roof (tegmen)."
+  },
+  {
+   "k": "hypot_right",
+   "en": "Right middle ear, hypotympanum",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The lowest part of the middle ear, below the level of the eardrum. A thin plate of bone separates it from the jugular bulb.",
+   "path": "If this plate is missing, the jugular bulb can bulge into the middle ear and look like a mass behind the eardrum."
+  },
+  {
+   "k": "hypot_left",
+   "en": "Left middle ear, hypotympanum",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The lowest part of the middle ear, below the level of the eardrum. A thin plate of bone separates it from the jugular bulb.",
+   "path": "If this plate is missing, the jugular bulb can bulge into the middle ear and look like a mass behind the eardrum."
+  },
+  {
+   "k": "antrum_right",
+   "en": "Right mastoid antrum",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The largest air space of the mastoid. A short passage (aditus) joins it to the epitympanum. The label separates it from the smaller cells by size and position.",
+   "path": "Fluid here without bone destruction is common and often harmless. Loss of the bony walls between the cells suggests coalescent mastoiditis."
+  },
+  {
+   "k": "antrum_left",
+   "en": "Left mastoid antrum",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The largest air space of the mastoid. A short passage (aditus) joins it to the epitympanum. The label separates it from the smaller cells by size and position.",
+   "path": "Fluid here without bone destruction is common and often harmless. Loss of the bony walls between the cells suggests coalescent mastoiditis."
+  },
+  {
+   "k": "et_right",
+   "en": "Right eustachian tube, bony part",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Runs forward and medially from the middle ear toward the nasopharynx, just lateral to the petrous carotid canal.",
+   "path": "Blockage at its lower end by a mass in the nasopharynx can cause fluid in the middle ear on one side in an adult."
+  },
+  {
+   "k": "et_left",
+   "en": "Left eustachian tube, bony part",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Runs forward and medially from the middle ear toward the nasopharynx, just lateral to the petrous carotid canal.",
+   "path": "Blockage at its lower end by a mass in the nasopharynx can cause fluid in the middle ear on one side in an adult."
+  },
+  {
+   "k": "ttm_right",
+   "en": "Right tensor tympani muscle",
+   "sys": "Ear",
+   "hu": "About 40–65 HU; use the bone window",
+   "tip": "A thin muscle in a bony channel directly above the eustachian tube. Its tendon turns to the malleus.",
+   "path": "Do not mistake it for the tympanic part of the facial nerve, which runs higher and farther back."
+  },
+  {
+   "k": "ttm_left",
+   "en": "Left tensor tympani muscle",
+   "sys": "Ear",
+   "hu": "About 40–65 HU; use the bone window",
+   "tip": "A thin muscle in a bony channel directly above the eustachian tube. Its tendon turns to the malleus.",
+   "path": "Do not mistake it for the tympanic part of the facial nerve, which runs higher and farther back."
+  },
+  {
+   "k": "mal_right",
+   "en": "Right malleus",
+   "sys": "Ear",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The most lateral ossicle. Its head lies in the epitympanum and forms the ice cream on the cone on axial slices; its handle runs down in the eardrum.",
+   "path": "The joint between malleus and incus should be a thin line. A wide gap after trauma means a dislocation."
+  },
+  {
+   "k": "mal_left",
+   "en": "Left malleus",
+   "sys": "Ear",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The most lateral ossicle. Its head lies in the epitympanum and forms the ice cream on the cone on axial slices; its handle runs down in the eardrum.",
+   "path": "The joint between malleus and incus should be a thin line. A wide gap after trauma means a dislocation."
+  },
+  {
+   "k": "inc_right",
+   "en": "Right incus",
+   "sys": "Ear",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The middle ossicle. Its body and short process form the cone on axial slices; the long process runs down to the stapes, which is too small to be labeled here.",
+   "path": "It is the ossicle most often displaced by trauma, and its long process is the part most often eroded by chronic inflammation."
+  },
+  {
+   "k": "inc_left",
+   "en": "Left incus",
+   "sys": "Ear",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The middle ossicle. Its body and short process form the cone on axial slices; the long process runs down to the stapes, which is too small to be labeled here.",
+   "path": "It is the ossicle most often displaced by trauma, and its long process is the part most often eroded by chronic inflammation."
+  },
+  {
+   "k": "cochb_right",
+   "en": "Right cochlea, basal turn",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The widest and lowest turn. It bulges into the middle ear as the promontory and ends at the round window.",
+   "path": "Lucency in the bone just in front of the oval window or around this turn suggests otosclerosis. Cochlear implants are placed through this turn."
+  },
+  {
+   "k": "cochb_left",
+   "en": "Left cochlea, basal turn",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The widest and lowest turn. It bulges into the middle ear as the promontory and ends at the round window.",
+   "path": "Lucency in the bone just in front of the oval window or around this turn suggests otosclerosis. Cochlear implants are placed through this turn."
+  },
+  {
+   "k": "cocha_right",
+   "en": "Right cochlea, middle and apical turns",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The upper turns of the spiral, in front of the outer end of the internal auditory canal.",
+   "path": "The cochlea should show about two and a half turns. A single space instead of separate turns is a malformation."
+  },
+  {
+   "k": "cocha_left",
+   "en": "Left cochlea, middle and apical turns",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The upper turns of the spiral, in front of the outer end of the internal auditory canal.",
+   "path": "The cochlea should show about two and a half turns. A single space instead of separate turns is a malformation."
+  },
+  {
+   "k": "rwn_right",
+   "en": "Right round window niche",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "A small air-filled hollow below and behind the promontory that leads to the round window at the end of the basal turn.",
+   "path": "Soft tissue or bone that fills the niche matters before cochlear implantation."
+  },
+  {
+   "k": "rwn_left",
+   "en": "Left round window niche",
+   "sys": "Ear",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "A small air-filled hollow below and behind the promontory that leads to the round window at the end of the basal turn.",
+   "path": "Soft tissue or bone that fills the niche matters before cochlear implantation."
+  },
+  {
+   "k": "vest_right",
+   "en": "Right vestibule",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The central chamber of the inner ear, between the cochlea and the semicircular canals.",
+   "path": "Gas in the vestibule or cochlea after trauma (pneumolabyrinth) proves a fracture or a leak at the oval or round window."
+  },
+  {
+   "k": "vest_left",
+   "en": "Left vestibule",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The central chamber of the inner ear, between the cochlea and the semicircular canals.",
+   "path": "Gas in the vestibule or cochlea after trauma (pneumolabyrinth) proves a fracture or a leak at the oval or round window."
+  },
+  {
+   "k": "sccl_right",
+   "en": "Right lateral semicircular canal",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "Lies almost flat and bulges into the inner wall of the epitympanum. On axial slices it forms a ring behind the vestibule.",
+   "path": "It is the canal most often opened by cholesteatoma. Check that a layer of bone separates it from the middle ear."
+  },
+  {
+   "k": "sccl_left",
+   "en": "Left lateral semicircular canal",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "Lies almost flat and bulges into the inner wall of the epitympanum. On axial slices it forms a ring behind the vestibule.",
+   "path": "It is the canal most often opened by cholesteatoma. Check that a layer of bone separates it from the middle ear."
+  },
+  {
+   "k": "sccs_right",
+   "en": "Right superior semicircular canal",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The highest canal, upright and at right angles to the long axis of the petrous bone. Its back limb joins the posterior canal to form the common crus. Only its limbs are seen on axial slices.",
+   "path": "If the bone above it is missing, sound or pressure can cause dizziness (superior canal dehiscence). Thin images in the plane of the canal are needed."
+  },
+  {
+   "k": "sccs_left",
+   "en": "Left superior semicircular canal",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "The highest canal, upright and at right angles to the long axis of the petrous bone. Its back limb joins the posterior canal to form the common crus. Only its limbs are seen on axial slices.",
+   "path": "If the bone above it is missing, sound or pressure can cause dizziness (superior canal dehiscence). Thin images in the plane of the canal are needed."
+  },
+  {
+   "k": "sccp_right",
+   "en": "Right posterior semicircular canal",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "Upright and parallel to the back surface of the petrous bone. The common crus is included in the label of the superior canal.",
+   "path": "It lies close to the posterior fossa and is a landmark in operations through the mastoid."
+  },
+  {
+   "k": "sccp_left",
+   "en": "Left posterior semicircular canal",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "Upright and parallel to the back surface of the petrous bone. The common crus is included in the label of the superior canal.",
+   "path": "It lies close to the posterior fossa and is a landmark in operations through the mastoid."
+  },
+  {
+   "k": "vaq_right",
+   "en": "Right vestibular aqueduct",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "A very thin channel behind the vestibule that opens on the back surface of the petrous bone. It holds the endolymphatic duct.",
+   "path": "A width above 0.9 mm at its midpoint is above the normal range on CT. A wide aqueduct is a common finding in children with hearing loss."
+  },
+  {
+   "k": "vaq_left",
+   "en": "Left vestibular aqueduct",
+   "sys": "Ear",
+   "hu": "Fluid inside very dense bone; use the bone window",
+   "tip": "A very thin channel behind the vestibule that opens on the back surface of the petrous bone. It holds the endolymphatic duct.",
+   "path": "A width above 0.9 mm at its midpoint is above the normal range on CT. A wide aqueduct is a common finding in children with hearing loss."
+  },
+  {
+   "k": "iac_right",
+   "en": "Right internal auditory canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "The canal through the petrous bone for the facial and vestibulocochlear nerves. It opens toward the cerebellopontine angle.",
+   "path": "Compare both sides. A wide, funnel-shaped canal on one side suggests vestibular schwannoma, which needs MRI with contrast."
+  },
+  {
+   "k": "iac_left",
+   "en": "Left internal auditory canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "The canal through the petrous bone for the facial and vestibulocochlear nerves. It opens toward the cerebellopontine angle.",
+   "path": "Compare both sides. A wide, funnel-shaped canal on one side suggests vestibular schwannoma, which needs MRI with contrast."
+  },
+  {
+   "k": "fnl_right",
+   "en": "Right facial nerve canal, labyrinthine part",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "The first and narrowest part of the canal, from the outer end of the internal auditory canal to the geniculate ganglion, above the cochlea.",
+   "path": "Because it is so narrow, swelling of the nerve here is thought to play a part in Bell palsy."
+  },
+  {
+   "k": "fnl_left",
+   "en": "Left facial nerve canal, labyrinthine part",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "The first and narrowest part of the canal, from the outer end of the internal auditory canal to the geniculate ganglion, above the cochlea.",
+   "path": "Because it is so narrow, swelling of the nerve here is thought to play a part in Bell palsy."
+  },
+  {
+   "k": "fng_right",
+   "en": "Right facial nerve canal, geniculate ganglion",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "The first bend of the canal, where the nerve turns sharply backward.",
+   "path": "The most common site of nerve injury in temporal bone fractures. Follow every fracture line to this point."
+  },
+  {
+   "k": "fng_left",
+   "en": "Left facial nerve canal, geniculate ganglion",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "The first bend of the canal, where the nerve turns sharply backward.",
+   "path": "The most common site of nerve injury in temporal bone fractures. Follow every fracture line to this point."
+  },
+  {
+   "k": "fnt_right",
+   "en": "Right facial nerve canal, tympanic part",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "Runs back along the inner wall of the middle ear, below the lateral semicircular canal and above the oval window.",
+   "path": "Its bony cover may be incomplete, which matters before ear surgery and in cholesteatoma."
+  },
+  {
+   "k": "fnt_left",
+   "en": "Left facial nerve canal, tympanic part",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "Runs back along the inner wall of the middle ear, below the lateral semicircular canal and above the oval window.",
+   "path": "Its bony cover may be incomplete, which matters before ear surgery and in cholesteatoma."
+  },
+  {
+   "k": "fnm_right",
+   "en": "Right facial nerve canal, mastoid part",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "Runs down through the mastoid from the second bend to the stylomastoid foramen.",
+   "path": "Follow it down to the stylomastoid foramen when a parotid tumor could spread along the nerve."
+  },
+  {
+   "k": "fnm_left",
+   "en": "Left facial nerve canal, mastoid part",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue in a canal about 1 mm wide; use the bone window",
+   "tip": "Runs down through the mastoid from the second bend to the stylomastoid foramen.",
+   "path": "Follow it down to the stylomastoid foramen when a parotid tumor could spread along the nerve."
+  },
+  {
+   "k": "opt_right",
+   "en": "Right optic canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "Carries the optic nerve and the ophthalmic artery. It lies medial to the anterior clinoid process.",
+   "path": "A fracture through it can cause sudden loss of vision. Look here in any patient with facial trauma and reduced vision."
+  },
+  {
+   "k": "opt_left",
+   "en": "Left optic canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "Carries the optic nerve and the ophthalmic artery. It lies medial to the anterior clinoid process.",
+   "path": "A fracture through it can cause sudden loss of vision. Look here in any patient with facial trauma and reduced vision."
+  },
+  {
+   "k": "sof_right",
+   "en": "Right superior orbital fissure",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "The gap between the greater and lesser wings of the sphenoid. The nerves to the eye muscles, the ophthalmic nerve and the superior ophthalmic vein pass through it.",
+   "path": "A lesion here causes loss of eye movement and numbness of the forehead with preserved vision; if vision is also affected, look at the orbital apex."
+  },
+  {
+   "k": "sof_left",
+   "en": "Left superior orbital fissure",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "The gap between the greater and lesser wings of the sphenoid. The nerves to the eye muscles, the ophthalmic nerve and the superior ophthalmic vein pass through it.",
+   "path": "A lesion here causes loss of eye movement and numbness of the forehead with preserved vision; if vision is also affected, look at the orbital apex."
+  },
+  {
+   "k": "frot_right",
+   "en": "Right foramen rotundum",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A short canal below the superior orbital fissure for the maxillary nerve (V2). It leads to the pterygopalatine fossa. The coronal plane shows it best.",
+   "path": "Widening or eroded edges suggest spread of a facial or nasal tumor along the nerve."
+  },
+  {
+   "k": "frot_left",
+   "en": "Left foramen rotundum",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A short canal below the superior orbital fissure for the maxillary nerve (V2). It leads to the pterygopalatine fossa. The coronal plane shows it best.",
+   "path": "Widening or eroded edges suggest spread of a facial or nasal tumor along the nerve."
+  },
+  {
+   "k": "vid_right",
+   "en": "Right vidian (pterygoid) canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A thin canal in the base of the pterygoid process, below and medial to the foramen rotundum.",
+   "path": "It leads from the pterygopalatine fossa to the petrous carotid artery, so it is a landmark in surgery and a path for tumor spread."
+  },
+  {
+   "k": "vid_left",
+   "en": "Left vidian (pterygoid) canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A thin canal in the base of the pterygoid process, below and medial to the foramen rotundum.",
+   "path": "It leads from the pterygopalatine fossa to the petrous carotid artery, so it is a landmark in surgery and a path for tumor spread."
+  },
+  {
+   "k": "fov_right",
+   "en": "Right foramen ovale",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "An oval opening in the greater wing of the sphenoid for the mandibular nerve (V3).",
+   "path": "Its size often differs between sides. A wide foramen with irregular edges suggests tumor spread along the nerve, for example from the nasopharynx or parotid gland."
+  },
+  {
+   "k": "fov_left",
+   "en": "Left foramen ovale",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "An oval opening in the greater wing of the sphenoid for the mandibular nerve (V3).",
+   "path": "Its size often differs between sides. A wide foramen with irregular edges suggests tumor spread along the nerve, for example from the nasopharynx or parotid gland."
+  },
+  {
+   "k": "fsp_right",
+   "en": "Right foramen spinosum",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A small round opening behind and lateral to the foramen ovale. The middle meningeal artery passes through it.",
+   "path": "From here the artery runs up inside the temporal bone. Its groove can look like a fracture, but it is less sharp, branches and has dense edges."
+  },
+  {
+   "k": "fsp_left",
+   "en": "Left foramen spinosum",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A small round opening behind and lateral to the foramen ovale. The middle meningeal artery passes through it.",
+   "path": "From here the artery runs up inside the temporal bone. Its groove can look like a fracture, but it is less sharp, branches and has dense edges."
+  },
+  {
+   "k": "hypo_right",
+   "en": "Right hypoglossal canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A short canal above the occipital condyle for the hypoglossal nerve (XII).",
+   "path": "Fractures of the occipital condyle can reach it. Erosion suggests metastasis or a tumor of the jugular foramen region."
+  },
+  {
+   "k": "hypo_left",
+   "en": "Left hypoglossal canal",
+   "sys": "Skull base canals",
+   "hu": "Soft tissue inside bone; use the bone window",
+   "tip": "A short canal above the occipital condyle for the hypoglossal nerve (XII).",
+   "path": "Fractures of the occipital condyle can reach it. Erosion suggests metastasis or a tumor of the jugular foramen region."
+  },
+  {
+   "k": "temporalis_right",
+   "en": "Right temporalis muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "A broad muscle on the outside of the temporal bone. It passes under the zygomatic arch to the mandible.",
+   "path": "Swelling on one side marks the site of a blow; look at the bone and brain under it. Thinning is a sign of muscle loss."
+  },
+  {
+   "k": "temporalis_left",
+   "en": "Left temporalis muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "A broad muscle on the outside of the temporal bone. It passes under the zygomatic arch to the mandible.",
+   "path": "Swelling on one side marks the site of a blow; look at the bone and brain under it. Thinning is a sign of muscle loss."
+  },
+  {
+   "k": "masseter_right",
+   "en": "Right masseter muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "Runs from the zygomatic arch to the outer surface of the mandible. Only the upper part is in the scan.",
+   "path": "Swelling with fever suggests spread of a dental infection. Enlargement of both muscles is usually harmless."
+  },
+  {
+   "k": "masseter_left",
+   "en": "Left masseter muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "Runs from the zygomatic arch to the outer surface of the mandible. Only the upper part is in the scan.",
+   "path": "Swelling with fever suggests spread of a dental infection. Enlargement of both muscles is usually harmless."
+  },
+  {
+   "k": "latpt_right",
+   "en": "Right lateral pterygoid muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "Runs from the pterygoid process and the greater wing to the neck of the mandible.",
+   "path": "After a fracture of the mandibular neck it pulls the condyle forward and medially."
+  },
+  {
+   "k": "latpt_left",
+   "en": "Left lateral pterygoid muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "Runs from the pterygoid process and the greater wing to the neck of the mandible.",
+   "path": "After a fracture of the mandibular neck it pulls the condyle forward and medially."
+  },
+  {
+   "k": "medpt_right",
+   "en": "Right medial pterygoid muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "Lies on the inner side of the mandibular ramus, below the lateral pterygoid. Only its upper part is in the scan.",
+   "path": "The fat beside it should be clear. If this fat is lost on one side, look for a tumor or abscess of the pharynx."
+  },
+  {
+   "k": "medpt_left",
+   "en": "Left medial pterygoid muscle",
+   "sys": "Muscles & glands",
+   "hu": "About 40–65 HU",
+   "tip": "Lies on the inner side of the mandibular ramus, below the lateral pterygoid. Only its upper part is in the scan.",
+   "path": "The fat beside it should be clear. If this fat is lost on one side, look for a tumor or abscess of the pharynx."
+  },
+  {
+   "k": "parotid_right",
+   "en": "Right parotid gland",
+   "sys": "Muscles & glands",
+   "hu": "Variable, often −20 to 40 HU, lower with more fat",
+   "tip": "Lies in front of and below the ear, behind the mandibular ramus. Only the upper part is in the scan.",
+   "path": "Head CT often includes its upper part. Report a mass if you see one, since many are found by chance."
+  },
+  {
+   "k": "parotid_left",
+   "en": "Left parotid gland",
+   "sys": "Muscles & glands",
+   "hu": "Variable, often −20 to 40 HU, lower with more fat",
+   "tip": "Lies in front of and below the ear, behind the mandibular ramus. Only the upper part is in the scan.",
+   "path": "Head CT often includes its upper part. Report a mass if you see one, since many are found by chance."
+  },
+  {
+   "k": "scalp",
+   "en": "Scalp",
+   "sys": "Muscles & glands",
+   "hu": "Fat about −100 HU, other layers about 20–60 HU",
+   "tip": "The skin, fat and connective tissue outside the skull. The label starts above the ears.",
+   "path": "Start here in trauma: swelling shows where the blow was. Then check the bone under it and the brain on the opposite side."
+  },
+  {
+   "k": "front",
+   "en": "Frontal bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the forehead, the roof of the orbits and the front of the skull vault, up to the coronal suture.",
+   "path": "Look for fractures through the walls of the frontal sinus. A fracture of the inner wall can cause a CSF leak or intracranial air."
+  },
+  {
+   "k": "oroof_right",
+   "en": "Right orbital roof",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin part of the frontal bone between the orbit and the frontal lobe.",
+   "path": "Its uneven upper surface is why the inferior frontal lobe is often bruised in trauma. Fractures here are missed on axial slices, so use the coronal plane."
+  },
+  {
+   "k": "oroof_left",
+   "en": "Left orbital roof",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin part of the frontal bone between the orbit and the frontal lobe.",
+   "path": "Its uneven upper surface is why the inferior frontal lobe is often bruised in trauma. Fractures here are missed on axial slices, so use the coronal plane."
+  },
+  {
+   "k": "scor",
+   "en": "Coronal suture",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Joins the frontal bone and the two parietal bones. The label shows a narrow band along the suture.",
+   "path": "A suture is zigzag with dense edges, and is similar on both sides. A fracture is straight, sharp and dark."
+  },
+  {
+   "k": "ssag",
+   "en": "Sagittal suture",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Joins the two parietal bones in the midline, above the superior sagittal sinus.",
+   "path": "A widened suture after trauma means that the bones have separated (diastatic fracture). The sinus below it can be injured."
+  },
+  {
+   "k": "slam",
+   "en": "Lambdoid suture",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Joins the parietal bones and the occipital bone.",
+   "path": "Small extra bones within it (wormian bones) are common and must not be mistaken for fracture fragments."
+  },
+  {
+   "k": "ssqu_right",
+   "en": "Right squamous suture",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Joins the squamous part of the temporal bone and the parietal bone. The two bones overlap at an angle.",
+   "path": "The overlap can look like a fracture on axial slices. Compare with the other side and check the coronal plane."
+  },
+  {
+   "k": "ssqu_left",
+   "en": "Left squamous suture",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Joins the squamous part of the temporal bone and the parietal bone. The two bones overlap at an angle.",
+   "path": "The overlap can look like a fracture on axial slices. Compare with the other side and check the coronal plane."
+  },
+  {
+   "k": "par_right",
+   "en": "Right parietal bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the side and roof of the vault, between the coronal and lambdoid sutures. The two bones meet at the sagittal suture.",
+   "path": "Sutures have irregular, dense edges and typical positions; fractures are straight, sharp and dark. Fractures in the plane of the slice are missed on axial images, so check the other planes."
+  },
+  {
+   "k": "par_left",
+   "en": "Left parietal bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the side and roof of the vault, between the coronal and lambdoid sutures. The two bones meet at the sagittal suture.",
+   "path": "Sutures have irregular, dense edges and typical positions; fractures are straight, sharp and dark. Fractures in the plane of the slice are missed on axial images, so check the other planes."
+  },
+  {
+   "k": "temp_right",
+   "en": "Right temporal bone, squamous part",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin plate at the side of the skull, above the ear canal.",
+   "path": "A fracture here can tear the middle meningeal artery and cause an epidural hematoma, which has a biconvex shape."
+  },
+  {
+   "k": "temp_left",
+   "en": "Left temporal bone, squamous part",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin plate at the side of the skull, above the ear canal.",
+   "path": "A fracture here can tear the middle meningeal artery and cause an epidural hematoma, which has a biconvex shape."
+  },
+  {
+   "k": "petrous_right",
+   "en": "Right temporal bone, petrous part",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "A dense pyramid between the middle and posterior cranial fossae. It holds the inner ear, the carotid canal and the facial nerve.",
+   "path": "Look for fracture lines along or across the pyramid. Fractures that cross the inner ear more often cause deafness and facial palsy. Opacified air cells are the indirect sign."
+  },
+  {
+   "k": "petrous_left",
+   "en": "Left temporal bone, petrous part",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "A dense pyramid between the middle and posterior cranial fossae. It holds the inner ear, the carotid canal and the facial nerve.",
+   "path": "Look for fracture lines along or across the pyramid. Fractures that cross the inner ear more often cause deafness and facial palsy. Opacified air cells are the indirect sign."
+  },
+  {
+   "k": "mastb_right",
+   "en": "Right mastoid process and tympanic bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The part behind and below the ear canal, filled with air cells.",
+   "path": "Bruising behind the ear suggests a fracture here. Thinned or missing walls between the air cells suggest coalescent mastoiditis."
+  },
+  {
+   "k": "mastb_left",
+   "en": "Left mastoid process and tympanic bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The part behind and below the ear canal, filled with air cells.",
+   "path": "Bruising behind the ear suggests a fracture here. Thinned or missing walls between the air cells suggest coalescent mastoiditis."
+  },
+  {
+   "k": "occ",
+   "en": "Occipital bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the back of the skull and most of the posterior fossa, and surrounds the foramen magnum.",
+   "path": "A fracture that crosses a venous sinus carries a risk of sinus thrombosis and venous epidural hematoma."
+  },
+  {
+   "k": "ocon_right",
+   "en": "Right occipital condyle",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The joint surface beside the foramen magnum. It rests on the lateral mass of C1.",
+   "path": "Condyle fractures are easily missed. Check coronal and sagittal images after high-energy trauma."
+  },
+  {
+   "k": "ocon_left",
+   "en": "Left occipital condyle",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The joint surface beside the foramen magnum. It rests on the lateral mass of C1.",
+   "path": "Condyle fractures are easily missed. Check coronal and sagittal images after high-energy trauma."
+  },
+  {
+   "k": "clivus",
+   "en": "Clivus",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The sloping bone between the dorsum sellae and the foramen magnum, formed by the sphenoid and occipital bones. The sagittal plane shows it best.",
+   "path": "Look for bone destruction from metastasis or chordoma. A thin dense layer behind it after trauma suggests an epidural hematoma of the clivus."
+  },
+  {
+   "k": "sphb",
+   "en": "Sphenoid body",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The central part of the sphenoid bone around the sphenoid sinus.",
+   "path": "Check the walls of the sphenoid sinus in the bone window. A fluid level in the sinus after trauma points to a fracture here."
+  },
+  {
+   "k": "sella",
+   "en": "Sella turcica, floor",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin floor and front wall of the hollow that holds the pituitary gland. It is also the roof of the sphenoid sinus.",
+   "path": "An enlarged sella or a thin, sloping floor suggests a slow-growing mass. Compare with the gland in the brain window."
+  },
+  {
+   "k": "dors",
+   "en": "Dorsum sellae",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The plate of bone that forms the back wall of the sella. It continues down into the clivus.",
+   "path": "Long-standing raised intracranial pressure thins and erodes it."
+  },
+  {
+   "k": "pcp_right",
+   "en": "Right posterior clinoid process",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The upper outer corner of the dorsum sellae. The tentorium is attached to it.",
+   "path": "The third nerve passes close to it. Its shape differs between people and often between sides."
+  },
+  {
+   "k": "pcp_left",
+   "en": "Left posterior clinoid process",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The upper outer corner of the dorsum sellae. The tentorium is attached to it.",
+   "path": "The third nerve passes close to it. Its shape differs between people and often between sides."
+  },
+  {
+   "k": "tubs",
+   "en": "Tuberculum sellae",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The small ridge at the front edge of the sella, behind the shallow groove in front of the optic chiasm.",
+   "path": "Meningioma of this area lifts the optic nerves and chiasm. Look for thickened bone."
+  },
+  {
+   "k": "plan",
+   "en": "Planum sphenoidale",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The flat roof of the sphenoid sinus in front of the sella, at the back of the anterior cranial fossa.",
+   "path": "The bone is thin. A fracture through it can cause a leak of CSF into the nose."
+  },
+  {
+   "k": "lw_right",
+   "en": "Right lesser wing of the sphenoid",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the back edge of the anterior cranial fossa and the roof of the superior orbital fissure.",
+   "path": "A common site of meningioma, which often thickens the bone."
+  },
+  {
+   "k": "lw_left",
+   "en": "Left lesser wing of the sphenoid",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the back edge of the anterior cranial fossa and the roof of the superior orbital fissure.",
+   "path": "A common site of meningioma, which often thickens the bone."
+  },
+  {
+   "k": "acp_right",
+   "en": "Right anterior clinoid process",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The pointed inner end of the lesser wing. The optic canal lies medial to it and the internal carotid artery passes just behind and below.",
+   "path": "An air-filled process is a normal variant that matters before surgery. Look for destruction by an aneurysm and thickening from meningioma."
+  },
+  {
+   "k": "acp_left",
+   "en": "Left anterior clinoid process",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The pointed inner end of the lesser wing. The optic canal lies medial to it and the internal carotid artery passes just behind and below.",
+   "path": "An air-filled process is a normal variant that matters before surgery. Look for destruction by an aneurysm and thickening from meningioma."
+  },
+  {
+   "k": "gw_right",
+   "en": "Right greater wing of the sphenoid",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the front of the middle cranial fossa and the lateral wall of the orbit.",
+   "path": "Thickened bone with an outward displaced eye suggests meningioma. Fibrous dysplasia also thickens it, with a ground-glass pattern."
+  },
+  {
+   "k": "gw_left",
+   "en": "Left greater wing of the sphenoid",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Forms the front of the middle cranial fossa and the lateral wall of the orbit.",
+   "path": "Thickened bone with an outward displaced eye suggests meningioma. Fibrous dysplasia also thickens it, with a ground-glass pattern."
+  },
+  {
+   "k": "pter_right",
+   "en": "Right pterygoid process",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Two plates that point down from the sphenoid behind the maxilla. The chewing muscles start from them.",
+   "path": "A fracture of the pterygoid plates is present in Le Fort fractures, so check them in every facial injury."
+  },
+  {
+   "k": "pter_left",
+   "en": "Left pterygoid process",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Two plates that point down from the sphenoid behind the maxilla. The chewing muscles start from them.",
+   "path": "A fracture of the pterygoid plates is present in Le Fort fractures, so check them in every facial injury."
+  },
+  {
+   "k": "ethb",
+   "en": "Ethmoid bone",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Thin bone between the orbits: the cribriform plate, the crista galli, the walls of the ethmoid cells and the upper nasal septum. The nasal bones may be partly included.",
+   "path": "A fracture of the cribriform plate can cause a CSF leak through the nose. Coronal images show it best."
+  },
+  {
+   "k": "maxb",
+   "en": "Maxilla and palatine bones",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The bone around the maxillary sinuses and the lower nasal cavity, including the nasal conchae. The front of the face was removed from the public data to protect privacy.",
+   "path": "Head CT covers the face only partly. Request a dedicated facial CT if a facial fracture is suspected."
+  },
+  {
+   "k": "zyg_right",
+   "en": "Right zygomatic bone and lateral orbital rim",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The cheekbone. It forms the lateral wall and lower lateral edge of the orbit together with the frontal bone, the maxilla and the sphenoid.",
+   "path": "A blow to the cheek often breaks its connections to several bones at once. Compare the contour of both sides."
+  },
+  {
+   "k": "zyg_left",
+   "en": "Left zygomatic bone and lateral orbital rim",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The cheekbone. It forms the lateral wall and lower lateral edge of the orbit together with the frontal bone, the maxilla and the sphenoid.",
+   "path": "A blow to the cheek often breaks its connections to several bones at once. Compare the contour of both sides."
+  },
+  {
+   "k": "arch_right",
+   "en": "Right zygomatic arch",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin bridge of bone in front of the ear, over the temporalis muscle.",
+   "path": "It often breaks in three places and bends inward, which can block the opening of the mouth."
+  },
+  {
+   "k": "arch_left",
+   "en": "Left zygomatic arch",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The thin bridge of bone in front of the ear, over the temporalis muscle.",
+   "path": "It often breaks in three places and bends inward, which can block the opening of the mouth."
+  },
+  {
+   "k": "mand",
+   "en": "Mandible",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "Only the condylar process, the tip of the coronoid process and the upper ramus are in the scan. The condyle forms the temporomandibular joint.",
+   "path": "Check the condyles after facial trauma; fractures here are easily missed on head CT."
+  },
+  {
+   "k": "c1",
+   "en": "Atlas (C1)",
+   "sys": "Skull",
+   "hu": "Above about 300 HU, dense cortex above 1000 HU; use the bone window",
+   "tip": "The first cervical vertebra, at the lower edge of the scan. The occipital condyles rest on the lateral masses of C1.",
+   "path": "Do not skip the last slices: fractures of the craniocervical junction may be visible only here."
+  },
+  {
+   "k": "fs",
+   "en": "Frontal sinus",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Air spaces in the frontal bone above the orbits. Size varies greatly, and the sinus may be absent on one or both sides.",
+   "path": "An air–fluid level suggests acute sinusitis or, after trauma, a fracture."
+  },
+  {
+   "k": "eth_right",
+   "en": "Right ethmoid air cells",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Small air cells between the orbit and the nasal cavity. The paper-thin lamina papyracea separates them from the orbit. On the right side some cells are filled with soft tissue in this person.",
+   "path": "Infection can spread through the lamina papyracea into the orbit. Fluid here after trauma suggests a fracture of the medial orbital wall."
+  },
+  {
+   "k": "eth_left",
+   "en": "Left ethmoid air cells",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Small air cells between the orbit and the nasal cavity. The paper-thin lamina papyracea separates them from the orbit. On the right side some cells are filled with soft tissue in this person.",
+   "path": "Infection can spread through the lamina papyracea into the orbit. Fluid here after trauma suggests a fracture of the medial orbital wall."
+  },
+  {
+   "k": "nasal",
+   "en": "Nasal cavity",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The air space on both sides of the nasal septum, with the conchae on its lateral walls.",
+   "path": "A bent septum is common. A mass on one side only should be reported."
+  },
+  {
+   "k": "naso",
+   "en": "Nasopharynx",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "The air space behind the nasal cavity, below the sphenoid sinus and the clivus.",
+   "path": "Look at its symmetry on the last slices. A mass here in an adult, or fluid in the mastoid cells on one side, should raise concern for nasopharyngeal carcinoma."
+  },
+  {
+   "k": "sphs",
+   "en": "Sphenoid sinus",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Lies in the body of the sphenoid, below the sella and between the cavernous sinuses.",
+   "path": "An air–fluid level after trauma suggests a skull base fracture. It may also be seen in intubated patients."
+  },
+  {
+   "k": "maxs_right",
+   "en": "Right maxillary sinus",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Lies below the orbit. Only its upper part is in the scan.",
+   "path": "Fluid after trauma suggests a fracture of the orbital floor or the face. Fluid of high density is blood or thick mucus."
+  },
+  {
+   "k": "maxs_left",
+   "en": "Left maxillary sinus",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Lies below the orbit. Only its upper part is in the scan.",
+   "path": "Fluid after trauma suggests a fracture of the orbital floor or the face. Fluid of high density is blood or thick mucus."
+  },
+  {
+   "k": "mast_right",
+   "en": "Right mastoid air cells",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Air cells behind and above the ear canal, connected with the middle ear.",
+   "path": "Fluid here suggests mastoiditis or, after trauma, a temporal bone fracture. Mastoiditis can cause thrombosis of the nearby sigmoid sinus."
+  },
+  {
+   "k": "mast_left",
+   "en": "Left mastoid air cells",
+   "sys": "Air spaces",
+   "hu": "About −1000 HU; use the bone window",
+   "tip": "Air cells behind and above the ear canal, connected with the middle ear.",
+   "path": "Fluid here suggests mastoiditis or, after trauma, a temporal bone fracture. Mastoiditis can cause thrombosis of the nearby sigmoid sinus."
+  },
+  {
+   "k": "claus_right",
+   "en": "Right claustrum",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "A thin sheet of gray matter between the putamen and the insula, with the external capsule on its medial side and the extreme capsule on its lateral side.",
+   "path": "CT does not show it as a separate structure. Its label is placed halfway between the putamen and the insular cortex, so its borders are approximate."
+  },
+  {
+   "k": "claus_left",
+   "en": "Left claustrum",
+   "sys": "Deep gray matter",
+   "hu": "Gray matter, about 30–40 HU",
+   "tip": "A thin sheet of gray matter between the putamen and the insula, with the external capsule on its medial side and the extreme capsule on its lateral side.",
+   "path": "CT does not show it as a separate structure. Its label is placed halfway between the putamen and the insular cortex, so its borders are approximate."
+  }
+ ]
+}

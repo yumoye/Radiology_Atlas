@@ -1,0 +1,440 @@
+{
+ "cols": 354,
+ "rows": 272,
+ "n": 632,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 40,
+ "ext": "webp",
+ "faint": true,
+ "label": {
+  "scale": 1,
+  "cols": 354,
+  "rows": 272,
+  "n": 632,
+  "files": 40,
+  "smooth": 1
+ },
+ "pixel": [
+  1,
+  1
+ ],
+ "thick": 1,
+ "offset": -1024,
+ "regions": [
+  [
+   "Neck base",
+   0
+  ],
+  [
+   "Aortic arch",
+   66
+  ],
+  [
+   "Pulmonary arteries",
+   104
+  ],
+  [
+   "Heart",
+   158
+  ],
+  [
+   "Upper abdomen",
+   246
+  ],
+  [
+   "Renal arteries",
+   300
+  ],
+  [
+   "Lower abdomen",
+   340
+  ],
+  [
+   "Aortic bifurcation",
+   404
+  ],
+  [
+   "Pelvis",
+   455
+  ],
+  [
+   "Groin",
+   536
+  ]
+ ],
+ "systems": {
+  "Aorta": "#ff6b78",
+  "Arch branches": "#ffb86b",
+  "Celiac branches": "#f2ec7a",
+  "Mesenteric arteries": "#9ad48f",
+  "Renal arteries": "#6fe0d2",
+  "Pelvic & leg arteries": "#e58bff",
+  "Heart & pulmonary arteries": "#ff9d7a",
+  "Veins": "#5aa0ff"
+ },
+ "structures": [
+  {
+   "k": "ao_root",
+   "en": "Aortic root",
+   "sys": "Aorta",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the aortic valve to the sinotubular junction. The three sinuses bulge above the cusps, and the coronary arteries arise from two of them.",
+   "path": "Measure it in a plane at right angles to the vessel. Motion of the heart draws double contours here in a scan without ECG gating and can look like a dissection flap. The upper border is set by level; the image shows no line there."
+  },
+  {
+   "k": "ao_asc",
+   "en": "Ascending aorta",
+   "sys": "Aorta",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the sinotubular junction to the origin of the brachiocephalic trunk. The pulmonary trunk lies to its left and the superior vena cava to its right.",
+   "path": "A flap in this part makes a dissection Stanford type A, a surgical emergency. A crescent of dense wall on the scan without contrast suggests an intramural hematoma."
+  },
+  {
+   "k": "ao_arch",
+   "en": "Aortic arch",
+   "sys": "Aorta",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the brachiocephalic trunk to the left subclavian artery. It runs back and to the left over the pulmonary artery and the left main bronchus.",
+   "path": "Count the branches and follow each one to the edge of the scan: a flap can continue into them. A common origin of the brachiocephalic trunk and the left common carotid artery is a frequent variant."
+  },
+  {
+   "k": "ao_desc",
+   "en": "Descending thoracic aorta",
+   "sys": "Aorta",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the left subclavian artery to the diaphragm, first on the left of the spine and then in front of it.",
+   "path": "Traumatic rupture is most often at the isthmus, just beyond the left subclavian artery. A smooth bulge on the inner side of the isthmus can be a normal ductus bump. A flap that begins here makes a dissection type B."
+  },
+  {
+   "k": "ao_abd",
+   "en": "Abdominal aorta",
+   "sys": "Aorta",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the diaphragm to the division at about the level of L4. It lies in front of the spine, to the left of the inferior vena cava.",
+   "path": "A diameter of 3 cm or more is an aneurysm. Measure from outer wall to outer wall, because thrombus does not take up contrast and the open lumen can look normal. This case has a few small spots of calcium in the wall. The upper border is set by level."
+  },
+  {
+   "k": "bct",
+   "en": "Brachiocephalic trunk",
+   "sys": "Arch branches",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The first branch of the arch. It divides behind the right sternoclavicular joint into the right common carotid and right subclavian arteries.",
+   "path": "Check its origin for a flap or plaque. Very dense contrast in the vein beside it can cause streaks that cross the lumen."
+  },
+  {
+   "k": "cca_right",
+   "en": "Right common carotid artery",
+   "sys": "Arch branches",
+   "hu": "About 350–550 HU here",
+   "tip": "Runs up the neck beside the trachea and thyroid gland, medial to the internal jugular vein. It gives off no branch below its division.",
+   "path": "In a type A dissection, look for a flap or a poorly filled lumen, which puts the brain at risk. The scan ends below the carotid bifurcation."
+  },
+  {
+   "k": "cca_left",
+   "en": "Left common carotid artery",
+   "sys": "Arch branches",
+   "hu": "About 350–550 HU here",
+   "tip": "Runs up the neck beside the trachea and thyroid gland, medial to the internal jugular vein. It gives off no branch below its division.",
+   "path": "In a type A dissection, look for a flap or a poorly filled lumen, which puts the brain at risk. The scan ends below the carotid bifurcation."
+  },
+  {
+   "k": "sca_right",
+   "en": "Right subclavian artery",
+   "sys": "Arch branches",
+   "hu": "About 350–550 HU here",
+   "tip": "Arches over the top of the lung and runs between the anterior and middle scalene muscles to the outer border of the first rib.",
+   "path": "The usual narrowing lies near the origin, more often on the left. If it is severe, blood can run backward down the vertebral artery (subclavian steal). An aberrant right subclavian artery is the last branch of the arch and passes behind the esophagus."
+  },
+  {
+   "k": "sca_left",
+   "en": "Left subclavian artery",
+   "sys": "Arch branches",
+   "hu": "About 350–550 HU here",
+   "tip": "Arches over the top of the lung and runs between the anterior and middle scalene muscles to the outer border of the first rib.",
+   "path": "The usual narrowing lies near the origin, more often on the left. If it is severe, blood can run backward down the vertebral artery (subclavian steal). An aberrant right subclavian artery is the last branch of the arch and passes behind the esophagus."
+  },
+  {
+   "k": "va_right",
+   "en": "Right vertebral artery",
+   "sys": "Arch branches",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "Arises from the top of the subclavian artery and usually enters the transverse foramen of C6.",
+   "path": "Unequal size of the two sides is common and usually normal. The left one can arise directly from the arch."
+  },
+  {
+   "k": "va_left",
+   "en": "Left vertebral artery",
+   "sys": "Arch branches",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "Arises from the top of the subclavian artery and usually enters the transverse foramen of C6.",
+   "path": "Unequal size of the two sides is common and usually normal. The left one can arise directly from the arch."
+  },
+  {
+   "k": "celiac",
+   "en": "Celiac trunk",
+   "sys": "Celiac branches",
+   "hu": "About 350–550 HU here",
+   "tip": "The first front branch of the abdominal aorta. It divides into the left gastric, common hepatic and splenic arteries.",
+   "path": "A hooked narrowing at the upper side comes from the median arcuate ligament and is stronger in expiration. In this case the trunk runs steeply downward."
+  },
+  {
+   "k": "lga",
+   "en": "Left gastric artery",
+   "sys": "Celiac branches",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "The smallest branch of the celiac trunk. It climbs toward the esophagus and then follows the lesser curvature of the stomach.",
+   "path": "A frequent source of bleeding from a gastric ulcer. Look for contrast that leaks into the stomach."
+  },
+  {
+   "k": "cha",
+   "en": "Common hepatic artery",
+   "sys": "Celiac branches",
+   "hu": "About 350–550 HU here",
+   "tip": "Runs to the right along the upper border of the pancreas and divides into the gastroduodenal artery and the proper hepatic artery.",
+   "path": "Tumor of the pancreatic head that surrounds it matters for surgery. Describe the angle of contact."
+  },
+  {
+   "k": "pha",
+   "en": "Hepatic artery beyond the gastroduodenal artery",
+   "sys": "Celiac branches",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "Climbs in the hepatoduodenal ligament, in front of the portal vein and to the left of the bile duct.",
+   "path": "In this case it supplies mainly the left side, because the right liver has an artery from the superior mesenteric artery."
+  },
+  {
+   "k": "gda",
+   "en": "Gastroduodenal artery",
+   "sys": "Celiac branches",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "Runs down behind the first part of the duodenum, along the front of the pancreatic head.",
+   "path": "It bleeds when an ulcer of the back wall of the duodenum erodes it. In a narrowing of the celiac trunk it enlarges and carries blood back from the superior mesenteric artery."
+  },
+  {
+   "k": "splenic",
+   "en": "Splenic artery",
+   "sys": "Celiac branches",
+   "hu": "About 350–550 HU here",
+   "tip": "Winds along the upper border of the pancreas to the hilum of the spleen.",
+   "path": "The most common site of an aneurysm of a visceral artery. After pancreatitis, look for a pseudoaneurysm."
+  },
+  {
+   "k": "sma",
+   "en": "Superior mesenteric artery",
+   "sys": "Mesenteric arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "Leaves the front of the aorta about 1 cm below the celiac trunk, passes over the left renal vein and the third part of the duodenum, and enters the mesentery.",
+   "path": "Always follow it to its end in acute abdominal pain: an embolus usually stops some centimeters beyond the origin, a thrombosis sits at the origin. Fat around it that is replaced by soft tissue suggests tumor or vasculitis."
+  },
+  {
+   "k": "sma_br",
+   "en": "Branches of the superior mesenteric artery",
+   "sys": "Mesenteric arteries",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "Jejunal and ileal arteries leave its left side; the middle colic, right colic and ileocolic arteries leave its right side.",
+   "path": "Use the coronal 10 mm projection to find a cut-off branch. All these branches share one label, and the thinnest are not labeled."
+  },
+  {
+   "k": "rrha",
+   "en": "Right hepatic artery from the superior mesenteric artery",
+   "sys": "Mesenteric arteries",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "A normal variant, seen in about 10% of people: the artery of the right liver leaves the superior mesenteric artery and climbs behind the portal vein.",
+   "path": "Mention it before surgery of the pancreas or liver, because it runs behind the pancreatic head and can be injured there. Here it is well seen in the coronal 10 mm projection."
+  },
+  {
+   "k": "ima",
+   "en": "Inferior mesenteric artery",
+   "sys": "Mesenteric arteries",
+   "hu": "About 150–400 HU here: a vessel of 1–3 mm is averaged with its surroundings and looks less dense than a large one",
+   "tip": "Leaves the front left side of the aorta about 3–4 cm above its division and supplies the left colon and upper rectum.",
+   "path": "It is often closed in an aneurysm of the abdominal aorta without symptoms. After stent graft repair it is a common source of a type II endoleak."
+  },
+  {
+   "k": "renal_right",
+   "en": "Right renal artery",
+   "sys": "Renal arteries",
+   "hu": "About 350–550 HU here",
+   "tip": "Leaves the side of the aorta at about L1 to L2, just below the superior mesenteric artery. The right one passes behind the inferior vena cava.",
+   "path": "Look for plaque at the origin in older people and for a string-of-beads shape in the middle part in fibromuscular dysplasia. Extra renal arteries are common, so follow the aorta down to the pelvis."
+  },
+  {
+   "k": "renal_left",
+   "en": "Left renal artery",
+   "sys": "Renal arteries",
+   "hu": "About 350–550 HU here",
+   "tip": "Leaves the side of the aorta at about L1 to L2, just below the superior mesenteric artery. The right one passes behind the inferior vena cava.",
+   "path": "Look for plaque at the origin in older people and for a string-of-beads shape in the middle part in fibromuscular dysplasia. Extra renal arteries are common, so follow the aorta down to the pelvis."
+  },
+  {
+   "k": "cia_right",
+   "en": "Right common iliac artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the division of the aorta to the front of the sacroiliac joint, where it divides into the external and internal iliac arteries.",
+   "path": "Aneurysms of the abdominal aorta often continue here. Note diameter, bends and calcium before a stent graft."
+  },
+  {
+   "k": "cia_left",
+   "en": "Left common iliac artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "From the division of the aorta to the front of the sacroiliac joint, where it divides into the external and internal iliac arteries.",
+   "path": "Aneurysms of the abdominal aorta often continue here. Note diameter, bends and calcium before a stent graft."
+  },
+  {
+   "k": "eia_right",
+   "en": "Right external iliac artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "Follows the medial border of the psoas muscle to the inguinal ligament.",
+   "path": "The access route for stent grafts and catheters. Blood above the inguinal ligament after a puncture can spread behind the peritoneum."
+  },
+  {
+   "k": "eia_left",
+   "en": "Left external iliac artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "Follows the medial border of the psoas muscle to the inguinal ligament.",
+   "path": "The access route for stent grafts and catheters. Blood above the inguinal ligament after a puncture can spread behind the peritoneum."
+  },
+  {
+   "k": "iia_right",
+   "en": "Right internal iliac artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 350–550 HU here",
+   "tip": "Runs down and back into the pelvis and supplies its organs, wall and the buttock.",
+   "path": "In a pelvic fracture, look for contrast that leaks near its branches. Small branches are not labeled."
+  },
+  {
+   "k": "iia_left",
+   "en": "Left internal iliac artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 350–550 HU here",
+   "tip": "Runs down and back into the pelvis and supplies its organs, wall and the buttock.",
+   "path": "In a pelvic fracture, look for contrast that leaks near its branches. Small branches are not labeled."
+  },
+  {
+   "k": "cfa_right",
+   "en": "Right common femoral artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The continuation of the external iliac artery below the inguinal ligament. It lies in front of the femoral head, lateral to the vein.",
+   "path": "The usual puncture site. Check for a pseudoaneurysm or a fistula to the vein afterwards. On the left it divides early in this case, at the level of the femoral head. The upper border is set by level."
+  },
+  {
+   "k": "cfa_left",
+   "en": "Left common femoral artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The continuation of the external iliac artery below the inguinal ligament. It lies in front of the femoral head, lateral to the vein.",
+   "path": "The usual puncture site. Check for a pseudoaneurysm or a fistula to the vein afterwards. On the left it divides early in this case, at the level of the femoral head. The upper border is set by level."
+  },
+  {
+   "k": "sfa_right",
+   "en": "Right superficial femoral artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The front and medial branch at the division. It runs down the thigh to the knee and supplies the lower leg.",
+   "path": "A common place of narrowing and occlusion in peripheral arterial disease, mostly in the lower thigh, below this scan."
+  },
+  {
+   "k": "sfa_left",
+   "en": "Left superficial femoral artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The front and medial branch at the division. It runs down the thigh to the knee and supplies the lower leg.",
+   "path": "A common place of narrowing and occlusion in peripheral arterial disease, mostly in the lower thigh, below this scan."
+  },
+  {
+   "k": "pfa_right",
+   "en": "Right deep femoral artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 350–550 HU here",
+   "tip": "The branch that leaves to the back and outside. It supplies the muscles of the thigh.",
+   "path": "When the superficial femoral artery is closed, it carries the blood to the leg through collaterals, so its origin must be judged."
+  },
+  {
+   "k": "pfa_left",
+   "en": "Left deep femoral artery",
+   "sys": "Pelvic & leg arteries",
+   "hu": "About 350–550 HU here",
+   "tip": "The branch that leaves to the back and outside. It supplies the muscles of the thigh.",
+   "path": "When the superficial femoral artery is closed, it carries the blood to the leg through collaterals, so its origin must be judged."
+  },
+  {
+   "k": "pa",
+   "en": "Pulmonary trunk",
+   "sys": "Heart & pulmonary arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "Leaves the right ventricle in front and to the left of the ascending aorta and divides below the arch.",
+   "path": "In a scan timed for the aorta it is often filled as well, so look for emboli. A trunk wider than the ascending aorta suggests pulmonary hypertension. The border to the right heart and to both branches is set by position."
+  },
+  {
+   "k": "pa_right",
+   "en": "Right pulmonary artery",
+   "sys": "Heart & pulmonary arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "Passes behind the ascending aorta and the superior vena cava to the right hilum.",
+   "path": "Saddle emboli lie across the division of the trunk. Branches in the lung are not labeled."
+  },
+  {
+   "k": "pa_left",
+   "en": "Left pulmonary artery",
+   "sys": "Heart & pulmonary arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "Arches over the left main bronchus to the left hilum, below the aortic arch.",
+   "path": "The ductus ligament joins it to the aorta near the isthmus. Branches in the lung are not labeled."
+  },
+  {
+   "k": "la",
+   "en": "Left atrium and pulmonary veins",
+   "sys": "Heart & pulmonary arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The chamber farthest back, in front of the esophagus and the descending aorta. The pulmonary veins enter from both sides.",
+   "path": "In arterial embolism, look for a clot in the left atrial appendage. Slow filling can imitate a clot. Veins and atrium share one label, because the image shows no border."
+  },
+  {
+   "k": "lv",
+   "en": "Left ventricle, cavity",
+   "sys": "Heart & pulmonary arteries",
+   "hu": "About 400–550 HU here; above about 250 HU is usually enough to judge the aorta",
+   "tip": "The cavity filled with contrast. The dark spots inside are the papillary muscles.",
+   "path": "Look for a thin wall or a clot at the apex as the source of an embolus. The borders to the left atrium and the aortic root are drawn at the narrowest place, because the valves are hardly visible."
+  },
+  {
+   "k": "rh",
+   "en": "Right atrium and right ventricle",
+   "sys": "Heart & pulmonary arteries",
+   "hu": "Uneven, about 250–900 HU: dense contrast from the arm mixes with blood without contrast from the legs",
+   "tip": "The front and right part of the heart. Both chambers share one label, because the tricuspid valve cannot be seen here.",
+   "path": "The uneven filling is normal in an early scan and must not be read as a clot."
+  },
+  {
+   "k": "svc",
+   "en": "Superior vena cava",
+   "sys": "Veins",
+   "hu": "About 700–1000 HU and more here: undiluted contrast from the arm",
+   "tip": "Runs down on the right of the ascending aorta to the right atrium.",
+   "path": "Its streaks can cross the ascending aorta and imitate a flap. Use a wide window."
+  },
+  {
+   "k": "bcv_right",
+   "en": "Right brachiocephalic vein",
+   "sys": "Veins",
+   "hu": "Above 1000 HU here: undiluted contrast from the arm",
+   "tip": "Short and steep, formed behind the sternoclavicular joint by the subclavian and internal jugular veins.",
+   "path": "This is why contrast is better given in the right arm for the aortic arch: the dense left vein would cross in front of its branches."
+  },
+  {
+   "k": "bcv_left",
+   "en": "Left brachiocephalic vein",
+   "sys": "Veins",
+   "hu": "About 80–200 HU here: hardly filled, because the contrast was given on the right",
+   "tip": "Crosses in front of the arch branches to the superior vena cava.",
+   "path": "Do not take the less dense vein in front of the arch for a mass or a hematoma."
+  }
+ ]
+}

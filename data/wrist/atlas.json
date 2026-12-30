@@ -1,0 +1,617 @@
+{
+ "cols": 312,
+ "rows": 138,
+ "n": 292,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 19,
+ "label": {
+  "scale": 1,
+  "cols": 312,
+  "rows": 138,
+  "n": 292,
+  "files": 19,
+  "smooth": 1
+ },
+ "pixel": [
+  0.3,
+  0.3
+ ],
+ "faint": true,
+ "thick": 0.3,
+ "offset": -1024,
+ "regions": [
+  [
+   "Metacarpals and palm",
+   0
+  ],
+  [
+   "Carpometacarpal joints",
+   74
+  ],
+  [
+   "Carpal tunnel and distal row",
+   104
+  ],
+  [
+   "Proximal row",
+   142
+  ],
+  [
+   "Radiocarpal joint and TFCC",
+   180
+  ],
+  [
+   "Distal forearm",
+   214
+  ]
+ ],
+ "systems": {
+  "Ligaments & TFCC": "#ffc46b",
+  "Cartilage": "#4fd8d0",
+  "Flexor tendons": "#c49bff",
+  "Extensor tendons": "#f0a6e8",
+  "Nerves": "#f2ec7a",
+  "Vessels": "#ff6b78",
+  "Bones": "#c5ccd6",
+  "Hand muscles": "#ff9d7a",
+  "Forearm muscles": "#9ad48f",
+  "Fat & skin": "#a9b3a0"
+ },
+ "structures": [
+  {
+   "k": "tfcc",
+   "en": "Triangular fibrocartilage disc",
+   "sys": "Ligaments & TFCC",
+   "hu": "Gray, about 290 to 350, between tendon and cartilage. Darker than the cartilage around it",
+   "tip": "A disc between the ulnar head and the lunate and triquetrum. It starts at the ulnar edge of the radius, blends with the dorsal and palmar radioulnar ligaments and is fixed to the fovea and styloid process of the ulna. The complex cushions the ulnar side and stabilizes the distal radioulnar joint.",
+   "path": "Look at the thin center, the attachment to the radius and the attachment to the fovea on coronal slices. Findings here are common without pain and increase with age: in a systematic review that also counted cadaver wrists, 15% of wrists without symptoms had an abnormality under the age of 30 and 49% at 70 or older. The disc attaches to the cartilage of the radius, so a bright line there is normal. The label covers the disc; the tissue toward the styloid belongs to the label of the capsule."
+  },
+  {
+   "k": "sl",
+   "en": "Scapholunate ligament",
+   "sys": "Ligaments & TFCC",
+   "hu": "Gray, about 290 to 350, between tendon and cartilage",
+   "tip": "A C-shaped ligament that joins scaphoid and lunate. It has a dorsal, a palmar and a thin proximal (membranous) part. The dorsal part, about 3 mm thick, is the strongest.",
+   "path": "Check the dorsal part on axial slices. A complete tear lets the scaphoid tilt toward the palm and the lunate toward the back of the hand (dorsal intercalated segment instability, DISI). The proximal part often looks triangular on coronal slices, as here, and bright cartilage beside it should not be read as a tear."
+  },
+  {
+   "k": "lt",
+   "en": "Lunotriquetral ligament",
+   "sys": "Ligaments & TFCC",
+   "hu": "Gray, about 290 to 350, between tendon and cartilage",
+   "tip": "Joins lunate and triquetrum. Like its scapholunate partner it is C-shaped, but here the palmar part is the strongest.",
+   "path": "It is thin and hard to see, so a normal ligament can look incomplete. A tear can go with ulnar impaction and TFCC damage. The label is approximate."
+  },
+  {
+   "k": "dorsal",
+   "en": "Wrist capsule with its dorsal and palmar ligaments",
+   "sys": "Ligaments & TFCC",
+   "hu": "Gray, about 300 to 360, with darker stripes on the palmar side",
+   "tip": "Dorsal side: the dorsal radiocarpal and dorsal intercarpal ligaments form a sideways V with its tip on the triquetrum. Palmar side: the radioscaphocapitate, long and short radiolunate, ulnolunate and ulnotriquetral ligaments are the stronger bands and form the floor of the carpal tunnel. Ulnar side: the ulnar collateral tissue, the meniscus homologue and the floor of the extensor carpi ulnaris sheath.",
+   "path": "The radioscaphocapitate ligament crosses the waist of the scaphoid. Over the capitolunate joint the palmar capsule has a weak area (space of Poirier), which opens in lunate and perilunate dislocation. Dorsal ganglion cysts often have a stalk to the scapholunate ligament, and avulsion of the dorsal ligaments causes the common chip fracture on the back of the triquetrum. The bands pass into each other without a visible border on this scan, so they share one label."
+  },
+  {
+   "k": "fr",
+   "en": "Flexor retinaculum (transverse carpal ligament)",
+   "sys": "Ligaments & TFCC",
+   "hu": "Gray, about 290",
+   "tip": "The roof of the carpal tunnel. It runs from the scaphoid tubercle and the trapezium to the pisiform and the hook of the hamate.",
+   "path": "Palmar bowing is one sign of raised pressure in the tunnel. After carpal tunnel release a gap or scar is expected here. The thenar muscles arise from it, and its limits toward them and toward the forearm fascia are approximate."
+  },
+  {
+   "k": "er",
+   "en": "Extensor retinaculum",
+   "sys": "Ligaments & TFCC",
+   "hu": "Bright here, about 440",
+   "tip": "A band across the back of the wrist that holds the extensor tendons down. Septa from it form six compartments.",
+   "path": "Compartments from thumb to little finger: 1 APL and EPB, 2 ECRL and ECRB, 3 EPL, 4 extensor digitorum and extensor indicis, 5 extensor digiti minimi, 6 ECU. Fluid around a tendon in its compartment suggests tenosynovitis. Only the part with a clear edge is labeled."
+  },
+  {
+   "k": "sheath",
+   "en": "Tissue between the flexor tendons",
+   "sys": "Ligaments & TFCC",
+   "hu": "Gray, about 270",
+   "tip": "Synovium and loose connective tissue fill the carpal tunnel between the nine flexor tendons and the median nerve.",
+   "path": "It becomes thick and bright in tenosynovitis, for example in rheumatoid arthritis, and can then compress the median nerve. The label is a region, not a single structure."
+  },
+  {
+   "k": "c_rc",
+   "en": "Radiocarpal cartilage",
+   "sys": "Cartilage",
+   "hu": "Bright, about 460 to 520. Joint fluid can be brighter still",
+   "tip": "Cartilage of the distal radius and of the facing surfaces of scaphoid and lunate. The two layers touch here and have one label.",
+   "path": "In scapholunate advanced collapse (SLAC), loss starts between the radial styloid and the scaphoid; the radiolunate joint is usually spared for long."
+  },
+  {
+   "k": "c_mc",
+   "en": "Midcarpal and intercarpal cartilage",
+   "sys": "Cartilage",
+   "hu": "Bright, about 460 to 520. Joint fluid can be brighter still",
+   "tip": "Cartilage between the two carpal rows and between neighboring carpal bones, including the joint of the scaphoid with trapezium and trapezoid.",
+   "path": "Many lunates have a second facet for the hamate (type II lunate, 11 of 22 wrists in one MRI study). Cartilage damage at the tip of the hamate was more frequent in those wrists. The midcarpal joint is a separate compartment, so contrast that passes from the radiocarpal joint indicates a defect in between."
+  },
+  {
+   "k": "c_cmc",
+   "en": "Carpometacarpal cartilage, 2nd to 5th",
+   "sys": "Cartilage",
+   "hu": "Bright, about 460 to 520. Joint fluid can be brighter still",
+   "tip": "Joints between the distal carpal row and the bases of the 2nd to 5th metacarpals, together with the joints between these bases.",
+   "path": "The 2nd and 3rd joints hardly move, the 4th and 5th do. Fracture dislocation is easy to miss on radiographs and most often involves the 4th and 5th."
+  },
+  {
+   "k": "c_cmc1",
+   "en": "Thumb carpometacarpal cartilage",
+   "sys": "Cartilage",
+   "hu": "Bright, about 460 to 520. Joint fluid can be brighter still",
+   "tip": "The saddle joint between trapezium and 1st metacarpal.",
+   "path": "One of the most common sites of osteoarthritis in the hand. Look for lost cartilage, osteophytes and subluxation of the metacarpal base toward the radial side."
+  },
+  {
+   "k": "c_druj",
+   "en": "Distal radioulnar cartilage",
+   "sys": "Cartilage",
+   "hu": "Bright, about 460 to 520. Joint fluid can be brighter still",
+   "tip": "Cartilage of the ulnar head and of the sigmoid notch of the radius. The radius turns around the ulnar head in pronation and supination.",
+   "path": "Judge the position of the ulnar head in the notch on axial slices, and keep the rotation of the forearm in mind before calling subluxation. Only the parts with a clear bright signal are labeled."
+  },
+  {
+   "k": "c_pt",
+   "en": "Pisotriquetral cartilage",
+   "sys": "Cartilage",
+   "hu": "Bright, about 460 to 520. Joint fluid can be brighter still",
+   "tip": "Joint between pisiform and triquetrum. It often communicates with the radiocarpal joint.",
+   "path": "Osteoarthritis here causes pain at the palmar ulnar side of the wrist. Some fluid in its recess is common."
+  },
+  {
+   "k": "fcr",
+   "en": "Flexor carpi radialis tendon",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "Runs in its own tunnel beside the trapezium, outside the carpal tunnel, to the base of the 2nd metacarpal.",
+   "path": "Tendinopathy goes with osteoarthritis of the joint between scaphoid, trapezium and trapezoid. At the wrist the tendon guides the eye to the radial artery on its radial side."
+  },
+  {
+   "k": "fpl",
+   "en": "Flexor pollicis longus tendon",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The most radial tendon in the carpal tunnel. In the hand it passes between the thenar muscles to the thumb.",
+   "path": "Can fray and rupture on the edge of a palmar plate after fracture of the distal radius, or on an osteophyte of the scaphoid."
+  },
+  {
+   "k": "fdp2",
+   "en": "Flexor digitorum profundus tendon, index finger",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The deep flexors bend the end joints of the fingers and lie on the floor of the carpal tunnel. The index finger tendon is separate from the others far up the forearm.",
+   "path": "A tendon that ends early with a gap and fluid is torn; look for the retracted end toward the wrist."
+  },
+  {
+   "k": "fdp3",
+   "en": "Flexor digitorum profundus tendon, middle finger",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The deep flexors bend the end joints of the fingers and lie on the floor of the carpal tunnel. ",
+   "path": "The lumbrical muscles arise from the deep tendons just beyond the tunnel."
+  },
+  {
+   "k": "fdp45",
+   "en": "Flexor digitorum profundus tendons, ring and little fingers",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The deep flexors bend the end joints of the fingers and lie on the floor of the carpal tunnel. These two run together in the wrist and separate in the palm.",
+   "path": "The tendon for the little finger can fray on a fractured hook of the hamate. The two tendons share one label."
+  },
+  {
+   "k": "fds2",
+   "en": "Flexor digitorum superficialis tendon, index finger",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The superficial flexors bend the middle joints of the fingers. In the carpal tunnel the tendons of the middle and ring fingers lie in front of those of the index and little fingers. ",
+   "path": "Follow each tendon over several slices to tell it from its deep partner."
+  },
+  {
+   "k": "fds3",
+   "en": "Flexor digitorum superficialis tendon, middle finger",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The superficial flexors bend the middle joints of the fingers. In the carpal tunnel the tendons of the middle and ring fingers lie in front of those of the index and little fingers. ",
+   "path": "It lies just behind the median nerve. A nerve is brighter than a tendon and shows bundles."
+  },
+  {
+   "k": "fds4",
+   "en": "Flexor digitorum superficialis tendon, ring finger",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The superficial flexors bend the middle joints of the fingers. In the carpal tunnel the tendons of the middle and ring fingers lie in front of those of the index and little fingers. ",
+   "path": "Often used as a graft for tendon transfer."
+  },
+  {
+   "k": "fds5",
+   "en": "Flexor digitorum superficialis tendon, little finger",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "The superficial flexors bend the middle joints of the fingers. In the carpal tunnel the tendons of the middle and ring fingers lie in front of those of the index and little fingers. The tendon of the little finger is thin.",
+   "path": "It is small or absent in some people, so a thin tendon alone is not a tear. The label has a gap where the tendon could not be told from its neighbors."
+  },
+  {
+   "k": "fcu",
+   "en": "Flexor carpi ulnaris tendon",
+   "sys": "Flexor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "Ends at the pisiform, which lies in the tendon like a sesamoid bone. Ligaments continue the pull to the hamate and the 5th metacarpal.",
+   "path": "A common site of calcific tendinitis. It guides the eye to the ulnar nerve and artery, which lie on its radial side."
+  },
+  {
+   "k": "apl",
+   "en": "Abductor pollicis longus and extensor pollicis brevis tendons",
+   "sys": "Extensor tendons",
+   "hu": "Dark with gray stripes, about 130",
+   "tip": "Compartment 1, on the radial side of the radial styloid. The abductor often has several slips, which give the striped look.",
+   "path": "De Quervain tenosynovitis: thick tendons, fluid and edema around them at the styloid. Report a septum inside the compartment if one is visible, since it matters for injection and surgery. The thin short extensor could not be followed separately."
+  },
+  {
+   "k": "ecrl",
+   "en": "Extensor carpi radialis longus tendon",
+   "sys": "Extensor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "Compartment 2, the more radial of the two tendons. Ends at the base of the 2nd metacarpal.",
+   "path": "Bony prominence at the base of the 2nd and 3rd metacarpals (carpal boss) can irritate the ends of these tendons."
+  },
+  {
+   "k": "ecrb",
+   "en": "Extensor carpi radialis brevis tendon",
+   "sys": "Extensor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "Compartment 2, next to the dorsal tubercle of the radius (Lister tubercle). Ends at the base of the 3rd metacarpal.",
+   "path": "Where compartment 1 crosses compartment 2, a few centimeters above the wrist, friction causes intersection syndrome. The coverage of a wrist MRI may stop short of it."
+  },
+  {
+   "k": "epl",
+   "en": "Extensor pollicis longus tendon",
+   "sys": "Extensor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "Compartment 3. It turns around the ulnar side of the Lister tubercle and crosses the tendons of compartment 2 on its way to the thumb.",
+   "path": "Can rupture weeks after a fracture of the distal radius, even one without displacement. The label stops where the tendon crosses the others and turns gray."
+  },
+  {
+   "k": "ed",
+   "en": "Extensor digitorum and extensor indicis tendons",
+   "sys": "Extensor tendons",
+   "hu": "Dark with gray parts, about 110",
+   "tip": "Compartment 4. The extensor indicis lies deep to the tendons of the fingers.",
+   "path": "Tenosynovitis is frequent in rheumatoid arthritis. The tendons lie close together here and share one label."
+  },
+  {
+   "k": "edm",
+   "en": "Extensor digiti minimi tendon",
+   "sys": "Extensor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "Compartment 5, over the distal radioulnar joint.",
+   "path": "In rheumatoid arthritis it is often the first extensor tendon to rupture over a prominent ulnar head."
+  },
+  {
+   "k": "ecu",
+   "en": "Extensor carpi ulnaris tendon",
+   "sys": "Extensor tendons",
+   "hu": "Dark with a gray center, about 130",
+   "tip": "Compartment 6, in a groove of the ulna, held by its own subsheath. Ends at the base of the 5th metacarpal.",
+   "path": "A gray center is common without disease, from the fiber structure and the magic angle effect. Tendinosis or a tear is more likely with thickening, fluid in the sheath or bright signal on T2-weighted images. The position in the groove changes with rotation of the forearm."
+  },
+  {
+   "k": "br",
+   "en": "Brachioradialis tendon",
+   "sys": "Extensor tendons",
+   "hu": "Dark, about 80 to 130",
+   "tip": "A flat tendon that ends at the radial styloid.",
+   "path": "It can pull the styloid fragment of a radius fracture. The superficial branch of the radial nerve comes out from under it in the forearm."
+  },
+  {
+   "k": "median",
+   "en": "Median nerve",
+   "sys": "Nerves",
+   "hu": "A little darker than muscle, about 360",
+   "tip": "Enters the carpal tunnel just under the flexor retinaculum, in front of the superficial flexor tendons. Its bundles are visible on axial slices.",
+   "path": "Signs of carpal tunnel syndrome: swelling at the level of the pisiform, flattening at the level of the hamate, bright signal on T2-weighted images and a bowed retinaculum. Cut-off values for its area differ between studies, and the diagnosis rests on symptoms and nerve conduction. A nerve that divides early (bifid nerve) often comes with a persistent median artery."
+  },
+  {
+   "k": "ulnarn",
+   "en": "Ulnar nerve",
+   "sys": "Nerves",
+   "hu": "A little darker than muscle, about 360",
+   "tip": "Runs with the ulnar artery on the radial side of the flexor carpi ulnaris tendon and the pisiform, then through the Guyon canal, in front of the flexor retinaculum.",
+   "path": "Look for a ganglion, a fracture of the hook of the hamate or an aneurysm of the ulnar artery that presses on it. Its deep and superficial branches beyond the pisiform are not labeled."
+  },
+  {
+   "k": "ra",
+   "en": "Radial artery",
+   "sys": "Vessels",
+   "hu": "Dark to gray here, about 180",
+   "tip": "Lies between the brachioradialis and flexor carpi radialis tendons, then turns back through the anatomic snuffbox over the scaphoid and trapezium.",
+   "path": "Its branches enter the distal part and the back of the scaphoid, so a fracture can cut off the proximal pole. The bright spots beside the artery are its companion veins."
+  },
+  {
+   "k": "ua",
+   "en": "Ulnar artery",
+   "sys": "Vessels",
+   "hu": "Dark to gray here, about 130",
+   "tip": "Runs with the ulnar nerve through the Guyon canal and forms the superficial palmar arch.",
+   "path": "Repeated blows against the hook of the hamate can cause clots or an aneurysm (hypothenar hammer syndrome)."
+  },
+  {
+   "k": "ceph",
+   "en": "Cephalic vein",
+   "sys": "Vessels",
+   "hu": "Gray, about 310 to 360 in the larger veins here",
+   "tip": "Starts on the back of the hand, crosses the snuffbox and runs up the radial side of the forearm.",
+   "path": "The superficial branch of the radial nerve lies beside it, a risk with punctures at the wrist."
+  },
+  {
+   "k": "dvein",
+   "en": "Dorsal veins of the hand and wrist",
+   "sys": "Vessels",
+   "hu": "Gray, about 310 to 360 in the larger veins here",
+   "tip": "Superficial veins between skin and extensor tendons. They drain into the cephalic and basilic veins.",
+   "path": "Follow a round bright structure over several slices: a vein is a tube, a ganglion is not."
+  },
+  {
+   "k": "basil",
+   "en": "Basilic vein",
+   "sys": "Vessels",
+   "hu": "Gray, about 310 to 360 in the larger veins here",
+   "tip": "Runs up the ulnar side of the forearm.",
+   "path": "Its bright signal here comes from inflow."
+  },
+  {
+   "k": "vessel",
+   "en": "Small vessels",
+   "sys": "Vessels",
+   "hu": "Bright, often above 500",
+   "tip": "Small veins and arteries with a clear edge, grouped in one label.",
+   "path": "Many smaller vessels are not labeled."
+  },
+  {
+   "k": "radius",
+   "en": "Radius",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Carries the scaphoid and lunate and forms the sigmoid notch for the ulnar head. The Lister tubercle on its back separates compartments 2 and 3.",
+   "path": "Fractures of the distal radius are among the most common of all. On MRI look for marrow edema, a step in the joint surface and associated tears of the scapholunate ligament and TFCC."
+  },
+  {
+   "k": "ulna",
+   "en": "Ulna",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The head faces the radius; the disc lies between it and the carpus. The fovea, at the base of the styloid process, is the main anchor of the TFCC.",
+   "path": "Positive ulnar variance, an ulna that is longer than the radius at the wrist, goes with ulnar impaction: edema or cysts in the lunate, triquetrum and ulnar head. Variance changes with rotation of the forearm. Small bright spots in the ulnar head here are vessels or tiny cysts."
+  },
+  {
+   "k": "scaphoid",
+   "en": "Scaphoid",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The largest bone of the proximal row and the link between both rows.",
+   "path": "Accounts for about 70 to 80% of carpal fractures, most at the waist. Blood enters distally, so the proximal pole is at risk of osteonecrosis and nonunion. MRI shows fractures that radiographs miss."
+  },
+  {
+   "k": "lunate",
+   "en": "Lunate",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The center of the proximal row, between radius and capitate.",
+   "path": "Kienböck disease is osteonecrosis of the lunate, first with loss of normal marrow signal, later with collapse. Edema only at the proximal ulnar corner fits ulnar impaction better. In this case small bright spots lie near the palmar surface; they look like small cysts or vessel channels."
+  },
+  {
+   "k": "triquetrum",
+   "en": "Triquetrum",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The ulnar bone of the proximal row. The pisiform sits on its palmar surface.",
+   "path": "A chip fracture of its back is common after a fall and is best seen on lateral radiographs or CT."
+  },
+  {
+   "k": "pisiform",
+   "en": "Pisiform",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Lies in the tendon of the flexor carpi ulnaris.",
+   "path": "A landmark for the entrance of the carpal tunnel and the Guyon canal."
+  },
+  {
+   "k": "trapezium",
+   "en": "Trapezium",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Carries the thumb. Its ridge gives attachment to the flexor retinaculum, and the flexor carpi radialis tendon runs beside it.",
+   "path": "Look at both of its joints, with the 1st metacarpal and with the scaphoid, for osteoarthritis."
+  },
+  {
+   "k": "trapezoid",
+   "en": "Trapezoid",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "A wedge between trapezium, capitate, scaphoid and the 2nd metacarpal.",
+   "path": "The carpal bone that fractures least often."
+  },
+  {
+   "k": "capitate",
+   "en": "Capitate",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The largest carpal bone. Its head fits into the cup of scaphoid and lunate.",
+   "path": "On a sagittal slice radius, lunate, capitate and 3rd metacarpal lie nearly in one line. A break in this line points to carpal instability or perilunate dislocation. The small bright spots here are probably vessel channels or tiny cysts."
+  },
+  {
+   "k": "hamate",
+   "en": "Hamate",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The ulnar bone of the distal row, with a hook on its palmar side.",
+   "path": "Fracture of the hook happens in golf, tennis and baseball and is easily missed on radiographs. Check the hook on axial slices, and the nearby ulnar nerve and flexor tendons."
+  },
+  {
+   "k": "mc1",
+   "en": "1st metacarpal",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Bone of the thumb, turned toward the palm. Only the base and the shaft are in the images.",
+   "path": "Fractures of its base that enter the joint are the Bennett (two parts) and Rolando (more parts) fractures."
+  },
+  {
+   "k": "mc2",
+   "en": "2nd metacarpal",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Its base is notched and fits firmly around the trapezoid. Only the base and the shaft are in the images.",
+   "path": "The flexor and extensor carpi radialis tendons (FCR and ECRL) end here."
+  },
+  {
+   "k": "mc3",
+   "en": "3rd metacarpal",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Has a short styloid process at the back of its base. Only the base and the shaft are in the images.",
+   "path": "An extra ossicle or a bony spur here is a carpal boss, sometimes with edema."
+  },
+  {
+   "k": "mc4",
+   "en": "4th metacarpal",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "The thinnest shaft. Only the base and the shaft are in the images.",
+   "path": "Its base joins the hamate, and often the capitate."
+  },
+  {
+   "k": "mc5",
+   "en": "5th metacarpal",
+   "sys": "Bones",
+   "hu": "Dark, about 100: the fat signal of the marrow is suppressed, and cortical bone is dark on every sequence",
+   "tip": "Joins the hamate in a mobile saddle joint. Only the base and the shaft are in the images.",
+   "path": "Fracture of its base with displacement resembles a Bennett fracture; the extensor carpi ulnaris pulls the fragment. Fracture of the neck (boxer’s fracture) lies outside these images."
+  },
+  {
+   "k": "thenar",
+   "en": "Thenar muscles and adductor pollicis",
+   "sys": "Hand muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Abductor pollicis brevis, flexor pollicis brevis and opponens pollicis form the ball of the thumb; the adductor crosses the palm to the 3rd metacarpal. The flexor pollicis longus tendon runs between them.",
+   "path": "Atrophy of the ball of the thumb with a normal adductor suggests advanced carpal tunnel syndrome: the median nerve supplies most of the thenar muscles, the ulnar nerve the adductor. No continuous border is visible between the muscles, so they share one label."
+  },
+  {
+   "k": "hypo",
+   "en": "Hypothenar muscles",
+   "sys": "Hand muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Abductor, flexor and opponens digiti minimi, and strands of the palmaris brevis under the skin.",
+   "path": "Supplied by the ulnar nerve. An accessory abductor digiti minimi is a frequent variant and can narrow the Guyon canal."
+  },
+  {
+   "k": "io1",
+   "en": "Interosseous muscle, 1st space",
+   "sys": "Hand muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Dorsal and palmar interossei fill the spaces between the metacarpals. All are supplied by the deep branch of the ulnar nerve. The first dorsal interosseous is the largest.",
+   "path": "Atrophy here is an early visible sign of damage to the ulnar nerve."
+  },
+  {
+   "k": "io2",
+   "en": "Interosseous muscles, 2nd space",
+   "sys": "Hand muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Dorsal and palmar interossei fill the spaces between the metacarpals. All are supplied by the deep branch of the ulnar nerve. ",
+   "path": "Edema in all interossei and the hypothenar muscles points to the ulnar nerve."
+  },
+  {
+   "k": "io3",
+   "en": "Interosseous muscles, 3rd and 4th spaces",
+   "sys": "Hand muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Dorsal and palmar interossei fill the spaces between the metacarpals. All are supplied by the deep branch of the ulnar nerve. ",
+   "path": "The muscles of these two spaces meet in front of the 4th metacarpal without a visible border, so they share one label. The borders toward the adductor pollicis and the opponens digiti minimi are visible only in part."
+  },
+  {
+   "k": "lumb",
+   "en": "Lumbrical muscles",
+   "sys": "Hand muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Four slender muscles that arise from the deep flexor tendons in the palm.",
+   "path": "Lumbricals that reach into the carpal tunnel can add to pressure on the median nerve."
+  },
+  {
+   "k": "pq",
+   "en": "Pronator quadratus",
+   "sys": "Forearm muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "A flat muscle in front of the distal radius and ulna.",
+   "path": "Supplied by the anterior interosseous nerve; isolated edema here suggests a lesion of this nerve. The fat stripe in front of it bulges when a fracture bleeds."
+  },
+  {
+   "k": "fdsm",
+   "en": "Flexor digitorum superficialis muscle",
+   "sys": "Forearm muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The lowest fibers around the superficial flexor tendons.",
+   "path": "Muscle that reaches into the carpal tunnel is a normal variant."
+  },
+  {
+   "k": "fdpm",
+   "en": "Deep flexor muscles",
+   "sys": "Forearm muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Flexor digitorum profundus and flexor pollicis longus, in front of the pronator quadratus.",
+   "path": "The two have no visible border here and share one label."
+  },
+  {
+   "k": "fcum",
+   "en": "Flexor carpi ulnaris muscle",
+   "sys": "Forearm muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Its fibers reach far down along the tendon.",
+   "path": "Covers the ulnar nerve and artery in the forearm."
+  },
+  {
+   "k": "aplm",
+   "en": "Abductor pollicis longus and extensor pollicis brevis muscles",
+   "sys": "Forearm muscles",
+   "hu": "Bright here, about 500, near the coil",
+   "tip": "Cross over the radial wrist extensors on their way to compartment 1.",
+   "path": "The crossing is the site of intersection syndrome."
+  },
+  {
+   "k": "eipl",
+   "en": "Extensor indicis and extensor pollicis longus muscles",
+   "sys": "Forearm muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Deep muscles on the back of the forearm, beneath the extensor digitorum tendons.",
+   "path": "Muscle fibers of the extensor indicis often reach the level of the wrist joint, a normal finding."
+  },
+  {
+   "k": "ecum",
+   "en": "Extensor carpi ulnaris muscle",
+   "sys": "Forearm muscles",
+   "hu": "Bright here, about 470",
+   "tip": "Only its lowest fibers are in the images.",
+   "path": "The images show too little of the muscle to judge it."
+  },
+  {
+   "k": "fat",
+   "en": "Fat",
+   "sys": "Fat & skin",
+   "hu": "Dark, about 190, because fat signal is suppressed",
+   "tip": "Subcutaneous fat and the fat between muscles and tendons. Fine strands and very small vessels are included.",
+   "path": "Edema makes it bright on fat-suppressed images."
+  },
+  {
+   "k": "skin",
+   "en": "Skin",
+   "sys": "Fat & skin",
+   "hu": "Gray",
+   "tip": "The outermost thin layer.",
+   "path": "The label is a little irregular at the surface."
+  }
+ ]
+}

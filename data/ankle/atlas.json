@@ -1,0 +1,577 @@
+{
+ "cols": 336,
+ "rows": 448,
+ "n": 217,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 14,
+ "ext": "webp",
+ "label": {
+  "scale": 1,
+  "cols": 336,
+  "rows": 448,
+  "n": 217,
+  "files": 14
+ },
+ "pixel": [
+  0.3348,
+  0.3348
+ ],
+ "faint": true,
+ "thick": 0.5750000000000001,
+ "offset": -1024,
+ "regions": [
+  [
+   "Lower leg",
+   0
+  ],
+  [
+   "Syndesmosis and ankle joint",
+   66
+  ],
+  [
+   "Malleoli and talus",
+   90
+  ],
+  [
+   "Subtalar joint and sinus tarsi",
+   120
+  ],
+  [
+   "Midfoot and heel",
+   150
+  ],
+  [
+   "Sole",
+   192
+  ]
+ ],
+ "systems": {
+  "Ligaments": "#ffc46b",
+  "Tendons": "#c49bff",
+  "Joints": "#4fd8d0",
+  "Vessels": "#ff6b78",
+  "Nerves": "#f2ec7a",
+  "Bones": "#c5ccd6",
+  "Leg muscles": "#ff9d7a",
+  "Foot muscles": "#9ad48f",
+  "Joint fluid": "#7cc4ff",
+  "Fat & skin": "#a9b3a0"
+ },
+ "structures": [
+  {
+   "k": "aitfl",
+   "en": "Anterior tibiofibular ligament",
+   "sys": "Ligaments",
+   "hu": "Dark",
+   "tip": "Runs obliquely down from the front of the tibia to the lateral malleolus. With its partner at the back it holds the two bones together (the syndesmosis).",
+   "path": "Up to 12% of ankle sprains involve the syndesmosis. Follow the ligament over several axial slices: it is made of several bundles with fat between them, and gaps between bundles are not a tear."
+  },
+  {
+   "k": "pitfl",
+   "en": "Posterior tibiofibular ligament",
+   "sys": "Ligaments",
+   "hu": "Dark",
+   "tip": "The strong ligament at the back of the syndesmosis, just above the joint.",
+   "path": "It often stays whole and pulls off a piece of the tibia instead (posterior malleolus fracture). Do not mistake it for the posterior talofibular ligament, which lies lower and ends on the talus."
+  },
+  {
+   "k": "atfl",
+   "en": "Anterior talofibular ligament",
+   "sys": "Ligaments",
+   "hu": "Dark",
+   "tip": "A short flat band from the tip region of the lateral malleolus forward to the talus. It lies almost in the axial plane.",
+   "path": "The first ligament to tear in an inversion sprain; the calcaneofibular ligament follows, and the posterior talofibular ligament comes last. Look for it at the level where the inner side of the malleolus shows its hollow (malleolar fossa)."
+  },
+  {
+   "k": "ptfl",
+   "en": "Posterior talofibular ligament",
+   "sys": "Ligaments",
+   "hu": "Striped: dark fibers with fat between them",
+   "tip": "A strong fan from the hollow on the inner side of the lateral malleolus to the back of the talus.",
+   "path": "Stripes and uneven signal are normal here, because fat lies between the bundles. A tear is rare and usually means a severe injury or dislocation."
+  },
+  {
+   "k": "cfl",
+   "en": "Calcaneofibular ligament",
+   "sys": "Ligaments",
+   "hu": "Dark",
+   "tip": "Runs from the tip of the lateral malleolus back and down to the outer side of the calcaneus. The peroneal tendons lie directly on it.",
+   "path": "Only the part along the calcaneus is labeled. Its course is oblique, so every axial slice shows just a short piece. Fluid in the peroneal tendon sheath after a sprain can be an indirect sign of a tear."
+  },
+  {
+   "k": "ddel",
+   "en": "Deltoid ligament, deep part",
+   "sys": "Ligaments",
+   "hu": "Striped: dark fibers with fat between them",
+   "tip": "Runs from the medial malleolus to the inner side of the talus. The posterior tibiotalar band is the thickest and strongest part of the deltoid.",
+   "path": "Its stripes are normal. Lost stripes with bright signal mean a sprain, but the stripes also fade with age. Published widths of the posterior tibiotalar band are 6 to 11 mm."
+  },
+  {
+   "k": "sdel",
+   "en": "Deltoid ligament, superficial part",
+   "sys": "Ligaments",
+   "hu": "Dark",
+   "tip": "A thin sheet that fans out from the medial malleolus to the navicular, the spring ligament and the calcaneus.",
+   "path": "Its bands blend with each other, so they share one label. Where it meets the spring ligament the border is approximate."
+  },
+  {
+   "k": "spr",
+   "en": "Spring ligament, superomedial part",
+   "sys": "Ligaments",
+   "hu": "Dark",
+   "tip": "Runs from the sustentaculum of the calcaneus to the navicular and carries the head of the talus. The posterior tibial tendon lies on its outer side.",
+   "path": "It is 2 to 5 mm thick. Check it whenever the posterior tibial tendon is abnormal: both fail together in adult flatfoot. The two deeper bands under the talar head are not labeled, because their borders are not clear on this scan."
+  },
+  {
+   "k": "itcl",
+   "en": "Interosseous talocalcaneal ligament",
+   "sys": "Ligaments",
+   "hu": "Dark, with fat beside it",
+   "tip": "The strong ligament in the tarsal canal, between talus and calcaneus.",
+   "path": "It is the main bond of the subtalar joint. The label is approximate, because fat and small vessels lie between its fibers."
+  },
+  {
+   "k": "cerv",
+   "en": "Cervical ligament",
+   "sys": "Ligaments",
+   "hu": "Dark to gray",
+   "tip": "Stands in the front part of the sinus tarsi and joins the neck of the talus to the calcaneus.",
+   "path": "Coronal images show it best. Bright signal around it instead of fat suggests an injury or sinus tarsi syndrome."
+  },
+  {
+   "k": "lpl",
+   "en": "Long plantar ligament",
+   "sys": "Ligaments",
+   "hu": "Striped: dark fibers with fat between them",
+   "tip": "Runs from the underside of the calcaneus forward to the cuboid. The deep fibers in front are the short plantar ligament.",
+   "path": "It roofs the groove in which the peroneus longus tendon crosses the sole. Its origin at the calcaneus blends into bone and is not labeled."
+  },
+  {
+   "k": "ta",
+   "en": "Tibialis anterior tendon",
+   "sys": "Tendons",
+   "hu": "Black in the leg, gray where it turns forward",
+   "tip": "The largest and innermost tendon in front of the ankle. It ends at the medial cuneiform and the base of the first metatarsal.",
+   "path": "It pulls the foot up. In front of the joint it is cut obliquely and looks gray here; check thickness and signal on more than one plane before calling it abnormal."
+  },
+  {
+   "k": "ehl",
+   "en": "Extensor hallucis longus tendon",
+   "sys": "Tendons",
+   "hu": "Black in the leg, gray where it turns forward",
+   "tip": "Lies between the tibialis anterior and the long toe extensor.",
+   "path": "The front vessels lie just beside or under it. Its last part on the foot leaves the scan and is not labeled."
+  },
+  {
+   "k": "edl",
+   "en": "Extensor digitorum longus tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "The outermost tendon in front of the ankle. It divides into four slips for the toes; the peroneus tertius lies at its outer side.",
+   "path": "Tendon slips and peroneus tertius could not be separated reliably and share this label."
+  },
+  {
+   "k": "tp",
+   "en": "Tibialis posterior tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "The first and largest tendon behind the medial malleolus. It holds up the arch and ends mainly at the navicular.",
+   "path": "Its diameter is normally about twice that of the flexor digitorum longus beside it. Near the navicular it widens and turns gray, as on this scan; this is normal. Thickening, thinning to the size of its neighbor, or splitting above that level is not."
+  },
+  {
+   "k": "fdl",
+   "en": "Flexor digitorum longus tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "The second tendon behind the medial malleolus. In the sole it crosses the flexor hallucis longus.",
+   "path": "Use it as the ruler for the posterior tibial tendon. The order from front to back: tibialis Posterior, flexor Digitorum, vessels and nerve, flexor Hallucis (\"Tom, Dick and Harry\")."
+  },
+  {
+   "k": "fhl",
+   "en": "Flexor hallucis longus tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "Lies in a groove at the back of the talus and then under the sustentaculum of the calcaneus.",
+   "path": "A little fluid in its sheath is common, because the sheath often connects with the ankle joint. Much fluid that stops at the back of the talus suggests posterior impingement or an os trigonum. The label ends where the tendon can no longer be told from its surroundings in the sole."
+  },
+  {
+   "k": "per",
+   "en": "Peroneal tendons at the lateral malleolus",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "Peroneus brevis and longus run together behind the lateral malleolus. Brevis lies in front, against the bone.",
+   "path": "On these slices the two tendons touch without a visible border, so they share one label. A boomerang-shaped brevis with the longus pushed into it suggests a split tear."
+  },
+  {
+   "k": "pb",
+   "en": "Peroneus brevis tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "Passes above the peroneal tubercle of the calcaneus and ends at the base of the fifth metatarsal.",
+   "path": "Split tears start behind the lateral malleolus. After an inversion injury check its insertion for an avulsion fracture."
+  },
+  {
+   "k": "pl",
+   "en": "Peroneus longus tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "Passes below the peroneal tubercle, turns under the cuboid and crosses the sole to the first metatarsal and medial cuneiform.",
+   "path": "At the turns its signal can rise without disease (magic angle). A small bone in the tendon beside the cuboid, the os peroneum, is a normal variant. The part that crosses the sole is not labeled."
+  },
+  {
+   "k": "ach",
+   "en": "Achilles tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "The common tendon of gastrocnemius and soleus. Its front surface is flat or hollow on axial slices.",
+   "path": "The average thickness is 6 mm from front to back, more in tall people, men and with age. A round shape or a bulging front surface suggests tendinopathy, except where the soleus joins. Ruptures are most common 2 to 6 cm above the insertion."
+  },
+  {
+   "k": "pla",
+   "en": "Plantaris tendon",
+   "sys": "Tendons",
+   "hu": "Black",
+   "tip": "A thin tendon along the inner edge of the Achilles tendon.",
+   "path": "It is absent in about 7% of people. In a complete Achilles rupture it can stay whole and look like remaining fibers."
+  },
+  {
+   "k": "c_ank",
+   "en": "Ankle joint: cartilage and joint space",
+   "sys": "Joints",
+   "hu": "Dark line between two bones: cartilage and the bone plates together",
+   "tip": "The narrow gaps between the talus and the two malleoli.",
+   "path": "Cartilage and the bright line of fluid cannot be separated at this resolution. The roof of the joint lies in the plane of the slices and has no label. Look for osteochondral lesions on the talar dome, on coronal and sagittal images with thin slices."
+  },
+  {
+   "k": "c_tn",
+   "en": "Talonavicular joint",
+   "sys": "Joints",
+   "hu": "Dark line between two bones: cartilage and the bone plates together",
+   "tip": "The ball-and-socket joint between the head of the talus and the navicular.",
+   "path": "Together with the calcaneocuboid joint it forms the transverse tarsal (Chopart) joint. Spurs at its upper edge can follow repeated capsule strain."
+  },
+  {
+   "k": "c_cc",
+   "en": "Calcaneocuboid joint",
+   "sys": "Joints",
+   "hu": "Dark line between two bones: cartilage and the bone plates together",
+   "tip": "The outer half of the transverse tarsal joint.",
+   "path": "Small avulsion fractures here are easy to miss after a sprain."
+  },
+  {
+   "k": "c_nc",
+   "en": "Naviculocuneiform joints",
+   "sys": "Joints",
+   "hu": "Dark line between two bones: cartilage and the bone plates together",
+   "tip": "The navicular meets all three cuneiforms.",
+   "path": "One continuous joint space, so there is one label."
+  },
+  {
+   "k": "c_tmt",
+   "en": "Tarsometatarsal joints",
+   "sys": "Joints",
+   "hu": "Dark line between two bones: cartilage and the bone plates together",
+   "tip": "The bases of the metatarsals meet the cuneiforms and the cuboid (Lisfranc joint).",
+   "path": "The base of the second metatarsal sits deeper than its neighbors and locks the row. The Lisfranc ligament, from the medial cuneiform to the second metatarsal, is not labeled. An ankle scan shows this region only in part; image the foot if an injury is suspected."
+  },
+  {
+   "k": "ptv",
+   "en": "Posterior tibial vessels",
+   "sys": "Vessels",
+   "hu": "Black where blood flows fast, bright where it flows slowly",
+   "tip": "The artery and its companion veins in the tarsal tunnel, between the tendons of flexor digitorum longus and flexor hallucis longus.",
+   "path": "Artery and veins lie too close together for separate labels. Lower down the label follows the plantar vessels."
+  },
+  {
+   "k": "atv",
+   "en": "Anterior tibial and dorsalis pedis vessels",
+   "sys": "Vessels",
+   "hu": "Black where blood flows fast, bright where it flows slowly",
+   "tip": "Run in front of the tibia and over the back of the foot. The deep peroneal nerve lies beside them.",
+   "path": "The label includes the small nerve, which has no visible border of its own."
+  },
+  {
+   "k": "fibv",
+   "en": "Peroneal vessels",
+   "sys": "Vessels",
+   "hu": "Black where blood flows fast, bright where it flows slowly",
+   "tip": "Descend behind the tibia and fibula, near the membrane between them.",
+   "path": "They become small near the joint. The label holds artery, veins and some fat between them."
+  },
+  {
+   "k": "gsv",
+   "en": "Great saphenous vein",
+   "sys": "Vessels",
+   "hu": "Black where blood flows fast, bright where it flows slowly",
+   "tip": "Runs in front of the medial malleolus under the skin.",
+   "path": "A constant landmark for venous access. The saphenous nerve runs beside it and is not labeled."
+  },
+  {
+   "k": "ssv",
+   "en": "Small saphenous vein",
+   "sys": "Vessels",
+   "hu": "Black where blood flows fast, bright where it flows slowly",
+   "tip": "Runs behind the lateral malleolus under the skin.",
+   "path": "The sural nerve runs beside it and is easily hurt by surgery on this side."
+  },
+  {
+   "k": "tn",
+   "en": "Tibial nerve and plantar nerves",
+   "sys": "Nerves",
+   "hu": "Gray bundles in bright fat",
+   "tip": "The tibial nerve lies behind the vessels in the tarsal tunnel. It divides into the medial and the lateral plantar nerve.",
+   "path": "On this scan it already forms two bundles above the joint. In tarsal tunnel syndrome look for a ganglion, varicose veins, an extra muscle or bone that narrows the space. The assignment of the small bundles below the joint is probable, not certain."
+  },
+  {
+   "k": "tib",
+   "en": "Tibia and medial malleolus",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Carries the weight on its lower end (plafond). The medial malleolus guides the inner side of the talus.",
+   "path": "Check the plafond, the back edge (posterior malleolus) and the malleolus for fracture lines and edema. Edema needs a sequence with fat suppression; this scan has none."
+  },
+  {
+   "k": "fib",
+   "en": "Fibula and lateral malleolus",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "The lateral malleolus reaches lower than the medial one and guides the outer side of the talus.",
+   "path": "The groove at its back holds the peroneal tendons. A shallow or bulging groove favors dislocation of the tendons."
+  },
+  {
+   "k": "tal",
+   "en": "Talus",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Dome, neck and head. No muscle or tendon is attached to it, and most of its surface is cartilage.",
+   "path": "The blood supply is weak, so a fracture of the neck can lead to osteonecrosis. The dome is the common place of osteochondral lesions. A separate bone at its back is an os trigonum, a normal variant that can hurt."
+  },
+  {
+   "k": "cal",
+   "en": "Calcaneus",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "The heel bone. Its shelf on the inner side (sustentaculum) carries the talus.",
+   "path": "Look at the anterior process after a sprain: its fracture is easy to miss. Edema with a dark line in runners is a stress fracture. The dark patch below the sinus tarsi here is dense bone in the slice, not a lesion."
+  },
+  {
+   "k": "nav",
+   "en": "Navicular",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Between the head of the talus and the cuneiforms. Its tuberosity on the inner side takes the posterior tibial tendon.",
+   "path": "An extra bone at the tuberosity (accessory navicular) is a variant that can hurt and goes along with disease of the tendon. Stress fractures run through the middle third."
+  },
+  {
+   "k": "cub",
+   "en": "Cuboid",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "The outer bone of the midfoot. A groove on its underside holds the peroneus longus tendon.",
+   "path": "It can be crushed between calcaneus and metatarsals when the forefoot is forced outward (nutcracker fracture)."
+  },
+  {
+   "k": "cun1",
+   "en": "Medial cuneiform",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "The largest cuneiform, behind the first metatarsal.",
+   "path": "Tibialis anterior ends on its inner side. It can consist of two parts (bipartite), a variant that looks like a fracture."
+  },
+  {
+   "k": "cun2",
+   "en": "Intermediate cuneiform",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "The smallest cuneiform, behind the second metatarsal.",
+   "path": "It is shorter than its neighbors, which makes the recess for the second metatarsal."
+  },
+  {
+   "k": "cun3",
+   "en": "Lateral cuneiform",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Between the intermediate cuneiform and the cuboid.",
+   "path": "It ends in front at the third metatarsal."
+  },
+  {
+   "k": "mt1",
+   "en": "First metatarsal, base",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Only the base lies in this scan.",
+   "path": "The strongest metatarsal. Peroneus longus and tibialis anterior reach its base."
+  },
+  {
+   "k": "mt2",
+   "en": "Second metatarsal, base",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Only the base lies in this scan.",
+   "path": "Its base is locked between the cuneiforms. Stress fractures are common in this bone."
+  },
+  {
+   "k": "mt3",
+   "en": "Third metatarsal, base",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Only the base lies in this scan.",
+   "path": "Its shaft is another common place of stress fractures."
+  },
+  {
+   "k": "mt4",
+   "en": "Fourth metatarsal, base",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Only the base lies in this scan.",
+   "path": "Its base meets the cuboid."
+  },
+  {
+   "k": "mt5",
+   "en": "Fifth metatarsal, base",
+   "sys": "Bones",
+   "hu": "Bright fatty marrow inside a black cortex",
+   "tip": "Only the base lies in this scan.",
+   "path": "The peroneus brevis ends at the tuberosity. An avulsion there heals well; a fracture at the junction with the shaft (Jones fracture) heals badly."
+  },
+  {
+   "k": "m_ehl",
+   "en": "Extensor hallucis longus muscle",
+   "sys": "Leg muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Its lowest fibers reach the front of the ankle.",
+   "path": "The border with the long toe extensor is visible on the upper slices as a thin line."
+  },
+  {
+   "k": "m_edl",
+   "en": "Extensor digitorum longus and peroneus tertius muscles",
+   "sys": "Leg muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Lie in front of the fibula.",
+   "path": "The two muscles have no visible border here and share one label."
+  },
+  {
+   "k": "m_fdl",
+   "en": "Flexor digitorum longus muscle",
+   "sys": "Leg muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Lies behind the tibia. Its tendon runs along the inner edge.",
+   "path": "The muscle ends above the ankle joint."
+  },
+  {
+   "k": "m_fhl",
+   "en": "Flexor hallucis longus muscle",
+   "sys": "Leg muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "The muscle that reaches lowest behind the ankle, which helps to identify it.",
+   "path": "Muscle fibers down to the joint are normal. If they reach far into the tarsal tunnel, think of a variant."
+  },
+  {
+   "k": "m_pb",
+   "en": "Peroneus brevis muscle",
+   "sys": "Leg muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Lies behind the fibula and in front of the peroneus longus tendon.",
+   "path": "Its fibers normally end near the lateral malleolus. A belly that reaches lower, or an extra peroneus quartus muscle (about 11% of ankles on MRI), crowds the groove."
+  },
+  {
+   "k": "sol",
+   "en": "Soleus muscle",
+   "sys": "Leg muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Joins the Achilles tendon from the front.",
+   "path": "Its lowest fibers end about at the upper edge of the fat pad. A muscle that fills the fat pad is an accessory soleus."
+  },
+  {
+   "k": "edb",
+   "en": "Extensor digitorum brevis muscle",
+   "sys": "Foot muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "The muscle on the back of the foot. It starts at the calcaneus in front of the sinus tarsi and includes the short extensor of the big toe.",
+   "path": "Shrinkage of this muscle alone points to the deep peroneal nerve."
+  },
+  {
+   "k": "abh",
+   "en": "Abductor hallucis muscle",
+   "sys": "Foot muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Along the inner edge of the foot. It covers the plantar nerves where they enter the sole.",
+   "path": "The nerve to the abductor digiti minimi (Baxter nerve) passes between this muscle and the quadratus plantae."
+  },
+  {
+   "k": "qp",
+   "en": "Quadratus plantae muscle",
+   "sys": "Foot muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Lies on the calcaneus, deep to the flexor digitorum brevis, and pulls on the tendon of the long toe flexor.",
+   "path": "Only the part with a clear border is labeled."
+  },
+  {
+   "k": "fdb",
+   "en": "Flexor digitorum brevis muscle",
+   "sys": "Foot muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "The middle muscle of the sole, directly above the plantar fascia.",
+   "path": "The plantar fascia is thin and lies at the lower edge of this scan, so it has no label."
+  },
+  {
+   "k": "adm",
+   "en": "Abductor digiti minimi muscle",
+   "sys": "Foot muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Along the outer edge of the foot.",
+   "path": "Fatty change of this muscle alone is a sign of Baxter nerve compression, a cause of heel pain."
+  },
+  {
+   "k": "pfm",
+   "en": "Other muscles of the sole",
+   "sys": "Foot muscles",
+   "hu": "Dark gray, the reference tissue here (about 200)",
+   "tip": "Short muscles of the big toe, interossei and deep parts of the sole near the edges of this scan.",
+   "path": "They touch each other without a visible border and are cut off by the scan, so they share one label."
+  },
+  {
+   "k": "fluid",
+   "en": "Fluid in the posterior ankle recess",
+   "sys": "Joint fluid",
+   "hu": "The brightest tissue on this scan",
+   "tip": "A small amount of joint fluid behind the talus.",
+   "path": "A little fluid is normal. A distended recess in front and behind means an effusion."
+  },
+  {
+   "k": "kager",
+   "en": "Fat pad in front of the Achilles tendon (Kager)",
+   "sys": "Fat & skin",
+   "hu": "Bright: fat is not suppressed on this sequence",
+   "tip": "Fills the space between the Achilles tendon and the deep flexor muscles.",
+   "path": "Dark strands or fluid in it go along with Achilles tendon disease or posterior impingement. The bursa between tendon and calcaneus is normally no more than 1 mm thick from front to back."
+  },
+  {
+   "k": "st",
+   "en": "Sinus tarsi",
+   "sys": "Fat & skin",
+   "hu": "Bright fat with small dark ligaments and vessels",
+   "tip": "The space on the outer side between talus and calcaneus.",
+   "path": "Normal fat should be visible here. If scar or fluid replaces it, think of sinus tarsi syndrome. The front edge of the label is approximate."
+  },
+  {
+   "k": "fat",
+   "en": "Fat, fasciae and small vessels",
+   "sys": "Fat & skin",
+   "hu": "Bright: fat is not suppressed on this sequence",
+   "tip": "Fat under the skin and between the tendons, together with thin fasciae, retinacula and small vessels.",
+   "path": "Everything too small or without a clear border for a label of its own is included here."
+  },
+  {
+   "k": "skin",
+   "en": "Skin",
+   "sys": "Fat & skin",
+   "hu": "Dark gray",
+   "tip": "The thin outer layer.",
+   "path": "Drawn with an even thickness; the true thickness varies, and it is greatest at the heel."
+  }
+ ]
+}

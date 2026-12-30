@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="i18n/lang.js" data-dict="home"></script>
+<title>Sources and licenses – AI-Assisted Radiology Atlas</title>
+<meta name="description" content="Data sources, licenses, citations and changes for the AI-Assisted Radiology Atlas.">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#0a0e13;color:#eef3f9;font:16px/1.6 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.25;margin:20px 0 12px}
+h2{font-size:20px;margin:36px 0 8px}
+a{color:#a9cbff;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid #a9cbff;outline-offset:2px}
+.logo{display:inline-block}.logo img{display:block;height:32px;width:auto}
+li{margin:6px 0}
+ul{padding-left:20px}
+</style>
+</head>
+<body>
+<main>
+<a class="logo" href="./" title="Home"><picture><source media="(max-width:360px)" srcset="brand/mark.svg"><img src="brand/logo.svg?v=3" height="32" alt="AI-Assisted Radiology Atlas"></picture></a>
+<h1>Sources and licenses</h1>
+<p>The atlas shows eighteen scans, one chest X-ray (two views) and one mammogram (two views) from public research datasets, and GI contrast studies (five views) from open access articles and Wikimedia Commons. Fifteen of the scans are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>, and the brain MRI and the cervical spine MRI are released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. The head CT angiogram may be used openly if the source is named, but commercial use needs permission of the data owner. The chest X-ray is licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, and the mammogram under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The licenses of the GI contrast studies differ by view and are listed below. The images and labels were changed for the atlas, as described below. The twenty-four common CT cases (six each of the chest, abdomen, head and neck) and the eight fractures on X-ray come from five public datasets and are listed under Common cases. The people who made the datasets and the software do not endorse this atlas.</p>
+<p>For teaching only, not for diagnosis. Labels, findings and notes were prepared with AI and reviewed by a radiologist.</p>
+
+<h2>Chest X-ray</h2>
+<ul>
+<li>Armato III S. G., McLennan G., Bidaut L. et al. Data From LIDC-IDRI. The Cancer Imaging Archive (2015). <a href="https://doi.org/10.7937/k9/tcia.2015.lo9ql9sx">doi:10.7937/k9/tcia.2015.lo9ql9sx</a>. Case LIDC-IDRI-0225, PA and lateral view. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+<li>Paper: Armato III S. G., McLennan G., Bidaut L. et al. The Lung Image Database Consortium (LIDC) and Image Database Resource Initiative (IDRI): a completed reference database of lung nodules on CT scans. Med Phys 38 (2011) 915–931. <a href="https://doi.org/10.1118/1.3528204">doi:10.1118/1.3528204</a></li>
+<li>The authors acknowledge the National Cancer Institute and the Foundation for the National Institutes of Health, and their critical role in the creation of the free publicly available LIDC/IDRI Database used in this study.</li>
+<li>The images were read through the <a href="https://portal.imaging.datacommons.cancer.gov/">NCI Imaging Data Commons</a>. Structures were matched to a chest CT of the same person from the same dataset, segmented with <a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator</a> (<a href="https://doi.org/10.1148/ryai.230024">doi:10.1148/ryai.230024</a>).</li>
+<li>Changes: contrast adjusted, a version with fine detail added, outlines and labels added.</li>
+</ul>
+
+<!--xray:breast--><h2>Mammogram</h2>
+<ul>
+<li>Loizidou K., Skouroumouni G., Savvidou G. et al. Breast Masses Dataset with Precisely Annotated Sequential Mammograms. Zenodo. <a href="https://doi.org/10.5281/zenodo.11446259">doi:10.5281/zenodo.11446259</a>. Normal case 28, right breast, recent CC and MLO view. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+<li>Paper: Loizidou K., Skouroumouni G., Savvidou G. et al. Subtraction of Temporally Sequential Digital Mammograms: Enhancing the Detection and Classification of Malignant Masses in Breast Imaging. IEEE Open Journal of Engineering in Medicine and Biology (2025). <a href="https://doi.org/10.1109/OJEMB.2025.3624977">doi:10.1109/OJEMB.2025.3624977</a></li>
+<li>Changes: empty background cut off, contrast adjusted, a version with fine detail added, outlines and labels added. The dataset has no outlines of normal structures, so all outlines were made for this atlas.</li>
+</ul>
+
+<!--/xray:breast--><!--xray:gi--><h2>GI contrast studies</h2>
+<ul>
+<li>Esophagus and stomach: figure 4 of Villavicencio Kim J., Saraceni C., Elkhattib I., Rossi L. Belly Dancer's Dyskinesia: A Rare Condition. Cureus (2020). <a href="https://doi.org/10.7759/cureus.9604">doi:10.7759/cureus.9604</a>. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+<li>Stomach and duodenum: Lucien Monfils, <a href="https://commons.wikimedia.org/wiki/File:Maag.jpg">Maag.jpg</a>, Wikimedia Commons. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. The view with its outlines is shared under the same license.</li>
+<li>Small bowel: figure 2 of Wahid et al. A Rare Presentation of Adult Intussusception. Cureus (2025). <a href="https://doi.org/10.7759/cureus.91419">doi:10.7759/cureus.91419</a>. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+<li>Colon and rectum: Jmarchn, <a href="https://commons.wikimedia.org/wiki/File:Dolichocolon_case_1_8.jpg">Dolichocolon case 1 8</a> and <a href="https://commons.wikimedia.org/wiki/File:Dolichocolon_case_1_2.jpg">Dolichocolon case 1 2</a>, Wikimedia Commons. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. The views with their outlines are shared under the same license.</li>
+<li>Changes: edges cut off or made black, outlines and labels added. All outlines were made for this atlas.</li>
+</ul>
+
+<!--/xray:gi--><h2>Head CT</h2>
+<ul>
+<li>Yao S., Tan Y., Wang J. A Paired Head CT-MRI Dataset for Cross-Modality Image Synthesis. Zenodo. <a href="https://doi.org/10.5281/zenodo.17486320">doi:10.5281/zenodo.17486320</a>. Case sub-53, pituitary tumor group. CC BY 4.0.</li>
+<li>Paper: Tan Y., Zhao J., Wang J. et al. Sci Data (2026). <a href="https://doi.org/10.1038/s41597-026-08901-w">doi:10.1038/s41597-026-08901-w</a></li>
+<li>Changes: noise reduced, soft-tissue and bone-kernel images combined, cropped, labels added.</li>
+</ul>
+
+<h2>Head CT angiogram</h2>
+<ul>
+<li>TopBrain Challenge Data Release. University Hospital Zurich and University of Zurich. Zenodo. <a href="https://doi.org/10.5281/zenodo.16878417">doi:10.5281/zenodo.16878417</a>. Case topcow_ct_022, images and most labels. License: “Open use. Must provide the source. Use for commercial purposes requires permission of the data owner.”</li>
+<li>Paper: Yang K. et al. medRxiv (2026). <a href="https://doi.org/10.64898/2026.05.28.26354312">doi:10.64898/2026.05.28.26354312</a></li>
+<li>Changes: resampled, head rest removed, label borders moved to the edge of the contrast, faint pieces dropped, more arteries labeled. The face had already been removed.</li>
+</ul>
+
+<h2>Head CT without and with contrast</h2>
+<ul>
+<li>National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). The Clinical Proteomic Tumor Analysis Consortium Cutaneous Melanoma Collection (CPTAC-CM). The Cancer Imaging Archive. <a href="https://doi.org/10.7937/k9/tcia.2018.odu24gze">doi:10.7937/k9/tcia.2018.odu24gze</a>. Case C3L-06715. CC BY 4.0.</li>
+<li>Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). They were read through the <a href="https://portal.imaging.datacommons.cancer.gov/">NCI Imaging Data Commons</a>.</li>
+<li>Changes: the scan without contrast aligned to the scan with contrast, cropped, resampled, noise reduced, labels added.</li>
+</ul>
+
+<h2>Brain MRI</h2>
+<ul>
+<li>Lüsebrink F. Data from: Comprehensive ultrahigh resolution whole brain in vivo MRI dataset as a human phantom, version 1.0.1. OpenNeuro ds003563. <a href="https://doi.org/10.18112/openneuro.ds003563.v1.0.1">doi:10.18112/openneuro.ds003563.v1.0.1</a>. Participant sub-yv98, T1-, T2- and T2*-weighted images at 7 T. CC0 1.0.</li>
+<li>Paper: Lüsebrink F., Mattern H., Yakupov R., Acosta-Cabronero J., Ashtarayeh M., Oeltze-Jafra S., Speck O. Sci Data (2021). <a href="https://doi.org/10.1038/s41597-021-00923-w">doi:10.1038/s41597-021-00923-w</a></li>
+<li>Changes: images aligned, brightness corrected, resampled, everything outside the brain and its nearest surroundings removed to protect privacy, labels refitted and divided, more labels added.</li>
+</ul>
+
+<h2>Neck CT</h2>
+<ul>
+<li>National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). The Clinical Proteomic Tumor Analysis Consortium Cutaneous Melanoma Collection (CPTAC-CM). The Cancer Imaging Archive. <a href="https://doi.org/10.7937/k9/tcia.2018.odu24gze">doi:10.7937/k9/tcia.2018.odu24gze</a>. Case C3L-06113. CC BY 4.0.</li>
+<li>Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). They were read through the <a href="https://portal.imaging.datacommons.cancer.gov/">NCI Imaging Data Commons</a>.</li>
+<li>Changes: cropped, soft-tissue and bone-kernel images combined, table removed, labels added.</li>
+</ul>
+
+<h2>Chest CT</h2>
+<ul>
+<li>Wasserthal J. Dataset with segmentations of 117 important anatomical structures in 1939 CT images, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688904">doi:10.5281/zenodo.22688904</a>. Case s0913, images and most labels. CC BY 4.0.</li>
+<li>Wasserthal J. Dataset with segmentations of 104 important anatomical structures in 1204 CT images, version 1.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.6802614">doi:10.5281/zenodo.6802614</a>. Same case, heart chambers. CC BY 4.0.</li>
+<li>Paper: Wasserthal J. et al. Radiology: Artificial Intelligence (2023). <a href="https://doi.org/10.1148/ryai.230024">doi:10.1148/ryai.230024</a></li>
+<li>Changes: cropped to the chest, labels merged, divided and redrawn, more labels added.</li>
+</ul>
+
+<h2>Aorta CT angiogram</h2>
+<ul>
+<li>Wasserthal J. Dataset with segmentations of 117 important anatomical structures in 1939 CT images, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688904">doi:10.5281/zenodo.22688904</a>. Case s1404, images and labels of the large vessels. CC BY 4.0.</li>
+<li>Paper: Wasserthal J. et al. Radiology: Artificial Intelligence (2023). <a href="https://doi.org/10.1148/ryai.230024">doi:10.1148/ryai.230024</a></li>
+<li>Changes: resampled, cropped, table removed, labels redrawn and divided, more arteries, the heart and the pulmonary arteries labeled.</li>
+</ul>
+
+<h2>Abdomen and pelvis CT</h2>
+<ul>
+<li>Gatidis S., Kuestner T. (2022). A whole-body FDG-PET/CT dataset with manually annotated tumor lesions (FDG-PET-CT-Lesions). The Cancer Imaging Archive. <a href="https://doi.org/10.7937/gkr0-xv29">doi:10.7937/gkr0-xv29</a>. Case PETCT_f47e31ceb5, read through the NCI Imaging Data Commons. CC BY 4.0.</li>
+<li>Changes: cropped to the abdomen and pelvis (the head is not included), pairs of slices averaged, noise reduced, table removed, labels added.</li>
+</ul>
+
+<h2>Abdomen CT in four phases</h2>
+<ul>
+<li>National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). The Clinical Proteomic Tumor Analysis Consortium Sarcomas Collection (CPTAC-SAR). The Cancer Imaging Archive. <a href="https://doi.org/10.7937/tcia.2019.9bt23r95">doi:10.7937/tcia.2019.9bt23r95</a>. Case C3N-03232. CC BY 4.0.</li>
+<li>Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). They were read through the <a href="https://portal.imaging.datacommons.cancer.gov/">NCI Imaging Data Commons</a>.</li>
+<li>Changes: cropped to the abdomen above the pelvis, three phases aligned to the portal venous phase and slightly reshaped, resampled, noise reduced, table removed, labels added.</li>
+</ul>
+
+<h2>Cervical spine MRI</h2>
+<ul>
+<li>Cohen-Adad J. et al. Spine Generic Public Database (Multi-Subject), version 1.0.8. OpenNeuro ds001919. <a href="https://doi.org/10.18112/openneuro.ds001919.v1.0.8">doi:10.18112/openneuro.ds001919.v1.0.8</a>. Participant sub-brnoCeitec03, T2-weighted and T1-weighted images. CC0 1.0.</li>
+<li>Paper: Cohen-Adad J. et al. Sci Data (2021). <a href="https://doi.org/10.1038/s41597-021-00941-8">doi:10.1038/s41597-021-00941-8</a></li>
+<li>Changes: the two sequences aligned, brightness corrected, resampled, cropped, labels added. The front of the face had already been removed.</li>
+</ul>
+
+<h2>Lumbar spine MRI</h2>
+<ul>
+<li>van der Graaf J.W. et al. SPIDER – Lumbar spine segmentation in MR images: a dataset and a public benchmark. Zenodo. <a href="https://doi.org/10.5281/zenodo.10159290">doi:10.5281/zenodo.10159290</a>. Case 41, images and labels of vertebrae, discs and canal. CC BY 4.0.</li>
+<li>Paper: van der Graaf J.W. et al. Sci Data (2024). <a href="https://doi.org/10.1038/s41597-024-03090-w">doi:10.1038/s41597-024-03090-w</a></li>
+<li>Changes: brightness corrected, resampled, cropped, labels divided and more labels added.</li>
+</ul>
+
+<h2>Knee MRI</h2>
+<ul>
+<li>Barbieri M., Watkins L.E., Mazzoli V., Desai A.D., Rubin E., Schmidt A., Gold G.E., Hargreaves B.A., Chaudhari A.S., Kogan F. Data From: B1 Field inhomogeneity correction for qDESS T2 mapping: application to rapid bilateral knee imaging. Zenodo. <a href="https://doi.org/10.5281/zenodo.7749765">doi:10.5281/zenodo.7749765</a>. Participant S4, right knee. CC BY 4.0.</li>
+<li>Changes: two echoes combined, brightness corrected, resampled, cropped, background removed, labels added.</li>
+</ul>
+
+<h2>Hip MRI</h2>
+<ul>
+<li>National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). The Clinical Proteomic Tumor Analysis Consortium Uterine Corpus Endometrial Carcinoma Collection (CPTAC-UCEC). The Cancer Imaging Archive. <a href="https://doi.org/10.7937/k9/tcia.2018.3r3juisw">doi:10.7937/k9/tcia.2018.3r3juisw</a>. Case C3N-01875. CC BY 4.0.</li>
+<li>Data used in this publication were generated by the National Cancer Institute Clinical Proteomic Tumor Analysis Consortium (CPTAC). They were read through the <a href="https://portal.imaging.datacommons.cancer.gov/">NCI Imaging Data Commons</a>.</li>
+<li>Changes: cropped to the left hip, brightness corrected, resampled, background removed, labels added.</li>
+</ul>
+
+<h2>Shoulder MRI</h2>
+<ul>
+<li>Wasserthal J., Akinci D’Antonoli T. TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688334">doi:10.5281/zenodo.22688334</a>. Case s0419, images and labels of humerus and scapula. CC BY 4.0.</li>
+<li>Changes: brightness corrected, noise reduced, resampled, background removed, bone labels refitted and divided, more labels added.</li>
+</ul>
+
+<h2>Elbow MRI</h2>
+<ul>
+<li>Wasserthal J., Akinci D’Antonoli T. TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688334">doi:10.5281/zenodo.22688334</a>. Case s0154, images only. CC BY 4.0.</li>
+<li>Changes: brightness corrected, background removed, slices between the acquired ones computed for the coronal and sagittal views, all labels added.</li>
+</ul>
+
+<h2>Wrist MRI</h2>
+<ul>
+<li>Wasserthal J., Akinci D’Antonoli T. TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688334">doi:10.5281/zenodo.22688334</a>. Case s0461, images only. CC BY 4.0.</li>
+<li>Changes: brightness corrected, noise reduced, resampled, cropped, background removed, all labels added.</li>
+</ul>
+
+<h2>Heart MRI</h2>
+<ul>
+<li>Mackowiak A. L. C., Piccini D., van Heeswijk R. B., Hullin R., Gräni C., Bastiaansen J. A. M. Fat-free noncontrast whole-heart CMR with fast and power-optimized off-resonant water excitation pulses, part 1. Zenodo. <a href="https://doi.org/10.5281/zenodo.8338079">doi:10.5281/zenodo.8338079</a>. Volunteer 3, images only. CC BY 4.0. Paper: <a href="https://doi.org/10.1016/j.jocmr.2024.101096">Journal of Cardiovascular Magnetic Resonance, 2024</a>.</li>
+<li>Changes: four scans of the same heart aligned and averaged, brightness corrected, resampled, cropped, all labels added. Liver, stomach, spleen, lungs, spine and spinal canal start from TotalSegmentator.</li>
+</ul>
+
+<h2>Ankle MRI</h2>
+<ul>
+<li>Wasserthal J., Akinci D’Antonoli T. TotalSegmentator MRI dataset: 1296 MRI images with segmentations for 50 anatomical regions, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688334">doi:10.5281/zenodo.22688334</a>. Case s0136, images only. CC BY 4.0.</li>
+<li>Changes: brightness corrected, cropped, background removed, slices between the acquired ones computed for the coronal and sagittal views, all labels added.</li>
+</ul>
+
+<h2>Common cases: chest CT</h2>
+<ul>
+<li>Jesionowski, Rotzinger, Jayet and colleagues, Lausanne University Hospital (CHUV). ChestPathCT5-S100. Zenodo. <a href="https://doi.org/10.5281/zenodo.18256797">doi:10.5281/zenodo.18256797</a>. Pulmonary embolism (PE_008), pneumothorax (Pneumothorax_18), pleural effusion (Fluid_007) and lung mass (Mass_002). CC0 1.0.</li>
+<li>Wasserthal J. Dataset with segmentations of 117 important anatomical structures in 1939 CT images, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688904">doi:10.5281/zenodo.22688904</a>. Aortic dissection (s1361) and pneumonia (s1206). CC BY 4.0.</li>
+<li>Changes: cropped, resampled, table removed, findings outlined or marked with arrows. The outline of the aorta starts from the labels of the dataset.</li>
+</ul>
+
+<h2>Common cases: abdominal CT</h2>
+<ul>
+<li>Wasserthal J. Dataset with segmentations of 117 important anatomical structures in 1939 CT images, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688904">doi:10.5281/zenodo.22688904</a>. Small bowel obstruction (s0965), ureteral stone (s0306), aortic aneurysm (s1387), suspected liver metastases (s0589), right-sided colitis (s0238) and sigmoid diverticulitis (s0328). CC BY 4.0.</li>
+<li>Changes: cropped, resampled, table removed, findings outlined or marked with arrows. The outlines of the aorta and colon start from the labels of the dataset. The dataset gives no diagnosis for these scans; the titles are readings of the images.</li>
+</ul>
+
+<h2>Common cases: head CT</h2>
+<ul>
+<li>Wasserthal J. Dataset with segmentations of 117 important anatomical structures in 1939 CT images, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688904">doi:10.5281/zenodo.22688904</a>. Subarachnoid hemorrhage (s1681), subdural hematoma (s1940), skull base mass (s0567) and hydrocephalus (s1693). CC BY 4.0.</li>
+<li>Umerenkov D., Kudin S., Peksheva M., Pavlov D. CPAISD: Core-Penumbra Acute Ischemic Stroke Dataset. Zenodo. <a href="https://doi.org/10.5281/zenodo.10892316">doi:10.5281/zenodo.10892316</a>. Early infarct (study 2.25.77281696411585374868686191488268247719). CC BY 4.0.</li>
+<li>Teruelo Diaz R., Beltran Rodriguez I., Vigil Berrocal M. A., Villanueva Balsera J. A multi-class, image-level labeled dataset of baseline non-contrast head computed tomography for stroke triage. Zenodo. <a href="https://doi.org/10.5281/zenodo.21162781">doi:10.5281/zenodo.21162781</a>. Intracerebral hemorrhage (patient 000090). CC BY 4.0.</li>
+<li>Changes: turned to the position of the normal head, cropped, resampled, table removed, findings outlined or marked with arrows. The size of the hemorrhage scan was matched to the normal head, because the dataset gives no scale.</li>
+</ul>
+
+<h2>Common cases: neck CT</h2>
+<ul>
+<li>Wasserthal J. Dataset with segmentations of 117 important anatomical structures in 1939 CT images, version 3.0.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.22688904">doi:10.5281/zenodo.22688904</a>. Peritonsillar infection (s1185), probable deep neck abscess (s0925), laryngeal tumor (s0254), large lymph node mass (s1114), probable carotid body tumor (s0063) and goiter behind the sternum (s0994). CC BY 4.0.</li>
+<li>Changes: cropped, resampled, table removed, findings outlined or marked with arrows. The outline of the goiter starts from the labels of the dataset. The dataset gives no exact diagnosis for these scans; the titles are readings of the images.</li>
+</ul>
+
+<h2>Common cases: fractures on X-ray</h2>
+<ul>
+<li>Abedeen I., Rahman M. A., Prottyasha F. Z. et al. FracAtlas: A Dataset for Fracture Classification, Localization and Segmentation of Musculoskeletal Radiographs. figshare. <a href="https://doi.org/10.6084/m9.figshare.22363012">doi:10.6084/m9.figshare.22363012</a>. Fractures: IMG0002303, 0002306, 0002311, 0002312, 0002313, 0002314, 0002318, 0002319, 0002320, 0002321, 0002338, 0002339, 0002347, 0002348, 0002359, 0002360. Normal films: IMG0000015, 0000016, 0000028, 0000063, 0000064, 0000065, 0000080, 0000081, 0000094, 0000122, 0000124, 0000158. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+<li>Paper: Abedeen I., Rahman M. A., Prottyasha F. Z. et al. Sci Data 10 (2023) 521. <a href="https://doi.org/10.1038/s41597-023-02432-4">doi:10.1038/s41597-023-02432-4</a></li>
+<li>Changes: cropped, marks of the clinic beside the limb removed, one film brightened, some normal films mirrored, lines and arrows added. The dataset marks where a fracture is but does not name it; the titles are readings of the images. It does not say which films belong to the same person; the two views of a case were matched by file number and appearance.</li>
+</ul>
+
+<h2>Software used to make labels</h2>
+<ul>
+<li><a href="https://github.com/wasserth/TotalSegmentator">TotalSegmentator</a> (Apache-2.0; only tasks that are open for any use): <a href="https://doi.org/10.1148/ryai.230024">CT paper</a>, <a href="https://doi.org/10.1148/radiol.241613">MRI paper</a>. It is based on <a href="https://github.com/MIC-DKFZ/nnUNet">nnU-Net</a>.</li>
+<li>Papers of single TotalSegmentator tasks: <a href="https://arxiv.org/abs/2404.03010">lung vessels</a>, <a href="https://www.mdpi.com/2072-6694/16/2/415">head and neck</a>, <a href="https://www.ijoms.com/article/S0901-5027(25)01499-7/fulltext">craniofacial structures</a>, <a href="https://doi.org/10.1007/978-3-030-32692-0_32">liver segments</a>, <a href="https://arxiv.org/abs/1902.09063">liver vessels</a>, <a href="https://doi.org/10.1101/2025.01.13.25319967">abdominal muscles</a>.</li>
+<li><a href="https://github.com/Deep-MI/FastSurfer">FastSurfer</a> (Apache-2.0), used for the brain: <a href="https://doi.org/10.1016/j.neuroimage.2020.117012">FastSurfer</a>, <a href="https://doi.org/10.1016/j.neuroimage.2022.118933">FastSurferVINN</a> and <a href="https://doi.org/10.1016/j.neuroimage.2022.119703">CerebNet</a>.</li>
+<li><a href="https://github.com/neuropoly/totalspineseg">TotalSpineSeg</a> (LGPL-3.0) and the <a href="https://github.com/ivadomed/model-spinal-rootlets">spinal rootlets model</a> (MIT), used for the cervical spine.</li>
+<li><a href="https://github.com/Hendrik-code/spineps">SPINEPS</a> (Apache-2.0), used for the lumbar spine: Möller H. et al. Eur Radiol (2024). <a href="https://doi.org/10.1007/s00330-024-11155-y">doi:10.1007/s00330-024-11155-y</a>; Graf R. et al. Eur Radiol Exp (2023). <a href="https://doi.org/10.1186/s41747-023-00385-2">doi:10.1186/s41747-023-00385-2</a></li>
+<li><a href="https://github.com/ANTsX/ANTs">ANTs</a> (Apache-2.0), used to align the scans of the abdomen in four phases and of the head without and with contrast.</li>
+</ul>
+
+<h2>Your own files</h2>
+<p>DICOM files that you import are read in your browser and are not uploaded. Decoders for some compressed files, and the font, are loaded from public servers (jsDelivr and Google Fonts).</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,714 @@
+{
+ "cols": 332,
+ "rows": 292,
+ "n": 384,
+ "grid": [
+  4,
+  4
+ ],
+ "files": 24,
+ "label": {
+  "scale": 1,
+  "cols": 332,
+  "rows": 292,
+  "n": 384,
+  "files": 24,
+  "smooth": 1
+ },
+ "pixel": [
+  0.6,
+  0.6
+ ],
+ "thick": 0.6,
+ "offset": -1024,
+ "regions": [
+  [
+   "Iliac wing",
+   0
+  ],
+  [
+   "Above the acetabulum",
+   105
+  ],
+  [
+   "Hip joint",
+   152
+  ],
+  [
+   "Femoral neck and trochanters",
+   212
+  ],
+  [
+   "Lesser trochanter",
+   247
+  ],
+  [
+   "Upper thigh",
+   292
+  ]
+ ],
+ "systems": {
+  "Bones": "#c5ccd6",
+  "Hip joint": "#4fd8d0",
+  "Tendons & ligaments": "#c49bff",
+  "Gluteal muscles": "#ff9d7a",
+  "Deep rotators": "#ffc46b",
+  "Hip flexors & quadriceps": "#9ad48f",
+  "Adductors": "#ffd0e6",
+  "Hamstrings": "#d9b38c",
+  "Vessels": "#ff6b78",
+  "Nerves": "#f2ec7a",
+  "Trunk & pelvis": "#7cc4ff",
+  "Fat & skin": "#a9b3a0"
+ },
+ "structures": [
+  {
+   "k": "femur",
+   "en": "Femur (marrow)",
+   "sys": "Bones",
+   "hu": "Dark, because this image holds only the water signal and adult marrow here is mostly fat",
+   "tip": "Head, neck, greater and lesser trochanter and upper shaft. They share one label because no border between them is visible. The neck joins the head to the trochanters; iliopsoas attaches to the lesser trochanter at the back and inner side.",
+   "path": "Osteonecrosis starts in the anterosuperior part of the head: look for a band of low signal around a piece of marrow under the joint surface. Stress fractures of the upper (tension) side of the neck can displace. A bump at the anterosuperior head-neck junction is cam morphology; an alpha angle of 60° or more is a common cutoff."
+  },
+  {
+   "k": "fcort",
+   "en": "Femoral cortex",
+   "sys": "Bones",
+   "hu": "Black on every sequence",
+   "tip": "The dense outer layer. It is thick around the shaft and along the inner side of the neck, and very thin over the head and the greater trochanter.",
+   "path": "On fluid-sensitive images, bright signal on either side of a dark cortex is an early sign of stress injury. Thin parts of the cortex are not labeled separately."
+  },
+  {
+   "k": "hip",
+   "en": "Hip bone",
+   "sys": "Bones",
+   "hu": "Dark, because this image holds only the water signal and adult marrow here is mostly fat",
+   "tip": "Ilium above, ischium behind and below, pubis in front. The three meet in the acetabulum and share one label because no border is visible in adults.",
+   "path": "The lateral center-edge angle tells how well the acetabular roof covers the head: below 20° is generally called dysplasia. In older people with groin pain, look for insufficiency fractures of the pubic rami together with one in the sacrum."
+  },
+  {
+   "k": "roof",
+   "en": "Subchondral plate of the acetabular roof",
+   "sys": "Bones",
+   "hu": "Black on every sequence",
+   "tip": "The dense line of bone above the cartilage, where most of the load passes.",
+   "path": "Cysts and edema just above it point to cartilage loss or a labral tear. The labrum itself is not labeled, because its outline is not visible on this scan. A smooth pit at the 12 o’clock position can be a normal supra-acetabular fossa."
+  },
+  {
+   "k": "sacrum",
+   "en": "Sacrum",
+   "sys": "Bones",
+   "hu": "Dark, because this image holds only the water signal and adult marrow here is mostly fat",
+   "tip": "Only its left half is in this volume. Its ala meets the ilium at the sacroiliac joint.",
+   "path": "Hip or buttock pain can come from here. Look for a vertical line of low signal in the ala (insufficiency fracture) and for edema beside the joint (sacroiliitis)."
+  },
+  {
+   "k": "sfor",
+   "en": "Fat in the sacral foramina",
+   "sys": "Bones",
+   "hu": "Dark on this image, because fat signal is removed",
+   "tip": "The openings of the sacrum. The sacral nerve roots pass through them, surrounded by fat.",
+   "path": "Loss of this fat on one side is a sign of a tumor or a cyst of the nerve root. A sacral fracture through the foramina can injure the roots."
+  },
+  {
+   "k": "cart",
+   "en": "Articular cartilage of the hip",
+   "sys": "Hip joint",
+   "hu": "Bright, clearly brighter than muscle",
+   "tip": "The cartilage of the head and that of the acetabulum touch each other and cannot be told apart on this scan, so they share one label. The acetabular part is a horseshoe open at the bottom.",
+   "path": "Loss of cartilage usually begins in the upper outer part. The cartilage is thin and curved, so slices that cut it obliquely make it look too thick."
+  },
+  {
+   "k": "fossa",
+   "en": "Acetabular fossa (fat pad)",
+   "sys": "Hip joint",
+   "hu": "Dark on this image, because fat signal is removed",
+   "tip": "The bare floor of the acetabulum inside the cartilage horseshoe. It holds fat and the ligament of the head of the femur.",
+   "path": "It is not a cartilage defect. Loose bodies and synovitis hide here; fluid in the fossa may be the only sign of a small effusion."
+  },
+  {
+   "k": "teres",
+   "en": "Ligament of the head of the femur (fovea)",
+   "sys": "Hip joint",
+   "hu": "Intermediate",
+   "tip": "Runs from the lower edge of the acetabulum to the fovea, a small pit in the head. The label marks its end in and next to the fovea.",
+   "path": "Do not mistake the fovea for an erosion or a small osteochondral lesion. After a dislocation, look for a torn ligament and for loose bodies in the fossa."
+  },
+  {
+   "k": "ilf",
+   "en": "Iliofemoral ligament and anterior capsule",
+   "sys": "Hip joint",
+   "hu": "Slightly darker than muscle; dark on T1",
+   "tip": "A thick band from the anterior inferior iliac spine and the rim of the acetabulum to the intertrochanteric line. It is the strongest ligament of the hip.",
+   "path": "It limits extension and outward rotation. The front recess between it and the neck is the best place to look for an effusion."
+  },
+  {
+   "k": "capp",
+   "en": "Posterior capsule and synovium",
+   "sys": "Hip joint",
+   "hu": "Slightly brighter than muscle after contrast",
+   "tip": "The thin back part of the capsule. It ends on the back of the neck, above the trochanteric crest, so the outer part of the neck lies outside the joint behind.",
+   "path": "It can tear in a posterior dislocation. Capsule and synovium cannot be told apart here."
+  },
+  {
+   "k": "symph",
+   "en": "Pubic symphysis",
+   "sys": "Hip joint",
+   "hu": "Intermediate",
+   "tip": "The fibrocartilage disc between the two pubic bones. Only its left half is in this volume.",
+   "path": "Edema beside it in athletes points to osteitis pubis or to an injury of the plate shared by rectus abdominis and adductor longus."
+  },
+  {
+   "k": "sij",
+   "en": "Sacroiliac joint",
+   "sys": "Hip joint",
+   "hu": "Bright line between two dark bones",
+   "tip": "The cartilage-covered part between sacrum and ilium. Behind it lie strong ligaments.",
+   "path": "The joint is only partly covered here and needs its own oblique coronal images when sacroiliitis is the question."
+  },
+  {
+   "k": "tpso",
+   "en": "Iliopsoas tendon",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark",
+   "tip": "Lies in the back part of the muscle and crosses directly in front of the hip joint on its way to the lesser trochanter.",
+   "path": "The iliopsoas bursa lies beside it and communicates with the joint in about 15% of people. A distended bursa is a teardrop next to the tendon and can press on the femoral vein."
+  },
+  {
+   "k": "trf",
+   "en": "Rectus femoris tendon",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark",
+   "tip": "The direct head comes from the anterior inferior iliac spine. Lower down, a dark line inside the muscle is a continuation of its tendon.",
+   "path": "Avulsion of the anterior inferior iliac spine is a typical injury of adolescent football players. Strains often follow the tendon inside the muscle."
+  },
+  {
+   "k": "tgmed",
+   "en": "Gluteus medius tendon",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark on T1; partly bright at the bone after contrast",
+   "tip": "Starts inside the back part of the muscle and ends on the superoposterior and lateral facets of the greater trochanter.",
+   "path": "Tears of the gluteus medius and minimus tendons are a common cause of lateral hip pain, more often than bursitis alone. Look for thickening, a gap, and fatty muscle."
+  },
+  {
+   "k": "tgmin",
+   "en": "Gluteus minimus tendon",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark on T1",
+   "tip": "A thin band in front of and lateral to the greater trochanter, ending on its anterior facet.",
+   "path": "The iliotibial band lies outside it with only a little fat and the bursae between. Tears usually begin on the deep side of the tendon."
+  },
+  {
+   "k": "toi",
+   "en": "Obturator internus tendon",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark on T1",
+   "tip": "Passes behind the hip joint between the two gemelli to the inner side of the greater trochanter.",
+   "path": "A landmark behind the joint: surgeons cut it in the posterior approach to the hip and turn it back to protect the sciatic nerve."
+  },
+  {
+   "k": "itb",
+   "en": "Iliotibial band",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark",
+   "tip": "The thick lateral part of the fascia lata. Tensor fasciae latae and most of gluteus maximus pull on it, and it glides over the greater trochanter.",
+   "path": "With an external snapping hip, the band or the front edge of gluteus maximus may be thickened next to the trochanter. The upper and lower ends of the label are approximate."
+  },
+  {
+   "k": "tham",
+   "en": "Common hamstring origin",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark",
+   "tip": "The tendons of semitendinosus, the long head of biceps and semimembranosus on the ischial tuberosity.",
+   "path": "Fluid between tendon and bone suggests a tear. Report how many of the three tendons are torn and how far they have retracted, because this guides the decision to operate."
+  },
+  {
+   "k": "tsm",
+   "en": "Semimembranosus tendon",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark",
+   "tip": "A flat tendon in front of semitendinosus. The muscle belly starts lower in the thigh, so only the tendon is seen here.",
+   "path": "Its origin is separate, lateral to the conjoined tendon of semitendinosus and biceps."
+  },
+  {
+   "k": "tbf",
+   "en": "Conjoined tendon of biceps femoris and semitendinosus",
+   "sys": "Tendons & ligaments",
+   "hu": "Dark",
+   "tip": "A dark band between the two muscles just below the ischial tuberosity.",
+   "path": "The sciatic nerve runs just lateral to it. After a tear, scar can tether the nerve."
+  },
+  {
+   "k": "ssl",
+   "en": "Sacrospinous ligament and coccygeus",
+   "sys": "Tendons & ligaments",
+   "hu": "Similar to muscle, with dark strands",
+   "tip": "A thin band from the lower sacrum to the ischial spine. Ligament and muscle lie on each other and share one label.",
+   "path": "It separates the greater from the lesser sciatic foramen. The pudendal nerve bends around its lateral end and is blocked there."
+  },
+  {
+   "k": "gmax",
+   "en": "Gluteus maximus",
+   "sys": "Gluteal muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The largest and most superficial buttock muscle. It passes to the iliotibial band and to the gluteal tuberosity of the femur.",
+   "path": "The inferior gluteal vessels on its deep surface and the fat plane in front of it lead to the sciatic nerve."
+  },
+  {
+   "k": "gmed",
+   "en": "Gluteus medius",
+   "sys": "Gluteal muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "A fan between the ilium and the greater trochanter that keeps the pelvis level while walking.",
+   "path": "Compare its size and fat content with the other side: atrophy points to a chronic tendon tear or a lesion of the superior gluteal nerve."
+  },
+  {
+   "k": "gmin",
+   "en": "Gluteus minimus",
+   "sys": "Gluteal muscles",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Lies under gluteus medius, directly on the ilium and the hip joint capsule, and ends at the anterior facet of the greater trochanter.",
+   "path": "Fatty change of its front part is common with age. In front, its border with gluteus medius is only partly visible on this scan."
+  },
+  {
+   "k": "tfl",
+   "en": "Tensor fasciae latae",
+   "sys": "Gluteal muscles",
+   "hu": "Intermediate, streaked with dark fat",
+   "tip": "A short muscle from the anterior superior iliac spine to the iliotibial band.",
+   "path": "It may become larger on the side of a gluteal tendon tear; do not mistake this for a mass. It borders the interval used for the direct anterior approach to the hip."
+  },
+  {
+   "k": "piri",
+   "en": "Piriformis",
+   "sys": "Deep rotators",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Runs from the front of the sacrum through the greater sciatic foramen to the greater trochanter. The superior gluteal vessels leave above it; the inferior gluteal vessels and the sciatic nerve usually leave below it.",
+   "path": "In some people part of the sciatic nerve passes through the muscle. A difference in size between the sides is common and proves nothing by itself."
+  },
+  {
+   "k": "obti",
+   "en": "Obturator internus",
+   "sys": "Deep rotators",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Lines the inside of the obturator foramen, then turns around the ischium through the lesser sciatic foramen.",
+   "path": "A good landmark for the side wall of the pelvis. Swelling here may be the only sign of an acetabular fracture or of an infection of the pelvic wall."
+  },
+  {
+   "k": "gemo",
+   "en": "Gemelli and obturator internus, outer part",
+   "sys": "Deep rotators",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The superior and inferior gemellus lie above and below the obturator internus tendon behind the hip joint. The three run together to the greater trochanter.",
+   "path": "Their borders are not visible on this scan, so they share one label. The sciatic nerve crosses behind them."
+  },
+  {
+   "k": "obte",
+   "en": "Obturator externus",
+   "sys": "Deep rotators",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Covers the outside of the obturator foramen and passes below and behind the femoral neck.",
+   "path": "Its tendon crosses behind the neck. A bursa beside it can communicate with the hip joint and be taken for a cyst."
+  },
+  {
+   "k": "qf",
+   "en": "Quadratus femoris",
+   "sys": "Deep rotators",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "A flat muscle between the ischial tuberosity and the back of the femur.",
+   "path": "Edema here with a narrow gap between ischium and lesser trochanter suggests ischiofemoral impingement. In one meta-analysis a gap of 15 mm or less was suggestive, but the width changes with the rotation of the leg."
+  },
+  {
+   "k": "iliacus",
+   "en": "Iliacus and lower iliopsoas",
+   "sys": "Hip flexors & quadriceps",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Fills the inner surface of the ilium. Psoas joins it at the groin, and the two pass over the front of the hip as the iliopsoas.",
+   "path": "A hematoma in patients taking anticoagulants can press on the femoral nerve, which runs in the groove between iliacus and psoas. Below the hip joint the label holds both muscles."
+  },
+  {
+   "k": "psoas",
+   "en": "Psoas major",
+   "sys": "Hip flexors & quadriceps",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Comes from the lumbar spine and follows the pelvic brim. Below the pelvic brim most of it turns into tendon.",
+   "path": "Infection of a lumbar disc can travel along the muscle to the groin."
+  },
+  {
+   "k": "sart",
+   "en": "Sartorius",
+   "sys": "Hip flexors & quadriceps",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "A strap from the anterior superior iliac spine that crosses the thigh to the inner side of the knee.",
+   "path": "It forms the lateral border of the femoral triangle and covers the femoral vessels below it. In adolescents it can pull off the anterior superior iliac spine."
+  },
+  {
+   "k": "rf",
+   "en": "Rectus femoris",
+   "sys": "Hip flexors & quadriceps",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The only part of the quadriceps that crosses the hip. It lies between sartorius and tensor fasciae latae.",
+   "path": "Two tendons enter the muscle, so a strain can lie deep inside it and look like a ring or a mass."
+  },
+  {
+   "k": "vl",
+   "en": "Vastus lateralis",
+   "sys": "Hip flexors & quadriceps",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The largest part of the quadriceps. It starts at the lower edge of the greater trochanter.",
+   "path": "Its border with vastus intermedius is visible only where fat or vessels separate them; elsewhere the line is approximate."
+  },
+  {
+   "k": "vi",
+   "en": "Vastus intermedius with upper vastus medialis",
+   "sys": "Hip flexors & quadriceps",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Covers the front and lateral surface of the femoral shaft under rectus femoris.",
+   "path": "Vastus medialis begins on the inner side of the shaft and has no visible border here, so both share one label."
+  },
+  {
+   "k": "pect",
+   "en": "Pectineus",
+   "sys": "Adductors",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "A flat muscle from the superior pubic ramus to the femur just below the lesser trochanter. It forms the floor of the femoral triangle together with iliopsoas.",
+   "path": "An obturator hernia lies between pectineus and obturator externus: look for a bowel loop there in thin older women with bowel obstruction."
+  },
+  {
+   "k": "addl",
+   "en": "Adductor longus",
+   "sys": "Adductors",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The most anterior adductor. It starts with a tendon on the body of the pubis, just below the crest.",
+   "path": "The usual site of a groin strain. Its origin continues into the fibers of rectus abdominis in front of the pubis, and an injury often involves this whole plate."
+  },
+  {
+   "k": "addb",
+   "en": "Adductor brevis",
+   "sys": "Adductors",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Lies behind adductor longus and pectineus. The anterior and posterior branches of the obturator nerve pass in front of it and behind it.",
+   "path": "Its borders are only partly visible here. Follow the thin fat line that carries the obturator branches."
+  },
+  {
+   "k": "addm",
+   "en": "Adductor magnus",
+   "sys": "Adductors",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The largest adductor, from the inferior ramus and the ischial tuberosity to the whole length of the femoral shaft. Its back part works like a hamstring.",
+   "path": "The back part starts next to the hamstring tendons and can be mistaken for an intact tendon after an avulsion."
+  },
+  {
+   "k": "grac",
+   "en": "Gracilis",
+   "sys": "Adductors",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The thin, innermost muscle of the thigh.",
+   "path": "Its tendon is often taken as a graft at the knee. At its origin, look for a stress reaction of the inferior pubic ramus."
+  },
+  {
+   "k": "st",
+   "en": "Semitendinosus",
+   "sys": "Hamstrings",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The most medial and superficial hamstring at this level. It keeps its muscle bulk close to the ischial tuberosity.",
+   "path": "The upper part of the muscle can be injured on its own at the tuberosity."
+  },
+  {
+   "k": "bf",
+   "en": "Biceps femoris, long head",
+   "sys": "Hamstrings",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "Shares its tendon with semitendinosus and starts lower. It crosses behind the sciatic nerve.",
+   "path": "The most often strained hamstring in sprinters, usually along the tendon inside the muscle."
+  },
+  {
+   "k": "cia",
+   "en": "Common iliac artery",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Divides into the external and internal iliac arteries in front of the sacroiliac joint.",
+   "path": "The ureter crosses in front of this division. Follow it here when the ureter is wide."
+  },
+  {
+   "k": "civ",
+   "en": "Common iliac vein",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Formed by the external and internal iliac veins, behind and medial to the artery.",
+   "path": "On the left the right common iliac artery crosses in front of the vein and can compress it (May-Thurner), a cause of thrombosis of the left leg."
+  },
+  {
+   "k": "iiv",
+   "en": "Internal iliac vein",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Drains the pelvis and the buttock. Only its upper trunk is labeled; the branches lie with the other small vessels.",
+   "path": "Pelvic vein thrombosis can begin here without a clot in the leg."
+  },
+  {
+   "k": "eia",
+   "en": "External iliac artery",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Follows the inner edge of psoas to the inguinal ligament.",
+   "path": "The inferior epigastric and deep circumflex iliac arteries mark the change to the femoral artery."
+  },
+  {
+   "k": "eiv",
+   "en": "External iliac vein",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Lies behind and medial to the artery.",
+   "path": "Lymph nodes of the obturator group lie between this vein and the side wall of the pelvis."
+  },
+  {
+   "k": "cfa",
+   "en": "Common femoral artery",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Begins at the inguinal ligament, in front of the femoral head, and divides a few centimeters lower.",
+   "path": "Puncture for a catheter is done over the femoral head, where the artery can be pressed against bone."
+  },
+  {
+   "k": "sfa",
+   "en": "Superficial femoral artery",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "The continuation of the femoral artery after the deep branch leaves. It runs under sartorius toward the knee.",
+   "path": "The name misleads: the vein beside it, sometimes called the superficial femoral vein, belongs to the deep veins."
+  },
+  {
+   "k": "dfa",
+   "en": "Deep femoral vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "The main supply of the thigh muscles. The artery leaves the back and lateral side of the femoral artery and runs down close to the femur.",
+   "path": "Artery and vein lie close together and share one label."
+  },
+  {
+   "k": "mcf",
+   "en": "Medial circumflex femoral vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Pass backward between pectineus and iliopsoas. The deep branch of the artery is the main supply of the femoral head.",
+   "path": "The branches climb along the back of the neck inside the capsule, so a displaced neck fracture or a dislocation can cut off the blood supply of the head."
+  },
+  {
+   "k": "lcf",
+   "en": "Lateral circumflex femoral vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Run laterally behind sartorius and rectus femoris, with branches up, across and down.",
+   "path": "They cross the field of the direct anterior approach to the hip and are tied or coagulated there."
+  },
+  {
+   "k": "alcf",
+   "en": "Ascending branch of the lateral circumflex vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Climbs between rectus femoris and tensor fasciae latae in front of the iliofemoral ligament.",
+   "path": "It lies directly in the interval of the direct anterior approach and is tied or coagulated there."
+  },
+  {
+   "k": "dlcf",
+   "en": "Descending branch of the lateral circumflex vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Runs down behind rectus femoris and between vastus lateralis and vastus intermedius.",
+   "path": "Its perforating branches supply the anterolateral thigh flap."
+  },
+  {
+   "k": "fv",
+   "en": "Common femoral and femoral vein",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Medial to the artery at the groin and behind it lower in the thigh. It takes in the great saphenous vein at the front.",
+   "path": "Check it on every hip MRI: a deep vein thrombosis can explain a swollen painful thigh."
+  },
+  {
+   "k": "gsv",
+   "en": "Great saphenous vein",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Climbs in the subcutaneous fat of the inner thigh and joins the femoral vein below the inguinal ligament.",
+   "path": "The superficial inguinal lymph nodes lie around its upper end."
+  },
+  {
+   "k": "sga",
+   "en": "Superior gluteal vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Leave the pelvis above piriformis and run between gluteus medius and minimus, with the superior gluteal nerve.",
+   "path": "Fractures through the greater sciatic notch can tear the artery and cause heavy bleeding."
+  },
+  {
+   "k": "iga",
+   "en": "Inferior gluteal vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Leave the pelvis below piriformis and run on the deep surface of gluteus maximus, medial to the sciatic nerve.",
+   "path": "Follow them to find the lower part of the greater sciatic foramen. Only the larger parts are labeled."
+  },
+  {
+   "k": "oba",
+   "en": "Obturator vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Run along the side wall of the pelvis to the obturator canal, together with the obturator nerve.",
+   "path": "A connection to the external iliac or epigastric vessels behind the superior ramus (corona mortis) can bleed in pelvic fractures and surgery."
+  },
+  {
+   "k": "pud",
+   "en": "Internal pudendal vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Leave the pelvis below piriformis, bend around the ischial spine and run forward in a canal on the inner surface of obturator internus (Alcock canal), with the pudendal nerve.",
+   "path": "The nerve itself is not visible here; the vessels show where to look for it."
+  },
+  {
+   "k": "iev",
+   "en": "Inferior epigastric vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast, about the same as the veins or a little less",
+   "tip": "Climb from the end of the external iliac vessels behind rectus abdominis.",
+   "path": "An indirect inguinal hernia leaves lateral to them, a direct one medial to them."
+  },
+  {
+   "k": "small",
+   "en": "Small deep vessels",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Branches and veins between the muscles that are not named one by one.",
+   "path": "Bright lines that continue on several slices are vessels; do not take them for enhancing lesions."
+  },
+  {
+   "k": "svein",
+   "en": "Superficial veins",
+   "sys": "Vessels",
+   "hu": "Bright after contrast",
+   "tip": "Veins in the subcutaneous fat, in front mainly branches that join the great saphenous vein.",
+   "path": "Small superficial inguinal lymph nodes look similar on one slice; scroll to see whether the spot continues."
+  },
+  {
+   "k": "scia",
+   "en": "Sciatic nerve",
+   "sys": "Nerves",
+   "hu": "Similar to muscle or slightly darker, with fine bundles",
+   "tip": "Runs down between the ischial tuberosity and the greater trochanter, behind quadratus femoris, then lateral to the hamstring tendons.",
+   "path": "Labeled only below the level of the ischial tuberosity, where its outline is clear. A dedicated nerve study uses fat-suppressed T2-weighted images."
+  },
+  {
+   "k": "rab",
+   "en": "Rectus abdominis",
+   "sys": "Trunk & pelvis",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The straight abdominal muscle, ending on the pubic crest.",
+   "path": "Its fibers join the origin of adductor longus in front of the pubis; injuries here cause athletic groin pain."
+  },
+  {
+   "k": "obl",
+   "en": "Lateral abdominal wall muscles",
+   "sys": "Trunk & pelvis",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "External and internal oblique, joined to the iliac crest and the inguinal ligament. Lower down the label also holds transversus.",
+   "path": "An iliac crest contusion (hip pointer) is bleeding where these muscles attach."
+  },
+  {
+   "k": "tra",
+   "en": "Transversus abdominis",
+   "sys": "Trunk & pelvis",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The innermost of the three flat muscles of the abdominal wall. It is labeled in the upper slices, where a line separates it from the obliques.",
+   "path": "The plane outside it carries the nerves of the abdominal wall and is used for blocks."
+  },
+  {
+   "k": "es",
+   "en": "Back muscles over the sacrum",
+   "sys": "Trunk & pelvis",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "The lower end of erector spinae and multifidus.",
+   "path": "Fat replaces much of this muscle with age."
+  },
+  {
+   "k": "lev",
+   "en": "Levator ani",
+   "sys": "Trunk & pelvis",
+   "hu": "Intermediate, the reference tissue here (about 400)",
+   "tip": "A thin sheet from the side wall of the pelvis to the anal canal. It is the floor of the pelvis and the roof of the ischioanal fossa.",
+   "path": "An abscess above it and one below it are drained in different ways, so state the side of the levator."
+  },
+  {
+   "k": "blad",
+   "en": "Urinary bladder",
+   "sys": "Trunk & pelvis",
+   "hu": "Contrast in the urine is bright at the back and dark where it is concentrated",
+   "tip": "Lies behind the pubis. Contrast medium settles in layers in the urine.",
+   "path": "The layers and dark streaks in the bladder are contrast and motion effects, not disease."
+  },
+  {
+   "k": "uter",
+   "en": "Uterus, left adnexa and vagina",
+   "sys": "Trunk & pelvis",
+   "hu": "Varies",
+   "tip": "Between bladder and rectum. They share one label, with the urethra below, because no clear border between them is visible here.",
+   "path": "This patient had endometrial cancer, so the uterus is not normal and is not teaching anatomy here."
+  },
+  {
+   "k": "rlig",
+   "en": "Round ligament of the uterus",
+   "sys": "Trunk & pelvis",
+   "hu": "Similar to muscle",
+   "tip": "Runs from the corner of the uterus to the deep inguinal ring.",
+   "path": "Follow it to find the deep inguinal ring in a woman."
+  },
+  {
+   "k": "rect",
+   "en": "Rectum and anal canal",
+   "sys": "Trunk & pelvis",
+   "hu": "Bright wall after contrast, dark content",
+   "tip": "In front of the sacrum, passing through the levator ani at its lower end.",
+   "path": "The fat around it (mesorectum) is bounded by a thin fascia that is not labeled."
+  },
+  {
+   "k": "sigm",
+   "en": "Descending and sigmoid colon",
+   "sys": "Trunk & pelvis",
+   "hu": "Bright wall after contrast",
+   "tip": "Comes down in front of iliacus and psoas and turns into the pelvis.",
+   "path": "Diverticulitis next to iliopsoas can cause hip pain and a painful extension of the hip."
+  },
+  {
+   "k": "pelvis",
+   "en": "Other bowel loops",
+   "sys": "Trunk & pelvis",
+   "hu": "Varies",
+   "tip": "Small bowel and other loops that are only partly covered.",
+   "path": "On any hip MRI, look through the visible pelvis for unexpected findings."
+  },
+  {
+   "k": "dfat",
+   "en": "Fat between the muscles and in the pelvis",
+   "sys": "Fat & skin",
+   "hu": "Dark on this image, because fat signal is removed",
+   "tip": "Separates the muscles and carries vessels and nerves.",
+   "path": "Its planes show the borders of the muscles. Loss of a plane is an early sign of edema, infection or tumor."
+  },
+  {
+   "k": "sfat",
+   "en": "Subcutaneous fat",
+   "sys": "Fat & skin",
+   "hu": "Dark on this image, because fat signal is removed",
+   "tip": "The layer between skin and fascia.",
+   "path": "After a shearing injury over the trochanter, look for a collection between fat and fascia (Morel-Lavallée lesion)."
+  },
+  {
+   "k": "skin",
+   "en": "Skin",
+   "sys": "Fat & skin",
+   "hu": "Thin bright line",
+   "tip": "The outer border of the volume. At the edges of the image it is cut off.",
+   "path": "Look for a sinus tract or an ulcer over the trochanter and the ischium in patients who cannot move."
+  }
+ ]
+}
