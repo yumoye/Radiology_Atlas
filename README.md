@@ -53,7 +53,9 @@ English texts are in the pages and data files; their Chinese versions are in `i1
 
 ## Licenses
 
-The images come from public datasets and keep their own licenses, mostly CC BY 4.0. Two need extra care:
+The code is under the [MIT License](LICENSE). It does not cover the images and labels in `data/` or the pictures in `tools/public/img/`.
+
+These images come from public datasets and keep their own licenses, mostly CC BY 4.0. Two need extra care:
 
 - The head CT angiogram (`data/headcta/`) may not be used commercially without permission of the data owner.
 - Some GI contrast views are CC BY-SA 3.0.
